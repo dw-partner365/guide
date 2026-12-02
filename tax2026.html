@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>2026 연말 세금 폭탄 피하는 15가지 | D/W 디웰 재무파트너</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Pretendard & Noto Sans KR Webfont -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#1b365d',
+                            dark: '#122542',
+                            light: '#27497a',
+                        },
+                        gold: {
+                            DEFAULT: '#cda983',
+                            light: '#e4cba8',
+                            soft: '#f8f2ea',
+                            dark: '#a8835c',
+                        },
+                        surface: '#f6f7f9',
+                        ink: '#1e293b',
+                        muted: '#64748b',
+                    },
+                    fontFamily: {
+                        sans: ['"Pretendard Variable"', 'Pretendard', '"Noto Sans KR"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'card': '0 4px 20px -2px rgba(27, 54, 93, 0.06), 0 1px 4px -1px rgba(27, 54, 93, 0.03)',
+                        'card-hover': '0 8px 28px -4px rgba(27, 54, 93, 0.10)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 모바일 터치 하이라이트 제거 및 부드러운 스크롤 */
+        * {
+            -webkit-tap-highlight-color: transparent;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+            background-color: #e9ecf1;
+        }
+        body {
+            font-family: "Pretendard Variable", Pretendard, "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+            color: #1e293b;
+            background-color: #f6f7f9;
+            margin: 0;
+            padding: 0;
+            word-break: keep-all;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* 가로 스크롤바 숨김 */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* 아코디언 부드러운 열림/닫힘 (CSS Grid 트릭) */
+        .accordion-content {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .accordion-content.open {
+            grid-template-rows: 1fr;
+        }
+        .accordion-inner {
+            overflow: hidden;
+        }
+
+        /* 화살표 아이콘 회전 */
+        .chevron-icon {
+            transition: transform 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .card-open .chevron-icon {
+            transform: rotate(180deg);
+        }
+
+        /* 체크박스 애니메이션 */
+        .check-btn {
+            transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .check-btn:active {
+            transform: scale(0.9);
+        }
+
+        /* 완료된 카드 스타일 */
+        .card-checked {
+            background-color: #fafbfc !important;
+            border-color: #e2e8f0 !important;
+        }
+        .card-checked .item-title {
+            color: #94a3b8;
+            text-decoration: line-through;
+            text-decoration-color: #cbd5e1;
+        }
+
+        /* 인쇄 및 PDF 저장 최적화 */
+        @media print {
+            html, body {
+                background: #ffffff !important;
+            }
+            .sticky-bar, .no-print {
+                display: none !important;
+            }
+            .accordion-content {
+                grid-template-rows: 1fr !important;
+            }
+            .app-shell {
+                max-width: 100% !important;
+                box-shadow: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex justify-center bg-[#e9ecf1]">
+
+    <!-- 모바일 퍼스트 메인 컨테이너 (최대 480px) -->
+    <div class="app-shell w-full max-w-[480px] min-h-screen bg-surface shadow-2xl relative flex flex-col">
+
+        <!-- 1. 상단 히어로 섹션 -->
+        <header class="bg-gradient-to-br from-navy via-[#172f52] to-navy-dark text-white px-5 pt-6 pb-7 relative overflow-hidden">
+            <!-- 은은한 배경 장식 원 -->
+            <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-gold/10 blur-2xl pointer-events-none"></div>
+            <div class="absolute bottom-0 -left-12 w-36 h-36 rounded-full bg-white/5 blur-xl pointer-events-none"></div>
+
+            <!-- 상단 브랜드 바 -->
+            <div class="flex items-center justify-between mb-6 relative z-10">
+                <div class="flex items-center gap-2">
+                    <span class="font-bold tracking-tight text-base text-white">D/W</span>
+                    <span class="w-[1px] h-3 bg-gold/50"></span>
+                    <span class="text-[11px] tracking-wider uppercase text-gold-light font-medium">Design your Wealth</span>
+                </div>
+                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-slate-200">
+                    2026년 귀속 가이드
+                </span>
+            </div>
+
+            <!-- 골드 필 배지 + 메인 타이틀 -->
+            <div class="relative z-10">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold/20 border border-gold/40 text-gold-light text-xs font-semibold mb-3">
+                    <svg class="w-3.5 h-3.5 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span>12/31까지 숙제 끝내기</span>
+                </div>
+
+                <h1 class="text-[26px] leading-[1.28] font-bold tracking-tight text-white mb-2.5">
+                    연말 세금 폭탄 피하는<br>
+                    <span class="text-gold-light">15가지</span> 필수 체크리스트
+                </h1>
+
+                <p class="text-[13.5px] leading-relaxed text-slate-300 mb-5">
+                    12월이 지나면 놓치는 절세 혜택,<br>
+                    스마트폰으로 하나씩 체크해 보세요.
+                </p>
+
+                <!-- D-Day & 점검 진행률 카드 -->
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs text-slate-300 font-medium">2026년 마감까지</span>
+                            <span id="dday-badge" class="px-2 py-0.5 rounded-md bg-gold text-navy-dark text-xs font-extrabold tracking-tight">
+                                D-29
+                            </span>
+                        </div>
+                        <button id="reset-btn" type="button" class="no-print text-[11px] text-slate-300 hover:text-white underline underline-offset-2 transition-colors py-1 px-1.5">
+                            체크 초기화
+                        </button>
+                    </div>
+
+                    <!-- 진행률 텍스트 -->
+                    <div class="flex items-end justify-between mb-2">
+                        <div class="text-xs text-slate-200 font-medium">나의 점검 진행률</div>
+                        <div class="flex items-baseline gap-1.5">
+                            <span id="progress-count" class="text-lg font-bold text-white leading-none">0 / 15</span>
+                            <span id="progress-percent" class="text-xs font-semibold text-gold-light">0%</span>
+                        </div>
+                    </div>
+
+                    <!-- 진행률 바 -->
+                    <div class="w-full h-2.5 bg-navy-dark/70 rounded-full overflow-hidden">
+                        <div id="progress-bar" class="h-full bg-gradient-to-r from-gold to-gold-light rounded-full transition-all duration-500 ease-out" style="width: 0%;"></div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 2. 스티키 컨트롤 바 (카테고리 필터 + 전체 펼치기/접기) -->
+        <nav class="sticky-bar sticky top-0 z-30 bg-surface/95 backdrop-blur-md border-b border-slate-200/80 px-4 pt-3 pb-2.5">
+            <!-- 가로 스크롤 필터 탭 -->
+            <div id="category-tabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-2">
+                <button data-cat="all" class="filter-tab active shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold transition-all bg-navy text-white shadow-sm">
+                    전체 15
+                </button>
+                <button data-cat="필수·소비" class="filter-tab shrink-0 px-3.5 py-2 rounded-full text-xs font-medium transition-all bg-white text-muted border border-slate-200 hover:border-navy/30">
+                    필수·소비
+                </button>
+                <button data-cat="절세·투자" class="filter-tab shrink-0 px-3.5 py-2 rounded-full text-xs font-medium transition-all bg-white text-muted border border-slate-200 hover:border-navy/30">
+                    절세·투자
+                </button>
+                <button data-cat="주거·가족" class="filter-tab shrink-0 px-3.5 py-2 rounded-full text-xs font-medium transition-all bg-white text-muted border border-slate-200 hover:border-navy/30">
+                    주거·가족
+                </button>
+                <button data-cat="생활·건강" class="filter-tab shrink-0 px-3.5 py-2 rounded-full text-xs font-medium transition-all bg-white text-muted border border-slate-200 hover:border-navy/30">
+                    생활·건강
+                </button>
+            </div>
+
+            <!-- 하단 서브 바: 안내 텍스트 + 전체 펼치기/접기 버튼 -->
+            <div class="flex items-center justify-between pt-1">
+                <span id="visible-count" class="text-[11.5px] text-muted font-medium">카드를 탭하면 상세 공제 팁이 펼쳐집니다</span>
+                <button id="toggle-all-btn" type="button" class="inline-flex items-center gap-1 text-[11.5px] font-semibold text-navy bg-white border border-slate-200/90 px-2.5 py-1.5 rounded-lg shadow-xs active:scale-95 transition-all">
+                    <span id="toggle-all-text">전체 펼치기</span>
+                    <svg id="toggle-all-icon" class="w-3.5 h-3.5 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+
+        <!-- 3. 15가지 체크리스트 카드 영역 -->
+        <main id="checklist-container" class="flex-1 px-4 py-4 space-y-3.5">
+            <!-- JS로 15개 항목 동적 렌더링 -->
+        </main>
+
+        <!-- 4. 하단 D/W 컨설팅 푸터 & CTA -->
+        <footer class="px-4 pt-4 pb-10 mt-2">
+            <div class="bg-white rounded-2xl p-5 shadow-card border border-slate-100">
+                <div class="flex items-center gap-2 mb-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+                    <span class="text-xs font-semibold text-gold-dark tracking-wide">PRIVATE CONSULTING</span>
+                </div>
+                <h2 class="text-[17px] font-bold text-navy leading-snug mb-2">
+                    체크리스트를 점검하며<br>헷갈리는 부분이 있으신가요?
+                </h2>
+                <p class="text-[13px] leading-relaxed text-muted mb-5">
+                    개인의 소득 구간, 가족 구성, 금융 포트폴리오에 따라 최적의 절세 전략은 달라집니다. 나에게 딱 맞는 연말정산·세테크 점검이 필요하시면 언제든 편하게 연락해 주세요.
+                </p>
+
+                <!-- 담당자 정보 카드 -->
+                <div class="bg-gradient-to-r from-navy to-navy-light rounded-xl p-4 text-white flex items-center justify-between">
+                    <div>
+                        <div class="text-[11px] text-gold-light font-medium tracking-wide mb-0.5">
+                            D/W (Design your Wealth) · 디웰 재무파트너
+                        </div>
+                        <div class="text-base font-bold tracking-tight flex items-center gap-1.5">
+                            <span>김대원 팀장</span>
+                            <span class="text-[11px] font-normal px-2 py-0.5 rounded-full bg-white/15 text-slate-100">담당 재무파트너</span>
+                        </div>
+                    </div>
+                    <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/40 flex items-center justify-center shrink-0">
+                        <span class="text-xs font-extrabold text-gold-light tracking-tighter">D/W</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 법적 고지 -->
+            <div class="mt-5 px-2 text-center">
+                <p class="text-[11px] leading-relaxed text-slate-400">
+                    본 자료는 2026년 귀속 세법 기준을 바탕으로 작성된 고객 안내용 요약 가이드입니다. 개인별 소득 요건 및 세법 해석에 따라 실제 공제 여부와 금액은 달라질 수 있습니다.
+                </p>
+                <p class="text-[10.5px] text-slate-400/80 mt-2 font-medium tracking-wide">
+                    © 2026 D/W Design your Wealth. All rights reserved.
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- 커스텀 초기화 확인 모달 (alert/confirm 미사용) -->
+    <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-dark/50 backdrop-blur-xs px-5">
+        <div class="bg-white rounded-2xl w-full max-w-[320px] p-5 shadow-2xl transform transition-all">
+            <h3 class="text-base font-bold text-navy mb-1.5">체크 기록을 초기화할까요?</h3>
+            <p class="text-xs text-muted leading-relaxed mb-5">
+                지금까지 완료 표시한 항목이 모두 해제됩니다.
+            </p>
+            <div class="flex items-center gap-2">
+                <button id="modal-cancel" type="button" class="flex-1 py-2.5 rounded-xl text-xs font-semibold text-muted bg-slate-100 hover:bg-slate-200 transition-colors">
+                    취소
+                </button>
+                <button id="modal-confirm" type="button" class="flex-1 py-2.5 rounded-xl text-xs font-semibold text-white bg-navy hover:bg-navy-dark transition-colors">
+                    초기화
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 토스트 알림 -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-300">
+        <div class="bg-navy-dark/95 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2 whitespace-nowrap">
+            <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+            <span id="toast-msg">알림</span>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. 2026년 귀속 연말정산 15가지 체크리스트 데이터
+        // ==========================================
+        const CHECKLIST_DATA = [
+            {
+                id: 1,
+                num: "01",
+                category: "필수·소비",
+                highlightTag: null,
+                title: "연말정산 미리보기",
+                summary: "홈택스에서 예상 환급액·추가납부액 미리 확인",
+                details: [
+                    { label: "확인 방법", text: "국세청 홈택스(PC) 또는 손택스(앱) → <strong>[연말정산 미리보기]</strong>" },
+                    { label: "활용 포인트", text: "1~9월 신용·체크카드 사용 내역을 확인하고 10~12월 예상 지출을 입력하면 연말정산 결과를 미리 시뮬레이션할 수 있습니다." },
+                    { label: "실전 팁", text: "예상 결과가 <strong>‘추가 납부(토해내기)’</strong>로 나온다면 지금부터 체크카드 전환, 연금저축 추가 납입 등 남은 항목을 집중 공략하세요.", isTip: true }
+                ]
+            },
+            {
+                id: 2,
+                num: "02",
+                category: "필수·소비",
+                highlightTag: null,
+                title: "카드값 연봉 25% 넘었으면 체크카드",
+                summary: "총급여 25% 초과분부터는 체크카드·현금영수증 집중 사용",
+                details: [
+                    { label: "공제 구조", text: "총급여의 25%까지는 어떤 카드를 써도 소득공제가 되지 않습니다. 25%까지는 혜택 좋은 신용카드를 쓰고, <strong>초과분부터 공제율이 2배 높은 결제수단</strong>을 쓰는 것이 핵심입니다." },
+                    { label: "공제율 비교", text: "신용카드 <strong>15%</strong> vs 체크카드·현금영수증 <strong>30%</strong> vs 전통시장·대중교통 <strong>40%</strong>" },
+                    { label: "기본 한도", text: "총급여 7,000만 원 이하 연 300만 원 / 7,000만 원 초과 연 250만 원 (자녀 수에 따라 추가 한도 적용 가능)" }
+                ]
+            },
+            {
+                id: 3,
+                num: "03",
+                category: "절세·투자",
+                highlightTag: "최대 148.5만 원 환급",
+                title: "연금저축 600 + IRP 300만 원",
+                summary: "합산 연 900만 원 납입 시 최대 148.5만 원 세액공제",
+                details: [
+                    { label: "납입 한도", text: "연금저축 단독 연 600만 원 + IRP 합산 최대 연 900만 원 (IRP 단독 900만 원도 가능)" },
+                    { label: "세액공제율", text: "지방소득세 포함 기준:<br>• 총급여 5,500만 원 이하(종합소득 4,500만 원 이하): <strong>16.5% → 최대 148.5만 원 환급</strong><br>• 총급여 5,500만 원 초과: <strong>13.2% → 최대 118.8만 원 환급</strong>" },
+                    { label: "주의사항", text: "12월 31일 금융사 입금 마감 시간(보통 오후 4~5시 전후) 전까지 입금이 완료되어야 2026년 귀속분으로 인정됩니다. 중도 해지 시 기타소득세(16.5%)가 부과되므로 여유 자금으로 납입하세요.", isWarn: true }
+                ]
+            },
+            {
+                id: 4,
+                num: "04",
+                category: "필수·소비",
+                highlightTag: null,
+                title: "현금영수증 번호 등록 확인",
+                summary: "홈택스·카카오톡 모두 최신 휴대폰 번호로 등록 여부 체크",
+                details: [
+                    { label: "확인 경로", text: "① 국세청 홈택스(손택스) <strong>[현금영수증 소비자 발급수단 관리]</strong><br>② 카카오톡 <strong>[더보기 → 카카오페이/현금영수증 설정]</strong>" },
+                    { label: "주의사항", text: "올해 휴대폰 번호를 변경했거나, 계좌이체·지역화폐·배달앱 결제 시 현금영수증이 자동 발급되도록 번호가 제대로 연동되어 있는지 반드시 확인해야 누락을 막을 수 있습니다.", isWarn: true }
+                ]
+            },
+            {
+                id: 5,
+                num: "05",
+                category: "절세·투자",
+                highlightTag: "2026 혜택 확대",
+                title: "고향사랑기부 20만 원",
+                summary: "14.4만 원 세액공제 + 6만 원 답례품 = 총 20.4만 원 혜택",
+                details: [
+                    { label: "2026 핵심 변경", text: "기존 10만 원 초과분 16.5%에서 <strong>‘10만 원 초과 ~ 20만 원 이하 구간 44% 세액공제(지방소득세 포함)’</strong>가 신설되어 혜택이 대폭 커졌습니다.", isTip: true },
+                    {
+                        label: "20만 원 기부 계산표",
+                        isTable: true,
+                        rows: [
+                            { item: "10만 원 이하 구간", rate: "100% 공제", amount: "100,000원" },
+                            { item: "10~20만 원 구간", rate: "44% 공제", amount: "44,000원" },
+                            { item: "답례품 포인트", rate: "기부액 30%", amount: "60,000원" },
+                            { item: "총 혜택 합계", rate: "실질 부담 0원", amount: "204,000원 (+4,000원)", isTotal: true }
+                        ]
+                    },
+                    { label: "주의사항", text: "내 주민등록상 주소지(기초·광역 지자체)에는 기부 불가. 본인 명의로만 공제되며, 연말정산 결정세액이 0원인 경우 세액공제 실익이 없습니다. 12/31까지 ‘고향사랑e음’ 또는 민간 플랫폼에서 기부 완료 필수.", isWarn: true }
+                ]
+            },
+            {
+                id: 6,
+                num: "06",
+                category: "주거·가족",
+                highlightTag: "2026년 마감",
+                title: "혼인세액공제 1인 50만 원",
+                summary: "부부 합산 최대 100만 원, 올해(2026년) 혼인신고분까지 적용",
+                details: [
+                    { label: "지원 내용", text: "2024년~2026년 사이 혼인신고를 한 부부에게 <strong>배우자 각각 50만 원씩(부부 합산 최대 100만 원)</strong> 세액공제 (초혼·재혼 무관, 생애 1회)" },
+                    { label: "핵심 주의", text: "현행법상 <strong>2026년 12월 31일 혼인신고분까지</strong> 적용되는 일몰 혜택입니다. 결혼식을 이미 올렸거나 예정 중이라면 혼인신고 시기를 연내로 앞당길지 꼭 검토해 보세요.", isWarn: true }
+                ]
+            },
+            {
+                id: 7,
+                num: "07",
+                category: "주거·가족",
+                highlightTag: "2026 확대",
+                title: "월세 세액공제 최대 17%",
+                summary: "연 1,000만 원 한도, 계약서 주소 = 등본 주소 일치 필수",
+                details: [
+                    { label: "대상 조건", text: "무주택 세대주 근로자 (총급여 8,000만 원 이하), 국민주택규모(85㎡) 이하 또는 기준시가 4억 원 이하 주택(주거용 오피스텔·고시원 포함)" },
+                    { label: "공제율 및 한도", text: "총급여 5,500만 원 이하 <strong>17%</strong> / 5,500만 원 초과~8,000만 원 이하 <strong>15%</strong> (연 1,000만 원 한도, 최대 170만 원 공제)" },
+                    { label: "2026 변경점", text: "세대주와 다른 시·군·자치구에 거주하는 <strong>무주택 주말부부 배우자</strong>도 요건 충족 시 각자 공제 가능 (부부 합산 한도 1,000만 원)", isTip: true },
+                    { label: "필수 증빙", text: "전입신고(계약서 주소=등본 주소), 임대차계약서 사본, 계좌이체 영수증(집주인 동의 불필요)." }
+                ]
+            },
+            {
+                id: 8,
+                num: "08",
+                category: "주거·가족",
+                highlightTag: null,
+                title: "청약통장 300만 원 납입",
+                summary: "연 300만 원 한도의 40%, 최대 120만 원 소득공제",
+                details: [
+                    { label: "대상 조건", text: "총급여 7,000만 원 이하 무주택 세대주 및 배우자 근로자" },
+                    { label: "공제 혜택", text: "연간 납입액 300만 원 한도 내에서 <strong>40% 소득공제 (최대 120만 원)</strong>" },
+                    { label: "필수 체크", text: "청약통장 가입 은행 앱이나 영업점에 <strong>‘무주택확인서’</strong>를 등록해야 국세청 간소화 자료에 반영됩니다. 아직 300만 원을 못 채웠다면 12/31 전 추가 납입을 고려하세요.", isTip: true }
+                ]
+            },
+            {
+                id: 9,
+                num: "09",
+                category: "절세·투자",
+                highlightTag: null,
+                title: "중소기업 청년 소득세 90% 감면",
+                summary: "취업 후 5년간 연 200만 원 한도 감면, 회사에 신청서 제출",
+                details: [
+                    { label: "대상 조건", text: "근로계약 체결일 현재 만 15~34세 이하 청년 (병역 이행 기간 최대 6년 차감)이 법령상 감면 대상 중소기업에 취업한 경우" },
+                    { label: "감면 혜택", text: "취업일로부터 5년간 <strong>근로소득세의 90% 감면 (연간 최대 200만 원 한도)</strong>" },
+                    { label: "주의사항", text: "자동으로 적용되지 않으므로 반드시 회사(인사·경리팀)에 <strong>‘중소기업 취업자 소득세 감면 신청서’</strong>를 제출해야 합니다. 이직했더라도 최초 취업일로부터 5년 이내라면 이어서 적용 가능합니다.", isWarn: true }
+                ]
+            },
+            {
+                id: 10,
+                num: "10",
+                category: "주거·가족",
+                highlightTag: null,
+                title: "부모님 인적공제 1명당 150만 원",
+                summary: "형제·부부끼리 중복 공제 절대 금지 (가산세 주의)",
+                details: [
+                    { label: "기본 요건", text: "만 60세 이상(1966년 12월 31일 이전 출생) & 연간 소득금액 100만 원 이하 (근로소득만 있는 경우 총급여 500만 원 이하). <strong>만 70세 이상은 경로우대 100만 원 추가 공제!</strong>" },
+                    { label: "실전 팁", text: "부모님과 따로 살고 있어도 실제로 생활비 등을 지원하며 부양하고 있다면 공제 가능합니다.", isTip: true },
+                    { label: "주의사항", text: "형제·자매 중 한 명만 공제받을 수 있습니다. 소득세율 구간이 더 높은 가족에게 몰아주는 것이 유리하며, 중복 공제 시 추후 가산세가 부과되니 가족 간 사전 합의가 필수입니다.", isWarn: true }
+                ]
+            },
+            {
+                id: 11,
+                num: "11",
+                category: "생활·건강",
+                highlightTag: null,
+                title: "병원비·안경·렌즈 올해 결제",
+                summary: "의료비는 ‘결제일 기준’, 총급여 3% 초과분부터 15% 공제",
+                details: [
+                    { label: "공제 기준", text: "본인과 부양가족(나이·소득 제한 없음)의 의료비가 총급여의 3%를 초과할 때 초과분의 <strong>15% 세액공제</strong> (난임시술비 30%, 미숙아·선천성이상아 20%)" },
+                    { label: "연말 팁", text: "올해 이미 총급여 3%에 근접하거나 넘었다면 예정된 치과 치료, 시력교정용 안경·콘택트렌즈(1인당 연 50만 원 한도) 구매를 <strong>12/31 전 결제</strong>하는 것이 유리합니다.", isTip: true },
+                    { label: "주의사항", text: "실손의료보험으로 돌려받은 보험금은 의료비 공제 대상에서 제외됩니다. 안경 구매 내역이 간소화에 안 뜰 수 있으니 영수증을 챙겨두세요.", isWarn: true }
+                ]
+            },
+            {
+                id: 12,
+                num: "12",
+                category: "생활·건강",
+                highlightTag: "2026 본격 적용",
+                title: "헬스장·수영장 이용료 30% 공제",
+                summary: "총급여 7천만 원 이하, 문화비 등록 체육시설 30% 소득공제",
+                details: [
+                    { label: "대상 조건", text: "총급여 7,000만 원 이하 근로자 + 카드 사용액이 총급여의 25% 초과 시 (도서·공연·박물관 등 문화비와 합산 연 300만 원 한도)" },
+                    { label: "인정 범위 주의", text: "• 시설 이용권(회원권): 결제 금액의 <strong>100% 인정 → 30% 소득공제</strong><br>• PT·수영 레슨 등 강습료: 결제 금액의 <strong>50%만 인정</strong> (별도 분리 결제 권장)<br>• 필라테스·요가: 대부분 ‘자유업’이나 ‘학원’으로 등록되어 제외되는 경우가 많음" },
+                    { label: "필수 확인", text: "이용 중인 시설이 <strong>‘문화비 소득공제 등록 가맹점(체육시설업)’</strong>인지 문화비 소득공제 누리집이나 카운터에서 꼭 확인하세요.", isWarn: true }
+                ]
+            },
+            {
+                id: 13,
+                num: "13",
+                category: "절세·투자",
+                highlightTag: null,
+                title: "미국주식 양도세 250만 원 공제",
+                summary: "연 250만 원 비과세, 연내 매도는 ‘결제일(T+1)’ 기준 주의",
+                details: [
+                    { label: "과세 구조", text: "1년간 실현한 해외주식 이익과 손실을 합산해 기본공제 250만 원을 뺀 초과분에 <strong>22%(지방소득세 포함)</strong> 과세 (내년 5월 종합소득세 기간 신고)" },
+                    { label: "연말 절세 전략", text: "① 올해 수익이 250만 원을 넘었다면 손실 중인 종목을 매도해 이익과 상계(손익통산)<br>② 수익이 250만 원 이하라면 공제 한도만큼 매도 후 재매수해 취득단가를 높여두기", isTip: true },
+                    { label: "핵심 마감일", text: "양도세는 주문일이 아닌 <strong>‘결제일(미국 T+1)’</strong> 기준입니다. 2026년 12월 31일(목) 매도 시 2027년으로 넘어가므로, 미국 현지 시간 <strong>12월 30일(수) 장 마감 전(안전하게 한국 기준 12월 29~30일)</strong>까지 매도를 완료해야 합니다.", isWarn: true }
+                ]
+            },
+            {
+                id: 14,
+                num: "14",
+                category: "필수·소비",
+                highlightTag: null,
+                title: "놓친 공제는 경정청구",
+                summary: "최근 5년 치 누락된 공제, 홈택스에서 직접 환급 신청 가능",
+                details: [
+                    { label: "대상 기간", text: "법정 신고기한으로부터 <strong>5년 이내</strong> (예: 과거 월세 세액공제, 중소기업 청년 감면, 인적공제, 의료비·기부금 등을 놓친 경우)" },
+                    { label: "신청 방법", text: "회사에 알리지 않고 국세청 홈택스 <strong>[세금신고 → 종합소득세 신고 → 근로소득 신고 → 경정청구]</strong>에서 본인 직접 신청 가능" },
+                    { label: "실전 팁", text: "이직하거나 서류를 제때 못 챙겨 포기했던 공제가 있다면 지금 바로 과거 연말정산 내역을 점검해 보세요.", isTip: true }
+                ]
+            },
+            {
+                id: 15,
+                num: "15",
+                category: "생활·건강",
+                highlightTag: "12/31 마감",
+                title: "국가건강검진 짝수년생 무료",
+                summary: "2026년은 짝수년도 출생자 대상, 12/31까지 미수검 주의",
+                details: [
+                    { label: "대상자", text: "<strong>2026년 짝수년도 출생자</strong> (직장가입자 비사무직은 매년 대상)" },
+                    { label: "핵심 팁", text: "12월 중순 이후에는 병원 예약이 조기 마감되는 경우가 매우 많습니다. 올해 안에 못 받으면 내년으로 이월 신청을 해야 하는 번거로움이 생기므로 지금 바로 국민건강보험공단(The건강보험 앱)에서 검진 기관을 예약하세요.", isTip: true }
+                ]
+            }
+        ];
+
+        // ==========================================
+        // 2. 상태 관리 및 LocalStorage 연동
+        // ==========================================
+        const STORAGE_KEY = 'dw_tax_checklist_2026_checked';
+        let checkedIds = new Set();
+        let openIds = new Set();
+        let activeCategory = 'all';
+        let isAllExpanded = false;
+
+        function loadState() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEY);
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    if (Array.isArray(parsed)) {
+                        checkedIds = new Set(parsed);
+                    }
+                }
+            } catch (e) {
+                console.warn('LocalStorage load failed:', e);
+            }
+        }
+
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify([...checkedIds]));
+            } catch (e) {
+                console.warn('LocalStorage save failed:', e);
+            }
+        }
+
+        // ==========================================
+        // 3. 실시간 D-Day 계산 (2026-12-31 기준)
+        // ==========================================
+        function updateDDay() {
+            const badge = document.getElementById('dday-badge');
+            const now = new Date();
+            const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+            const target = new Date(2026, 11, 31); // 2026년 12월 31일
+            const diffTime = target.getTime() - today.getTime();
+            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+
+            if (diffDays > 0) {
+                badge.textContent = `D-${diffDays}`;
+            } else if (diffDays === 0) {
+                badge.textContent = 'D-DAY (오늘 마감)';
+            } else {
+                badge.textContent = '2026년 마감 완료';
+            }
+        }
+
+        // ==========================================
+        // 4. 진행률 바 업데이트
+        // ==========================================
+        function updateProgress() {
+            const total = CHECKLIST_DATA.length;
+            const count = checkedIds.size;
+            const percent = Math.round((count / total) * 100);
+
+            document.getElementById('progress-count').textContent = `${count} / ${total}`;
+            document.getElementById('progress-percent').textContent = `${percent}%`;
+            document.getElementById('progress-bar').style.width = `${percent}%`;
+        }
+
+        // ==========================================
+        // 5. 토스트 메시지 표시
+        // ==========================================
+        let toastTimer = null;
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-msg');
+            toastMsg.textContent = msg;
+            toast.classList.remove('opacity-0');
+            toast.classList.add('opacity-100');
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100');
+                toast.classList.add('opacity-0');
+            }, 2000);
+        }
+
+        // ==========================================
+        // 6. 체크리스트 카드 렌더링
+        // ==========================================
+        function renderDetailsHTML(details) {
+            return details.map(d => {
+                if (d.isTable) {
+                    const rowsHTML = d.rows.map(r => `
+                        <tr class="${r.isTotal ? 'bg-gold-soft/80 font-bold text-navy' : 'border-b border-slate-100 text-ink'}">
+                            <td class="py-2 px-2.5 text-[12px]">${r.item}</td>
+                            <td class="py-2 px-2 text-[11.5px] text-center ${r.isTotal ? 'text-gold-dark' : 'text-muted'}">${r.rate}</td>
+                            <td class="py-2 px-2.5 text-[12px] text-right font-semibold">${r.amount}</td>
+                        </tr>
+                    `).join('');
+
+                    return `
+                        <div class="mt-2.5 mb-2.5">
+                            <div class="text-[11.5px] font-bold text-navy mb-1.5 flex items-center gap-1.5">
+                                <span class="w-1 h-3 rounded-full bg-gold"></span>
+                                <span>${d.label}</span>
+                            </div>
+                            <div class="rounded-xl border border-slate-200/80 overflow-hidden bg-white">
+                                <table class="w-full border-collapse">
+                                    <tbody>${rowsHTML}</tbody>
+                                </table>
+                            </div>
+                        </div>
+                    `;
+                }
+
+                let boxClass = 'bg-slate-50/80 border-slate-100';
+                let labelClass = 'text-navy';
+                if (d.isTip) {
+                    boxClass = 'bg-gold-soft/60 border-gold/25';
+                    labelClass = 'text-gold-dark';
+                } else if (d.isWarn) {
+                    boxClass = 'bg-rose-50/60 border-rose-200/50';
+                    labelClass = 'text-rose-700';
+                }
+
+                return `
+                    <div class="rounded-xl p-3 border ${boxClass}">
+                        <div class="text-[11.5px] font-bold ${labelClass} mb-1">${d.label}</div>
+                        <p class="text-[12.8px] leading-[1.6] text-ink/90">${d.text}</p>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderCards() {
+            const container = document.getElementById('checklist-container');
+            const filtered = activeCategory === 'all'
+                ? CHECKLIST_DATA
+                : CHECKLIST_DATA.filter(item => item.category === activeCategory);
+
+            container.innerHTML = filtered.map(item => {
+                const isChecked = checkedIds.has(item.id);
+                const isOpen = openIds.has(item.id);
+
+                return `
+                    <article
+                        data-id="${item.id}"
+                        class="checklist-card bg-white rounded-2xl border border-slate-200/70 shadow-card transition-all duration-200 overflow-hidden ${isChecked ? 'card-checked' : ''} ${isOpen ? 'card-open ring-1 ring-navy/15' : ''}"
+                    >
+                        <!-- 카드 상단 클릭 영역 -->
+                        <div class="card-header p-4 cursor-pointer select-none" onclick="toggleCard(${item.id})">
+                            <div class="flex items-start gap-3">
+                                <!-- 체크박스 버튼 -->
+                                <button
+                                    type="button"
+                                    aria-label="${item.title} 완료 체크"
+                                    onclick="toggleCheck(event, ${item.id})"
+                                    class="check-btn mt-0.5 w-6 h-6 rounded-lg border-2 flex items-center justify-center shrink-0 ${
+                                        isChecked
+                                            ? 'bg-navy border-navy text-white'
+                                            : 'bg-white border-slate-300 text-transparent hover:border-navy/50'
+                                    }"
+                                >
+                                    <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </button>
+
+                                <!-- 카드 본문 헤더 -->
+                                <div class="flex-1 min-w-0">
+                                    <!-- 배지 라인 -->
+                                    <div class="flex flex-wrap items-center gap-1.5 mb-1.5">
+                                        <span class="inline-flex items-center justify-center px-1.5 py-0.5 rounded-md text-[10.5px] font-extrabold tracking-tight ${
+                                            isChecked ? 'bg-slate-200 text-slate-500' : 'bg-navy text-gold-light'
+                                        }">
+                                            ${item.num}
+                                        </span>
+                                        <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-muted">
+                                            ${item.category}
+                                        </span>
+                                        ${item.highlightTag ? `
+                                            <span class="text-[10.5px] font-bold px-2 py-0.5 rounded-md bg-gold-soft text-gold-dark border border-gold/30">
+                                                ${item.highlightTag}
+                                            </span>
+                                        ` : ''}
+                                    </div>
+
+                                    <!-- 제목 -->
+                                    <h3 class="item-title text-[15.5px] font-bold text-ink leading-snug mb-1.5">
+                                        ${item.title}
+                                    </h3>
+
+                                    <!-- 한 줄 핵심 요약 -->
+                                    <div class="flex items-start gap-1.5 text-[12.8px] leading-snug ${isChecked ? 'text-slate-400' : 'text-navy/90 font-medium'}">
+                                        <span class="text-gold-dark font-bold shrink-0">→</span>
+                                        <span>${item.summary}</span>
+                                    </div>
+                                </div>
+
+                                <!-- 아코디언 화살표 -->
+                                <div class="mt-1 text-slate-400 shrink-0 pl-1">
+                                    <svg class="chevron-icon w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 아코디언 상세 내용 -->
+                        <div class="accordion-content ${isOpen ? 'open' : ''}">
+                            <div class="accordion-inner">
+                                <div class="px-4 pb-4 pt-1 border-t border-slate-100/90 space-y-2">
+                                    ${renderDetailsHTML(item.details)}
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+
+            updateToggleAllButtonUI();
+        }
+
+        // ==========================================
+        // 7. 인터랙션 핸들러
+        // ==========================================
+        function toggleCheck(event, id) {
+            event.stopPropagation();
+            if (checkedIds.has(id)) {
+                checkedIds.delete(id);
+            } else {
+                checkedIds.add(id);
+                if (checkedIds.size === CHECKLIST_DATA.length) {
+                    showToast('축하합니다! 15가지 연말정산 점검을 모두 완료했어요.');
+                }
+            }
+            saveState();
+            updateProgress();
+            renderCards();
+        }
+
+        function toggleCard(id) {
+            if (openIds.has(id)) {
+                openIds.delete(id);
+            } else {
+                openIds.add(id);
+            }
+            renderCards();
+        }
+
+        function updateToggleAllButtonUI() {
+            const visibleIds = (activeCategory === 'all'
+                ? CHECKLIST_DATA
+                : CHECKLIST_DATA.filter(i => i.category === activeCategory)
+            ).map(i => i.id);
+
+            const allVisibleOpen = visibleIds.length > 0 && visibleIds.every(id => openIds.has(id));
+            isAllExpanded = allVisibleOpen;
+
+            const textEl = document.getElementById('toggle-all-text');
+            const iconEl = document.getElementById('toggle-all-icon');
+
+            if (isAllExpanded) {
+                textEl.textContent = '전체 접기';
+                iconEl.style.transform = 'rotate(180deg)';
+            } else {
+                textEl.textContent = '전체 펼치기';
+                iconEl.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // 전체 펼치기 / 접기 버튼
+        document.getElementById('toggle-all-btn').addEventListener('click', () => {
+            const visibleIds = (activeCategory === 'all'
+                ? CHECKLIST_DATA
+                : CHECKLIST_DATA.filter(i => i.category === activeCategory)
+            ).map(i => i.id);
+
+            if (isAllExpanded) {
+                visibleIds.forEach(id => openIds.delete(id));
+            } else {
+                visibleIds.forEach(id => openIds.add(id));
+            }
+            renderCards();
+        });
+
+        // 카테고리 필터 탭 클릭
+        document.getElementById('category-tabs').addEventListener('click', (e) => {
+            const btn = e.target.closest('.filter-tab');
+            if (!btn) return;
+
+            activeCategory = btn.dataset.cat;
+
+            document.querySelectorAll('.filter-tab').forEach(tab => {
+                if (tab === btn) {
+                    tab.className = 'filter-tab active shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold transition-all bg-navy text-white shadow-sm';
+                } else {
+                    tab.className = 'filter-tab shrink-0 px-3.5 py-2 rounded-full text-xs font-medium transition-all bg-white text-muted border border-slate-200 hover:border-navy/30';
+                }
+            });
+
+            renderCards();
+        });
+
+        // 초기화 모달 제어
+        const resetModal = document.getElementById('reset-modal');
+        document.getElementById('reset-btn').addEventListener('click', () => {
+            if (checkedIds.size === 0) {
+                showToast('아직 체크된 항목이 없습니다.');
+                return;
+            }
+            resetModal.classList.remove('hidden');
+            resetModal.classList.add('flex');
+        });
+
+        document.getElementById('modal-cancel').addEventListener('click', () => {
+            resetModal.classList.add('hidden');
+            resetModal.classList.remove('flex');
+        });
+
+        document.getElementById('modal-confirm').addEventListener('click', () => {
+            checkedIds.clear();
+            saveState();
+            updateProgress();
+            renderCards();
+            resetModal.classList.add('hidden');
+            resetModal.classList.remove('flex');
+            showToast('체크 기록이 초기화되었습니다.');
+        });
+
+        resetModal.addEventListener('click', (e) => {
+            if (e.target === resetModal) {
+                resetModal.classList.add('hidden');
+                resetModal.classList.remove('flex');
+            }
+        });
+
+        // ==========================================
+        // 8. 초기 실행
+        // ==========================================
+        window.addEventListener('DOMContentLoaded', () => {
+            loadState();
+            updateDDay();
+            updateProgress();
+            renderCards();
+        });
+    </script>
+</body>
+</html>
