@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>주택담보대출 연말정산 세제혜택 완벽 가이드 | 디웰 재무파트너</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Noto Sans KR & Pretendard -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              DEFAULT: '#1E3F2B',
+              light: '#2A553B',
+              dark: '#142B1D',
+            },
+            bamboo: {
+              DEFAULT: '#3B7A57',
+              light: '#8FB399',
+              bg: '#F1F6F3',
+            },
+            navy: {
+              DEFAULT: '#1B365D',
+              light: '#274B80',
+            },
+            gold: {
+              DEFAULT: '#CDA983',
+              light: '#E2C9AE',
+              dark: '#B08A63',
+              bg: '#F8F3EC',
+            },
+            cream: {
+              DEFAULT: '#FBF9F5',
+              card: '#FFFFFF',
+              border: '#EAE4DA',
+            }
+          },
+          fontFamily: {
+            sans: ['Pretendard', 'Noto Sans KR', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FBF9F5;
+      color: #1F2937;
+      font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 커스텀 스크롤바 및 입력 숫자 화살표 정리 */
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+      opacity: 1;
+    }
+
+    /* 체크리스트 애니메이션 */
+    .check-card {
+      transition: all 0.2s ease;
+    }
+    .check-card:active {
+      transform: scale(0.99);
+    }
+
+    /* 인쇄 / PDF 저장 최적화 스타일 */
+    @media print {
+      body {
+        background-color: #FFFFFF !important;
+        color: #111827 !important;
+        padding: 0 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .shadow-sm, .shadow-md, .shadow-lg {
+        box-shadow: none !important;
+      }
+      .card-section {
+        border: 1px solid #D1D5DB !important;
+        break-inside: avoid;
+        margin-bottom: 16px !important;
+      }
+      header {
+        background: #1E3F2B !important;
+        color: #FFFFFF !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .badge-print {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-24 sm:pb-14">
+
+  <!-- 메인 컨테이너 (모바일 퍼스트 & 태블릿 최적화 최대 680px) -->
+  <div class="print-container max-w-[680px] mx-auto px-4 pt-4 sm:pt-8">
+
+    <!-- 1. 브랜드 헤더 섹션 -->
+    <header class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-forest via-forest to-navy text-white p-6 sm:p-8 shadow-lg mb-6">
+      <!-- 은은한 배경 장식 원 -->
+      <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-gold/15 blur-2xl pointer-events-none"></div>
+      <div class="absolute -bottom-20 -left-12 w-44 h-44 rounded-full bg-white/5 blur-xl pointer-events-none"></div>
+
+      <!-- 상단 브랜드 아이덴티티 바 -->
+      <div class="relative flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-white/15">
+        <div class="flex items-center gap-2">
+          <span class="inline-flex items-center justify-center px-2.5 py-1 rounded-lg bg-gold/20 border border-gold/40 text-gold font-bold text-xs tracking-wider">
+            D/W · Design your Wealth
+          </span>
+        </div>
+        <div class="text-xs sm:text-sm text-gold-light font-medium">
+          디웰 재무파트너 <span class="mx-1 opacity-50">|</span> 대나무숲 김대원 팀장
+        </div>
+      </div>
+
+      <!-- 메인 타이틀 -->
+      <div class="relative">
+        <div class="inline-block px-3 py-1 rounded-full bg-white/10 text-gold-light text-xs font-semibold mb-3">
+          장기주택저당차입금 이자상환액 소득공제 완벽 가이드
+        </div>
+        <h1 class="text-2xl sm:text-[28px] font-extrabold leading-snug tracking-tight mb-2">
+          주택담보대출(주담대)<br class="sm:hidden" /> 연말정산 세제혜택 안내
+        </h1>
+        <p class="text-xs sm:text-sm text-bamboo-light font-medium italic mb-3">
+          “금융을 이야기하기 전에, 당신의 이야기를 듣겠습니다.”
+        </p>
+        <p class="text-sm sm:text-base text-gray-200 leading-relaxed">
+          연간 최대 <strong class="text-gold-light font-semibold">2,000만 원 소득공제</strong> 한도부터 필수 요건, 신청 서류까지 한눈에 확인하고 예상 절세액을 계산해 보세요.
+        </p>
+      </div>
+
+      <!-- 핵심 요약 배너 -->
+      <div class="relative mt-6 grid grid-cols-2 gap-3 bg-black/20 backdrop-blur-sm rounded-2xl p-3.5 border border-white/10">
+        <div>
+          <p class="text-[11px] sm:text-xs text-gray-300">연간 최대 소득공제 한도</p>
+          <p class="text-lg sm:text-xl font-extrabold text-gold mt-0.5">최대 2,000만 원</p>
+        </div>
+        <div class="border-l border-white/15 pl-3.5">
+          <p class="text-[11px] sm:text-xs text-gray-300">공제 대상 항목</p>
+          <p class="text-sm sm:text-base font-bold text-white mt-1">원금 제외 ‘납부 이자’</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- 안내 참고 배너 -->
+    <div class="card-section rounded-2xl bg-gold-bg border border-gold/40 px-4 py-3.5 mb-6 flex items-start gap-3">
+      <div class="mt-0.5 text-forest shrink-0">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+        </svg>
+      </div>
+      <p class="text-xs sm:text-sm text-gray-700 leading-relaxed">
+        <strong class="text-forest font-bold">근로소득자 전용 혜택:</strong> 연말정산 소득공제는 근로소득자 대상 제도입니다. 프리랜서·개인사업자(사업소득자)는 종합소득세 신고 시 일반 소득공제 대상에서 제외됩니다.
+      </p>
+    </div>
+
+    <!-- =========================================================
+         SECTION 1: 내 공제 자격 & 예상 절세액 간편 시뮬레이터
+    ========================================================== -->
+    <section class="card-section rounded-3xl bg-white border border-cream-border shadow-sm p-5 sm:p-7 mb-6">
+      <div class="flex items-center justify-between mb-1">
+        <span class="text-xs font-bold tracking-wider uppercase text-gold-dark">STEP 01 · INTERACTIVE SIMULATOR</span>
+        <span class="text-xs font-medium text-gray-400">실시간 자동 계산</span>
+      </div>
+      <h2 class="text-lg sm:text-xl font-extrabold text-navy mb-2">
+        내 공제 자격 &amp; 예상 절세액 간편 시뮬레이터
+      </h2>
+      <p class="text-xs sm:text-sm text-gray-500 mb-5">
+        현재 보유하신 대출 조건을 선택하시면 공제 가능 여부와 예상 환급(절세) 효과를 즉시 계산해 드립니다.
+      </p>
+
+      <div class="space-y-4">
+        <!-- 1. 기본 자격 여부 -->
+        <div class="p-3.5 rounded-2xl bg-cream border border-cream-border">
+          <label class="block text-xs sm:text-sm font-bold text-gray-800 mb-2">
+            1. 근로소득자이며, 12월 31일 기준 1주택 이하 세대주인가요?
+          </label>
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" data-group="eligibleOwner" data-value="yes" onclick="setSimOption('eligibleOwner', 'yes')"
+              class="sim-btn-eligibleOwner py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold border transition-all bg-forest text-white border-forest shadow-sm">
+              예 (세대주 또는 실거주 세대원*)
+            </button>
+            <button type="button" data-group="eligibleOwner" data-value="no" onclick="setSimOption('eligibleOwner', 'no')"
+              class="sim-btn-eligibleOwner py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold border transition-all bg-white text-gray-600 border-gray-200 hover:bg-gray-50">
+              아니오 (다주택 / 비근로자)
+            </button>
+          </div>
+          <p class="text-[11px] text-gray-500 mt-1.5">* 세대원은 세대주가 주택자금 공제를 받지 않고, 세대원 본인이 실제 거주할 때 가능</p>
+        </div>
+
+        <!-- 2. 취득 당시 기준시가 -->
+        <div class="p-3.5 rounded-2xl bg-cream border border-cream-border">
+          <label class="block text-xs sm:text-sm font-bold text-gray-800 mb-2">
+            2. 주택 취득 당시 공시 ‘기준시가’ 요건을 충족하나요?
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            <button type="button" data-group="priceCap" data-value="600" onclick="setSimOption('priceCap', '600')"
+              class="sim-btn-priceCap py-2.5 px-3 rounded-xl text-xs font-semibold border transition-all bg-forest text-white border-forest shadow-sm">
+              6억 원 이하<br/><span class="text-[10px] font-normal opacity-90">(2024년 이후 취득)</span>
+            </button>
+            <button type="button" data-group="priceCap" data-value="500" onclick="setSimOption('priceCap', '500')"
+              class="sim-btn-priceCap py-2.5 px-3 rounded-xl text-xs font-semibold border transition-all bg-white text-gray-600 border-gray-200 hover:bg-gray-50">
+              5억 원 이하<br/><span class="text-[10px] font-normal opacity-80">(2019~2023년 취득)</span>
+            </button>
+            <button type="button" data-group="priceCap" data-value="over" onclick="setSimOption('priceCap', 'over')"
+              class="sim-btn-priceCap py-2.5 px-3 rounded-xl text-xs font-semibold border transition-all bg-white text-gray-600 border-gray-200 hover:bg-gray-50">
+              기준 초과 / 오피스텔<br/><span class="text-[10px] font-normal opacity-80">(공제 대상 제외)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3. 등기일로부터 3개월 이내 차입 여부 -->
+        <div class="p-3.5 rounded-2xl bg-cream border border-cream-border">
+          <label class="block text-xs sm:text-sm font-bold text-gray-800 mb-2">
+            3. 소유권이전등기일로부터 3개월 이내 실행된 대출인가요?
+          </label>
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" data-group="within3m" data-value="yes" onclick="setSimOption('within3m', 'yes')"
+              class="sim-btn-within3m py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold border transition-all bg-forest text-white border-forest shadow-sm">
+              예 (3개월 이내 실행)
+            </button>
+            <button type="button" data-group="within3m" data-value="no" onclick="setSimOption('within3m', 'no')"
+              class="sim-btn-within3m py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold border transition-all bg-white text-gray-600 border-gray-200 hover:bg-gray-50">
+              아니오 (3개월 경과 후 대출)
+            </button>
+          </div>
+        </div>
+
+        <!-- 4. 상환기간 및 금리/상환 방식 -->
+        <div class="p-3.5 rounded-2xl bg-cream border border-cream-border">
+          <label for="loanTier" class="block text-xs sm:text-sm font-bold text-gray-800 mb-2">
+            4. 대출 상환기간 및 금리·상환 방식 선택
+          </label>
+          <select id="loanTier" onchange="calculateTaxSavings()"
+            class="w-full rounded-xl border border-gray-300 bg-white px-3.5 py-3 text-xs sm:text-sm font-semibold text-gray-800 focus:outline-none focus:ring-2 focus:ring-forest">
+            <option value="2000">15년 이상 + 고정금리 + 비거치식 분할상환 (한도 2,000만 원)</option>
+            <option value="1800">15년 이상 + 고정금리 또는 비거치식 중 1개 충족 (한도 1,800만 원)</option>
+            <option value="800">15년 이상 + 기타 대출 (변동금리 + 거치식 등 / 한도 800만 원)</option>
+            <option value="600">10~15년 미만 + 고정금리 또는 비거치식 충족 (한도 600만 원)</option>
+          </select>
+        </div>
+
+        <!-- 5. 연간 납부 이자액 & 적용 세율 구간 -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-2xl bg-cream border border-cream-border">
+            <label for="annualInterest" class="block text-xs sm:text-sm font-bold text-gray-800 mb-1.5">
+              5. 올해 납부한 대출 이자 총액
+            </label>
+            <div class="relative flex items-center">
+              <input type="number" id="annualInterest" value="800" min="0" max="10000" step="10" oninput="syncInterestFromInput()"
+                class="w-full rounded-xl border border-gray-300 bg-white pl-3.5 pr-14 py-2.5 text-base font-bold text-navy focus:outline-none focus:ring-2 focus:ring-forest" />
+              <span class="absolute right-3.5 text-xs sm:text-sm font-bold text-gray-500">만 원</span>
+            </div>
+            <input type="range" id="annualInterestRange" value="800" min="0" max="2500" step="10" oninput="syncInterestFromRange()"
+              class="w-full mt-2.5 accent-forest cursor-pointer" />
+            <div class="flex justify-between text-[10px] text-gray-400 mt-0.5">
+              <span>0원</span>
+              <span>1,000만 원</span>
+              <span>2,500만 원+</span>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-cream border border-cream-border">
+            <label for="taxBracket" class="block text-xs sm:text-sm font-bold text-gray-800 mb-1.5">
+              6. 본인의 소득세율 구간 <span class="font-normal text-gray-500">(지방세 포함)</span>
+            </label>
+            <select id="taxBracket" onchange="calculateTaxSavings()"
+              class="w-full rounded-xl border border-gray-300 bg-white px-3 py-2.5 text-xs sm:text-sm font-semibold text-gray-800 focus:outline-none focus:ring-2 focus:ring-forest">
+              <option value="0.066">6.6% (과세표준 1,400만 원 이하)</option>
+              <option value="0.165">16.5% (과세표준 5,000만 원 이하)</option>
+              <option value="0.264" selected>26.4% (과세표준 8,800만 원 이하)</option>
+              <option value="0.385">38.5% (과세표준 1.5억 원 이하)</option>
+              <option value="0.418">41.8% (과세표준 3억 원 이하)</option>
+            </select>
+            <p class="text-[11px] text-gray-500 mt-1">과세표준 기준(총급여에서 각종 공제 차감 후)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 시뮬레이션 결과 박스 -->
+      <div id="simResultBox" class="mt-6 rounded-2xl bg-gradient-to-br from-navy to-forest text-white p-5 sm:p-6 shadow-md transition-all">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-3.5 mb-4 border-b border-white/15">
+          <span id="simStatusBadge" class="badge-print inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold text-forest-dark text-xs font-extrabold">
+            ✓ 공제 대상 요건 충족
+          </span>
+          <span class="text-xs text-gray-300">장기주택저당차입금 이자상환액 공제</span>
+        </div>
+
+        <div id="simEligibleContent">
+          <div class="grid grid-cols-2 gap-3 mb-4">
+            <div class="bg-white/10 rounded-xl p-3">
+              <p class="text-[11px] text-gray-300">내 대출 최대 공제 한도</p>
+              <p id="resMaxLimit" class="text-base sm:text-lg font-bold text-white mt-0.5">2,000만 원</p>
+            </div>
+            <div class="bg-white/10 rounded-xl p-3">
+              <p class="text-[11px] text-gray-300">실제 소득공제 적용액</p>
+              <p id="resAppliedDeduction" class="text-base sm:text-lg font-bold text-gold-light mt-0.5">800만 원</p>
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-black/25 border border-gold/40 p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+              <p class="text-xs text-gold-light font-semibold">예상 연말정산 절세(환급) 효과</p>
+              <p class="text-[11px] text-gray-300 mt-0.5">납부한 결정세액 한도 내에서 환급됩니다</p>
+            </div>
+            <div class="text-left sm:text-right">
+              <span id="resTaxSaved" class="text-2xl sm:text-3xl font-extrabold text-gold tracking-tight">약 211만 원</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="simIneligibleContent" class="hidden py-2">
+          <p id="simIneligibleReason" class="text-sm sm:text-base font-bold text-gold-light mb-1">
+            선택하신 조건으로는 주택담보대출 이자 소득공제 대상에 해당하지 않습니다.
+          </p>
+          <p class="text-xs text-gray-200 leading-relaxed">
+            근로소득자·1주택 이하 세대주 요건, 취득 당시 기준시가(6억 원/5억 원 이하), 등기일로부터 3개월 이내 대출 실행 요건을 모두 충족해야 공제가 가능합니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: 지인 공유 유도 배너 섹션
+    ========================================================== -->
+    <section class="no-print card-section rounded-3xl bg-gradient-to-r from-bamboo-bg via-gold-bg to-bamboo-bg border border-bamboo/25 shadow-sm p-5 sm:p-7 mb-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="space-y-1.5">
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-bamboo/15 text-forest text-xs font-bold">
+            <span>💌 함께 챙기는 절세 혜택</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-extrabold text-forest">
+            주변에 주택담보대출을 이용 중인 가족·지인이 계신가요?
+          </h2>
+          <p class="text-xs sm:text-sm text-gray-700 leading-relaxed">
+            아는 만큼 돌려받는 연말정산 이자 소득공제! 요건을 몰라 혜택을 놓치는 일이 없도록, 똑같이 주담대를 이용 중인 주변 분들께도 이 안내 페이지를 공유해 주세요.
+          </p>
+        </div>
+
+        <button type="button" onclick="shareGuide()"
+          class="shrink-0 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-bamboo hover:bg-forest text-white font-bold text-xs sm:text-sm shadow-sm transition-all active:scale-95 cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path>
+          </svg>
+          안내 페이지 공유하기
+        </button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FOOTER & CLOSING CARD (디웰 재무파트너 · 김대원 팀장)
+    ========================================================== -->
+    <footer class="card-section rounded-3xl bg-forest text-white p-6 sm:p-7 shadow-md">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-5 border-b border-white/15">
+        <div>
+          <span class="inline-block text-[11px] font-bold tracking-wider uppercase text-gold mb-1">
+            D/W · Design your Wealth
+          </span>
+          <h3 class="text-lg font-extrabold text-white">
+            디웰 재무파트너 <span class="text-gold-light font-semibold">| 대나무숲 김대원 팀장</span>
+          </h3>
+          <p class="text-xs text-bamboo-light mt-1">
+            “금융을 이야기하기 전에, 당신의 이야기를 듣겠습니다.”
+          </p>
+        </div>
+        <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 text-xs text-gold-light font-medium w-fit">
+          <span>1:1 맞춤형 대출 · 연말정산 절세 점검</span>
+        </div>
+      </div>
+
+      <p class="text-xs sm:text-sm text-gray-200 leading-relaxed mt-4">
+        내 대출 조건이 공제 대상인지 헷갈리거나, 대환대출·공동명의 지분·금리 및 상환 구조 점검이 필요하시다면 언제든 편하게 연락 주세요.
+      </p>
+
+      <!-- 바로 전화 연결 CTA 카드 -->
+      <div class="mt-5 rounded-2xl bg-black/25 border border-gold/40 p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div>
+          <p class="text-xs text-gold-light font-semibold">대나무숲 김대원 팀장 직통 상담</p>
+          <p class="text-lg sm:text-xl font-extrabold text-white tracking-wide mt-0.5">010-6616-9646</p>
+        </div>
+        <a href="tel:010-6616-9646"
+          class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-gold hover:bg-gold-light text-forest-dark font-extrabold text-sm shadow-md transition-all active:scale-95">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+          </svg>
+          010-6616-9646 바로 전화 연결
+        </a>
+      </div>
+
+      <!-- 유틸리티 액션 버튼 (공유하기, 인쇄/PDF 저장, 체크 초기화) -->
+      <div class="no-print mt-4 pt-4 border-t border-white/10 flex flex-wrap items-center gap-2.5">
+        <button type="button" onclick="shareGuide()"
+          class="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-bamboo hover:bg-bamboo/90 text-white font-bold text-xs sm:text-sm transition-colors shadow-sm cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path>
+          </svg>
+          지인에게 공유하기
+        </button>
+
+        <button type="button" onclick="window.print()"
+          class="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-white/15 text-white font-semibold text-xs sm:text-sm hover:bg-white/25 transition-colors cursor-pointer">
+          <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+          </svg>
+          PDF 저장 / 인쇄
+        </button>
+
+        <button type="button" onclick="resetAllChecks()"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-white/10 text-gray-200 font-medium text-xs sm:text-sm hover:bg-white/20 transition-colors cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+          </svg>
+          체크 초기화
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- 토스트 알림 (공유 링크 복사 완료 안내) -->
+  <div id="shareToast"
+    class="no-print fixed bottom-20 sm:bottom-8 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-2xl bg-navy text-white text-xs sm:text-sm font-semibold shadow-xl border border-gold/40 opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2 whitespace-nowrap">
+    <span class="text-gold">✓</span>
+    <span id="shareToastMsg">안내 문구와 링크가 복사되었습니다. 카카오톡 등에 붙여넣어 공유해 주세요!</span>
+  </div>
+
+  <!-- 모바일 하단 고정 퀵 액션 바 (전화 연결 + 공유하기 + 인쇄) -->
+  <div class="no-print fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-cream-border px-3 py-2.5 flex items-center justify-between gap-2 sm:hidden z-40 shadow-lg">
+    <a href="tel:010-6616-9646"
+      class="flex-1 py-2.5 px-3 rounded-xl bg-forest text-white text-xs font-extrabold flex items-center justify-center gap-1.5 shadow-sm active:bg-forest-dark">
+      <svg class="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+      </svg>
+      전화 상담 연결
+    </a>
+    <button type="button" onclick="shareGuide()"
+      class="flex-1 py-2.5 px-3 rounded-xl bg-bamboo text-white text-xs font-bold flex items-center justify-center gap-1.5 shadow-sm active:bg-forest">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path>
+      </svg>
+      공유하기
+    </button>
+    <button type="button" onclick="window.print()" aria-label="PDF 저장 및 인쇄"
+      class="p-2.5 rounded-xl border border-gray-300 bg-cream text-gray-700 active:bg-gray-100">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+      </svg>
+    </button>
+  </div>
+
+  <!-- 인터랙티브 스크립트 -->
+  <script>
+    // 시뮬레이터 상태 객체
+    const simState = {
+      eligibleOwner: 'yes',
+      priceCap: '600',
+      within3m: 'yes'
+    };
+
+    // 버튼 토글 상태 업데이트
+    function setSimOption(group, value) {
+      simState[group] = value;
+      const buttons = document.querySelectorAll(`.sim-btn-${group}`);
+      buttons.forEach(btn => {
+        const isSelected = btn.getAttribute('data-value') === value;
+        if (isSelected) {
+          btn.classList.remove('bg-white', 'text-gray-600', 'border-gray-200', 'hover:bg-gray-50');
+          btn.classList.add('bg-forest', 'text-white', 'border-forest', 'shadow-sm');
+        } else {
+          btn.classList.remove('bg-forest', 'text-white', 'border-forest', 'shadow-sm');
+          btn.classList.add('bg-white', 'text-gray-600', 'border-gray-200', 'hover:bg-gray-50');
+        }
+      });
+      calculateTaxSavings();
+    }
+
+    // 숫자 콤마 포맷팅
+    function formatNumber(num) {
+      return Math.round(num).toLocaleString('ko-KR');
+    }
+
+    // 이자 입력창 & 슬라이더 양방향 동기화
+    function syncInterestFromInput() {
+      const inputVal = Math.max(0, parseFloat(document.getElementById('annualInterest').value) || 0);
+      const rangeEl = document.getElementById('annualInterestRange');
+      rangeEl.value = Math.min(2500, inputVal);
+      calculateTaxSavings();
+    }
+
+    function syncInterestFromRange() {
+      const rangeVal = document.getElementById('annualInterestRange').value;
+      document.getElementById('annualInterest').value = rangeVal;
+      calculateTaxSavings();
+    }
+
+    // 예상 절세액 계산 함수
+    function calculateTaxSavings() {
+      const statusBadge = document.getElementById('simStatusBadge');
+      const eligibleContent = document.getElementById('simEligibleContent');
+      const ineligibleContent = document.getElementById('simIneligibleContent');
+      const ineligibleReason = document.getElementById('simIneligibleReason');
+
+      // 필수 요건 판정
+      let isEligible = true;
+      let reasonMsg = '';
+
+      if (simState.eligibleOwner === 'no') {
+        isEligible = false;
+        reasonMsg = '근로소득자 및 12월 31일 기준 1주택 이하 세대주(또는 실거주 세대원) 요건이 필요합니다.';
+      } else if (simState.priceCap === 'over') {
+        isEligible = false;
+        reasonMsg = '취득 당시 기준시가 6억 원(2023년 이전 취득분은 5억 원) 초과 주택 및 오피스텔은 공제 대상에서 제외됩니다.';
+      } else if (simState.within3m === 'no') {
+        isEligible = false;
+        reasonMsg = '소유권이전등기일(보존등기일)로부터 3개월 이내에 실행된 주택 구입 목적 대출만 공제 가능합니다.';
+      }
+
+      if (!isEligible) {
+        statusBadge.className = 'badge-print inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-500/90 text-white text-xs font-extrabold';
+        statusBadge.textContent = '✕ 공제 대상 제외';
+        eligibleContent.classList.add('hidden');
+        ineligibleContent.classList.remove('hidden');
+        ineligibleReason.textContent = reasonMsg;
+        return;
+      }
+
+      // 공제 가능 시 한도 및 절세액 계산
+      statusBadge.className = 'badge-print inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold text-forest-dark text-xs font-extrabold';
+      statusBadge.textContent = '✓ 공제 대상 요건 충족';
+      eligibleContent.classList.remove('hidden');
+      ineligibleContent.classList.add('hidden');
+
+      const maxLimit = parseFloat(document.getElementById('loanTier').value) || 0;
+      const annualInterest = Math.max(0, parseFloat(document.getElementById('annualInterest').value) || 0);
+      const taxRate = parseFloat(document.getElementById('taxBracket').value) || 0;
+
+      const appliedDeduction = Math.min(maxLimit, annualInterest);
+      const estimatedSavings = appliedDeduction * taxRate;
+
+      document.getElementById('resMaxLimit').textContent = `${formatNumber(maxLimit)}만 원`;
+      document.getElementById('resAppliedDeduction').textContent = `${formatNumber(appliedDeduction)}만 원`;
+
+      if (estimatedSavings >= 1) {
+        document.getElementById('resTaxSaved').textContent = `약 ${formatNumber(estimatedSavings)}만 원`;
+      } else if (estimatedSavings > 0) {
+        document.getElementById('resTaxSaved').textContent = `약 ${formatNumber(estimatedSavings * 10000)}원`;
+      } else {
+        document.getElementById('resTaxSaved').textContent = '0원';
+      }
+    }
+
+    // 5가지 필수 요건 체크리스트 진행률 업데이트
+    function updateReqProgress() {
+      const checkboxes = document.querySelectorAll('.req-checkbox');
+      const checkedCount = Array.from(checkboxes).filter(cb => cb.checked).length;
+      const badge = document.getElementById('reqProgressBadge');
+      const successBanner = document.getElementById('reqSuccessBanner');
+
+      checkboxes.forEach(cb => {
+        const card = cb.closest('.check-card');
+        if (cb.checked) {
+          card.classList.add('border-forest', 'bg-gold-bg/50');
+          card.classList.remove('border-gray-200', 'bg-cream/60');
+        } else {
+          card.classList.remove('border-forest', 'bg-gold-bg/50');
+          card.classList.add('border-gray-200', 'bg-cream/60');
+        }
+      });
+
+      if (checkedCount === checkboxes.length) {
+        badge.className = 'badge-print px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-forest text-gold-light';
+        badge.textContent = '5 / 5 공제 요건 충족!';
+        successBanner.classList.remove('hidden');
+      } else {
+        badge.className = 'badge-print px-2.5 py-0.5 rounded-full text-xs font-bold bg-gray-100 text-gray-600';
+        badge.textContent = `${checkedCount} / 5 충족 확인`;
+        successBanner.classList.add('hidden');
+      }
+    }
+
+    // 제출 서류 체크리스트 진행률 업데이트
+    function updateDocProgress() {
+      const checkboxes = document.querySelectorAll('.doc-checkbox');
+      const checkedCount = Array.from(checkboxes).filter(cb => cb.checked).length;
+      document.getElementById('docProgressText').textContent = `${checkedCount} / ${checkboxes.length} 준비됨`;
+    }
+
+    // 전체 체크박스 및 시뮬레이터 초기화
+    function resetAllChecks() {
+      document.querySelectorAll('.req-checkbox, .doc-checkbox').forEach(cb => {
+        cb.checked = false;
+      });
+      updateReqProgress();
+      updateDocProgress();
+
+      // 시뮬레이터 기본값 복원
+      setSimOption('eligibleOwner', 'yes');
+      setSimOption('priceCap', '600');
+      setSimOption('within3m', 'yes');
+      document.getElementById('loanTier').value = '2000';
+      document.getElementById('annualInterest').value = '800';
+      document.getElementById('annualInterestRange').value = '800';
+      document.getElementById('taxBracket').value = '0.264';
+      calculateTaxSavings();
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // 토스트 메시지 표시
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('shareToast');
+      const toastMsg = document.getElementById('shareToastMsg');
+      if (message) toastMsg.textContent = message;
+
+      toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-2');
+      }, 3200);
+    }
+
+    // 안내 페이지 공유하기 (모바일 Web Share API + 클립보드 폴백)
+    async function shareGuide() {
+      const shareTitle = '주택담보대출(주담대) 연말정산 세제혜택 안내 | 디웰 재무파트너';
+      const shareText = '[디웰 재무파트너 · 대나무숲 김대원 팀장]\n주택담보대출 연말정산 이자 소득공제(최대 2,000만 원) 요건 및 예상 절세액 계산기 가이드입니다. 주변 주담대 이용하시는 분들과 함께 확인해 보세요!';
+      const shareUrl = window.location.href;
+
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: shareTitle,
+            text: shareText,
+            url: shareUrl
+          });
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+
+      // PC 브라우저 및 Web Share API 미지원 환경 폴백: 클립보드 복사
+      const copyPayload = `${shareText}\n${shareUrl}`;
+      try {
+        const textArea = document.createElement('textarea');
+        textArea.value = copyPayload;
+        textArea.style.position = 'fixed';
+        textArea.style.left = '-9999px';
+        document.body.appendChild(textArea);
+        textArea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textArea);
+        showToast('안내 문구와 페이지 링크가 복사되었습니다. 카카오톡 등에 붙여넣어 공유해 주세요!');
+      } catch (e) {
+        showToast('브라우저 주소창의 링크를 복사해 지인분께 공유해 주세요.');
+      }
+    }
+
+    // 초기 렌더링 실행
+    window.addEventListener('DOMContentLoaded', () => {
+      calculateTaxSavings();
+      updateReqProgress();
+      updateDocProgress();
+    });
+  </script>
+</body>
+</html>
