@@ -133,7 +133,7 @@
     /* Sticky Back Bar (inside flows) */
     .back-bar {
       position: sticky;
-      top: 0;
+      top: 48px;
       z-index: 30;
       background: rgba(251, 249, 245, 0.96);
       backdrop-filter: blur(8px);
@@ -238,8 +238,8 @@
     }
 
     .sit-card.primary {
-      background: linear-gradient(155deg, var(--forest) 0%, #265037 100%);
-      border-color: var(--forest);
+      background: #EBF3EE;
+      border-color: #3B7A57;
       color: #FFFFFF;
     }
 
@@ -591,8 +591,8 @@
     }
 
     .seg-btn.active {
-      background: var(--forest);
-      border-color: var(--forest);
+      background: #EBF3EE;
+      border-color: #3B7A57;
       color: #FFFFFF;
     }
 
@@ -1095,8 +1095,8 @@
     }
 
     .doc-chip.active {
-      background: var(--forest);
-      border-color: var(--forest);
+      background: #EBF3EE;
+      border-color: #3B7A57;
       color: #FFFFFF;
     }
 
@@ -2013,8 +2013,8 @@
     }
     .wz-opt:active { transform: scale(0.985); }
     .wz-opt.primary {
-      background: linear-gradient(135deg, #1E3F2B, #2E6042);
-      border-color: #1E3F2B;
+      background: #EBF3EE;
+      border-color: #3B7A57;
       color: #FBF9F5;
     }
     .wz-opt.primary .wz-opt-sub { color: rgba(251, 249, 245, 0.82); }
@@ -2208,6 +2208,7 @@
     .unknown-call-btn {
       width: 100%;
       border: none;
+      text-decoration: none;
       border-radius: 10px;
       padding: 11px 12px;
       background: linear-gradient(135deg, var(--forest), var(--bamboo));
@@ -2299,8 +2300,8 @@
       border-radius: 9px;
     }
     .veh-btn.active {
-      background: linear-gradient(135deg, var(--forest), var(--bamboo));
-      border-color: var(--forest);
+      background: #EBF3EE;
+      border-color: #3B7A57;
       color: #FBF9F5;
       box-shadow: 0 3px 10px rgba(30, 63, 43, 0.16);
     }
@@ -2562,10 +2563,786 @@
       .home-share-btn, .mini-share-btn { display: none !important; }
     }
 
+    /* ===== Persistent Top Sticky Bar ===== */
+    .quick-sticky-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      height: 48px;
+      padding: 0 12px;
+      background: #1E3F2B;
+      border-bottom: 2px solid #CDA983;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(30, 63, 43, 0.18);
+    }
+    .qsb-title {
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      min-width: 0;
+      flex: 1;
+    }
+    .qsb-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .qsb-btn {
+      appearance: none;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 7px 11px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 800;
+      line-height: 1;
+      white-space: nowrap;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+      transition: transform 0.1s ease, opacity 0.14s ease;
+    }
+    .qsb-btn:active { transform: scale(0.96); }
+    .qsb-btn--tel {
+      background: #FFFFFF;
+      border: 1px solid #EAE4D8;
+      color: #1E3F2B;
+    }
+    .qsb-btn--kakao {
+      background: #FEE500;
+      border: 1px solid #E6CE00;
+      color: #191919;
+    }
+    @media (max-width: 390px) {
+      .quick-sticky-bar { padding: 0 10px; gap: 6px; }
+      .qsb-title { font-size: 12.2px; }
+      .qsb-btn { padding: 6px 8px; font-size: 11px; }
+    }
+    @media print {
+      .quick-sticky-bar { display: none !important; }
+    }
+    .unknown-gen-trigger {
+      width: 100%;
+      margin-top: 2px;
+      border: 1px dashed #9EB6A4;
+      background: #F4F9F5;
+      color: var(--forest);
+      font-size: 12.5px;
+      font-weight: 800;
+    }
+    .unknown-gen-trigger.active {
+      background: #EBF3EE;
+      border-style: solid;
+      border-color: #3B7A57;
+      color: #FBF9F5;
+    }
+    @media print {
+      .unknown-gen-trigger, #tUnknownGenCard, #dUnknownGenCard { display: none !important; }
+    }
+    /* ===== Sticky Expected Amount Bar (Flow 1 Only) ===== */
+    .sticky-est-bar {
+      position: sticky;
+      top: 48px;
+      z-index: 35;
+      min-height: 40px;
+      padding: 7px 13px;
+      background: #FDF6E9;
+      border-bottom: 2px solid #CDA983;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      box-shadow: 0 4px 10px rgba(30, 63, 43, 0.10);
+    }
+    .sticky-est-bar.hidden { display: none !important; }
+    .seb-label {
+      display: inline-block;
+      background: #1E3F2B;
+      color: #FBF9F5;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      min-width: 0;
+      max-width: 56%;
+    }
+    .seb-amt {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #1E3F2B;
+      letter-spacing: -0.025em;
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+    .app-shell.has-est-bar #view-hospital .back-bar {
+      top: 86px;
+    }
+    /* ===== Home 3-Step Usage Guide Card ===== */
+    .home-guide-box {
+      background: #FFFEFC;
+      border: 1px solid #DFD7C8;
+      border-radius: 14px;
+      padding: 11px 12px;
+      margin: 2px 0 12px;
+      box-shadow: 0 2px 8px rgba(30, 63, 43, 0.04);
+    }
+    .home-guide-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #1E3F2B;
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .home-guide-title::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #CDA983;
+      display: inline-block;
+    }
+    .home-guide-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+    .home-guide-step {
+      background: #FBF9F5;
+      border: 1px solid #EAE3D5;
+      border-radius: 10px;
+      padding: 8px 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 4px;
+    }
+    .hgs-num {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #1E3F2B;
+      color: #FBF9F5;
+      font-size: 11px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+    .hgs-txt {
+      font-size: 10.8px;
+      font-weight: 700;
+      color: #2A3C31;
+      line-height: 1.28;
+      word-break: keep-all;
+    }
+    @media print {
+      .sticky-est-bar { display: none !important; }
+    }
+    /* ===== v8 Minimal Icon + Title Choice Button System ===== */
+    .sit-card {
+      padding: 13px 15px !important;
+      align-items: center !important;
+    }
+    .sit-text {
+      display: flex;
+      align-items: center;
+    }
+    .sit-title {
+      font-size: 15px !important;
+      line-height: 1.25 !important;
+    }
+    .sit-sub, .hmc-sub, .hcta-sub, .home-share-sub, .wz-opt-sub {
+      display: none !important;
+    }
+    .home-mini-card {
+      padding: 11px 6px !important;
+      gap: 6px !important;
+    }
+    .home-advisor-cta {
+      padding: 13px 15px !important;
+      align-items: center !important;
+    }
+    .hcta-left {
+      gap: 3px !important;
+    }
+    .home-share-btn {
+      padding: 11px 14px !important;
+    }
+    .wz-opt {
+      padding: 12px 13px !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 10px !important;
+      text-align: left !important;
+    }
+    .wz-opt-ico {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: #F3EFE6;
+      color: #1E3F2B;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+    .wz-opt.primary .wz-opt-ico {
+      background: #E6F0E9;
+    }
+    .wz-opt.warn-opt .wz-opt-ico {
+      background: #FDF2EA;
+    }
+    .wz-opt-title {
+      flex: 1;
+      min-width: 0;
+      font-size: 14px !important;
+      font-weight: 800 !important;
+      line-height: 1.28 !important;
+      color: var(--forest-dark);
+      margin: 0 !important;
+    }
+    .wz-opt-arr {
+      font-size: 18px;
+      font-weight: 700;
+      color: #9AA79D;
+      flex-shrink: 0;
+      line-height: 1;
+    }
+    .veh-btn {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 5px !important;
+      font-size: 13px !important;
+      font-weight: 800 !important;
+      padding: 10px 8px !important;
+      white-space: nowrap !important;
+    }
+    .veh-btn .veh-caret {
+      font-size: 11px;
+      opacity: 0.72;
+    }
+    /* ===== v9 Soft Selection Theme (Global Override: No Dark Green Solid Active Pills) ===== */
+    .mode-btn,
+    .tap-chip,
+    .seg-btn,
+    .doc-chip,
+    .rg-tab,
+    .veh-btn,
+    .unknown-gen-trigger {
+      background: #FFFFFF !important;
+      border: 1px solid #E2DDD3 !important;
+      color: #2A3B31 !important;
+      box-shadow: none !important;
+    }
+    .mode-btn.active,
+    .tap-chip.active,
+    .seg-btn.active,
+    .doc-chip.active,
+    .rg-tab.active,
+    .veh-btn.active,
+    .unknown-gen-trigger.active {
+      background: #EBF3EE !important;
+      border: 1.5px solid #3B7A57 !important;
+      color: #1E3F2B !important;
+      font-weight: 800 !important;
+      box-shadow: 0 2px 6px rgba(59, 122, 87, 0.10) !important;
+    }
+    .seg-btn.active small,
+    .tap-chip.active small,
+    .veh-btn.active small {
+      color: #3B7A57 !important;
+    }
+    /* Accordion item cards for Car Inpatient & Insurer Directory */
+    .v9-acc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .v9-acc-item {
+      border: 1px solid #E2DDD3;
+      border-radius: 13px;
+      background: #FFFFFF;
+      overflow: hidden;
+    }
+    .v9-acc-btn {
+      width: 100%;
+      appearance: none;
+      border: none;
+      background: #FFFFFF;
+      color: #1E3F2B;
+      padding: 13px 13px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: left;
+      cursor: pointer;
+    }
+    .v9-acc-btn.open {
+      background: #EBF3EE;
+      color: #1E3F2B;
+      border-bottom: 1px solid #C8DDD0;
+    }
+    .v9-acc-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex: 1;
+    }
+    .v9-acc-ico {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: #F4F1EA;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+    .v9-acc-btn.open .v9-acc-ico {
+      background: #FFFFFF;
+    }
+    .v9-acc-caret {
+      font-size: 13px;
+      color: #6B7B70;
+      flex-shrink: 0;
+      transition: transform 0.14s ease;
+    }
+    .v9-acc-btn.open .v9-acc-caret {
+      transform: rotate(180deg);
+      color: #1E3F2B;
+    }
+    .v9-acc-body {
+      display: none;
+      padding: 12px 13px;
+      font-size: 12.6px;
+      line-height: 1.58;
+      color: #2C3931;
+      background: #FDFCF9;
+    }
+    .v9-acc-body.open {
+      display: block;
+    }
+    .v9-acc-body ul {
+      margin: 4px 0 0;
+      padding-left: 17px;
+    }
+    .v9-acc-body li {
+      margin-bottom: 4px;
+    }
+    .ins-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 7px;
+    }
+    .ins-name-btn {
+      appearance: none;
+      border: 1px solid #E2DDD3;
+      background: #FFFFFF;
+      color: #1E3F2B;
+      border-radius: 11px;
+      padding: 11px 8px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 800;
+      text-align: center;
+      cursor: pointer;
+      line-height: 1.25;
+      word-break: keep-all;
+    }
+    .ins-name-btn.active {
+      background: #EBF3EE;
+      border: 1.5px solid #3B7A57;
+      color: #1E3F2B;
+    }
+    .ins-detail-card {
+      margin-top: 10px;
+      padding: 12px 13px;
+      border: 1.5px solid #3B7A57;
+      border-radius: 12px;
+      background: #EBF3EE;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .ins-detail-name {
+      font-size: 14px;
+      font-weight: 900;
+      color: #1E3F2B;
+    }
+    .ins-call-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .ins-call-btn {
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      border: 1px solid #3B7A57;
+      color: #1E3F2B;
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .ins-call-meta {
+      font-size: 11.2px;
+      font-weight: 600;
+      color: #4D6255;
+    }
+    .ins-note {
+      font-size: 12px;
+      font-weight: 700;
+      color: #1E3F2B;
+      background: #FDF6E9;
+      border: 1px solid #CDA983;
+      border-radius: 9px;
+      padding: 8px 10px;
+      line-height: 1.45;
+    }
+    .ins-foot {
+      font-size: 11px;
+      color: #5C6B61;
+      text-align: center;
+      margin-top: 8px;
+    }
+    /* ===== v10 High-Contrast Soft Selection Override (All Choice Buttons) ===== */
+    .sit-card,
+    .wz-opt,
+    .home-mini-card,
+    .ins-name-btn,
+    .v9-acc-btn,
+    .mode-btn,
+    .tap-chip,
+    .seg-btn,
+    .doc-chip,
+    .rg-tab,
+    .veh-btn,
+    .unknown-gen-trigger {
+      background: #FFFFFF !important;
+      border: 1px solid #E2DDD3 !important;
+      color: #1A261F !important;
+    }
+    .sit-card .sit-title,
+    .sit-card .sit-arrow,
+    .wz-opt .wz-opt-title,
+    .wz-opt .wz-opt-arr,
+    .home-mini-card .hmc-title {
+      color: #1A261F !important;
+    }
+    .sit-card.primary,
+    .sit-card.active,
+    .sit-card.selected,
+    .sit-card.is-active,
+    .sit-card.is-recommended,
+    .wz-opt.primary,
+    .wz-opt.active,
+    .wz-opt.selected,
+    .wz-opt.is-active,
+    .wz-opt.is-recommended,
+    .mode-btn.active,
+    .tap-chip.active,
+    .seg-btn.active,
+    .doc-chip.active,
+    .rg-tab.active,
+    .veh-btn.active,
+    .unknown-gen-trigger.active,
+    .ins-name-btn.active,
+    .v9-acc-btn.open {
+      background: #EBF3EE !important;
+      border: 1.5px solid #3B7A57 !important;
+      color: #1E3F2B !important;
+      box-shadow: 0 2px 6px rgba(59, 122, 87, 0.10) !important;
+    }
+    .sit-card.primary .sit-title,
+    .sit-card.primary .sit-arrow,
+    .wz-opt.primary .wz-opt-title,
+    .wz-opt.primary .wz-opt-arr,
+    .wz-opt.active .wz-opt-title,
+    .wz-opt.is-recommended .wz-opt-title {
+      color: #1E3F2B !important;
+    }
+    .sit-card.primary .sit-icon,
+    .wz-opt.primary .wz-opt-ico,
+    .wz-opt.active .wz-opt-ico,
+    .v9-acc-btn.open .v9-acc-ico {
+      background: #FFFFFF !important;
+      color: #1E3F2B !important;
+    }
+    .wz-opt .wz-opt-ico {
+      background: #DCEAE1 !important;
+      color: #1E3F2B !important;
+    }
+    .wz-opt.warn-opt .wz-opt-ico {
+      background: #FDF2EA !important;
+      color: #7A3E12 !important;
+    }
+    .sit-card:hover,
+    .wz-opt:hover,
+    .home-mini-card:hover,
+    .ins-name-btn:hover,
+    .v9-acc-btn:hover,
+    .mode-btn:hover,
+    .tap-chip:hover,
+    .seg-btn:hover,
+    .doc-chip:hover,
+    .rg-tab:hover,
+    .veh-btn:hover,
+    .unknown-gen-trigger:hover {
+      background: #E3EFE7 !important;
+      border-color: #3B7A57 !important;
+      color: #1E3F2B !important;
+    }
+    .sit-card:active,
+    .wz-opt:active,
+    .home-mini-card:active,
+    .ins-name-btn:active,
+    .v9-acc-btn:active,
+    .sit-card:focus-visible,
+    .wz-opt:focus-visible {
+      background: #E3EFE7 !important;
+      border-color: #3B7A57 !important;
+      color: #1E3F2B !important;
+    }
+    /* ===== v11 Car 3-Group Section Headers & High-Visibility Amber Warning Boxes ===== */
+    .car-grp-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #4A5A50;
+      letter-spacing: -0.01em;
+      margin: 12px 0 6px 2px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .car-grp-label:first-of-type { margin-top: 4px; }
+    .car-grp-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #CDA983;
+      display: inline-block;
+    }
+    /* High-visibility amber caution/warning boxes across the entire app */
+    .callout.warn,
+    .wz-remind,
+    .ins-note,
+    .v11-warn-box {
+      background: #FFF8E7 !important;
+      border: 1px solid #F3D9A4 !important;
+      border-left: 4px solid #D97706 !important;
+      color: #4A2B00 !important;
+      border-radius: 11px !important;
+      padding: 10px 12px !important;
+      line-height: 1.54 !important;
+    }
+    .callout.warn strong,
+    .wz-remind strong,
+    .ins-note strong,
+    .v11-warn-box strong {
+      color: #4A2B00 !important;
+    }
+    .callout.warn::before,
+    .ins-note::before,
+    .wz-remind::before {
+      content: '⚠️ ';
+      font-size: 12.5px;
+    }
+    .v11-warn-box {
+      margin-top: 8px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    /* ===== v13 Readability Typography Scale-Up (+1px ~ +1.5px) ===== */
+    body {
+      font-size: 15px !important;
+      line-height: 1.6 !important;
+    }
+    /* Headings & Question Titles (+1.5px ~ +2px) */
+    .home-intro h1 {
+      font-size: 22px !important;
+      line-height: 1.32 !important;
+    }
+    .home-intro p {
+      font-size: 14px !important;
+      line-height: 1.55 !important;
+    }
+    .wz-q-title {
+      font-size: 19px !important;
+      line-height: 1.36 !important;
+    }
+    .wz-q-sub {
+      font-size: 13.8px !important;
+      line-height: 1.55 !important;
+    }
+    .card-title,
+    .acc-title {
+      font-size: 15.5px !important;
+      line-height: 1.38 !important;
+    }
+    .back-title {
+      font-size: 15px !important;
+    }
+    .back-btn {
+      font-size: 14.5px !important;
+    }
+    .car-grp-label {
+      font-size: 12.8px !important;
+    }
+    /* Choice Buttons, Chips & Accordions (+1px, mobile 360px safe) */
+    .sit-card .sit-title {
+      font-size: 16px !important;
+      line-height: 1.3 !important;
+    }
+    .wz-opt .wz-opt-title {
+      font-size: 15px !important;
+      line-height: 1.32 !important;
+    }
+    .v9-acc-btn {
+      font-size: 15px !important;
+      line-height: 1.32 !important;
+    }
+    .home-mini-card .hmc-title {
+      font-size: 12.8px !important;
+      line-height: 1.28 !important;
+      word-break: keep-all;
+    }
+    .seg-btn {
+      font-size: 13.5px !important;
+      line-height: 1.25 !important;
+    }
+    .seg-btn small {
+      font-size: 11px !important;
+    }
+    .doc-chip,
+    .tap-chip,
+    .mode-btn,
+    .veh-btn,
+    .ins-name-btn {
+      font-size: 13.5px !important;
+    }
+    .unknown-gen-trigger {
+      font-size: 13.5px !important;
+    }
+    .btn-primary,
+    .btn-secondary,
+    .unknown-call-btn,
+    .mini-share-btn,
+    .home-share-main {
+      font-size: 14.5px !important;
+    }
+    .home-advisor-cta .hcta-title {
+      font-size: 16px !important;
+    }
+    /* Body Copy, Lists, Callouts & Warning Boxes (+1px ~ +1.5px) */
+    .callout,
+    .callout.warn,
+    .callout.calm,
+    .wz-remind,
+    .ins-note,
+    .v11-warn-box,
+    .v9-acc-body,
+    .bullet-list,
+    .check-item,
+    .doc-card,
+    .action-step-row,
+    .bd-meta,
+    .field label,
+    .wz-split-box {
+      font-size: 14px !important;
+      line-height: 1.62 !important;
+    }
+    .input-wrap input,
+    .input-wrap select {
+      font-size: 15.5px !important;
+    }
+    /* Home 3-Step Guide */
+    .home-guide-title {
+      font-size: 13px !important;
+    }
+    .hgs-txt {
+      font-size: 12px !important;
+      line-height: 1.32 !important;
+    }
+    /* Footnotes & Compliance Footer Floor (min 11.8px ~ 12px) */
+    .disclaimer,
+    .disclaimer div,
+    .disclaimer strong,
+    .ins-foot,
+    .footer-brand,
+    .privacy-line {
+      font-size: 12px !important;
+      line-height: 1.6 !important;
+    }
+    /* Sticky Bars: keep compact balance for 360px~430px (max +0.5px tweak) */
+    .qsb-title {
+      font-size: 13.5px !important;
+    }
+    .qsb-btn {
+      font-size: 11.5px !important;
+    }
+    .seb-label {
+      font-size: 11px !important;
+    }
+    .seb-amt {
+      font-size: 16px !important;
+    }
+    @media (max-width: 390px) {
+      .qsb-title { font-size: 12.5px !important; }
+      .qsb-btn { font-size: 11px !important; padding: 6px 9px !important; }
+      .home-mini-card .hmc-title { font-size: 12px !important; }
+      .seg-btn { font-size: 12.8px !important; }
+    }
   </style>
 </head>
 <body>
   <div class="app-shell">
+    <!-- Persistent Top Sticky Quick Action Bar -->
+    <nav class="quick-sticky-bar" aria-label="빠른 문의 상단 바">
+      <span class="qsb-title">D/W 보상 청구 길잡이</span>
+      <div class="qsb-actions">
+        <a class="qsb-btn qsb-btn--tel" data-sticky-tel="1" href="tel:01066169646">📞 전화문의</a>
+        <a class="qsb-btn qsb-btn--kakao" data-sticky-kakao="1" href="https://open.kakao.com/o/s73HFHUi" target="_blank" rel="noopener noreferrer">💬 카카오톡</a>
+      </div>
+    </nav>
+    <!-- Sticky Expected Amount Bar (Flow 1 Hospital Only) -->
+    <div class="sticky-est-bar hidden" id="stickyEstBar" aria-live="polite">
+      <span class="seb-label" id="stickyEstLabel">예상 수령 범위</span>
+      <span class="seb-amt" id="stickyEstAmt">-</span>
+    </div>
     <!-- Top D/W Brand Header -->
     <header class="top-bar">
       <div class="brand-row">
@@ -2589,6 +3366,14 @@
 
     <!-- ==================== VIEW: HOME ==================== -->
     <main class="view active" id="view-home">
+      <section class="home-guide-box" aria-label="이용 가이드">
+        <div class="home-guide-title">이용 가이드</div>
+        <div class="home-guide-steps">
+          <div class="home-guide-step"><span class="hgs-num">1</span><span class="hgs-txt">상황 선택</span></div>
+          <div class="home-guide-step"><span class="hgs-num">2</span><span class="hgs-txt">금액·세대 입력</span></div>
+          <div class="home-guide-step"><span class="hgs-num">3</span><span class="hgs-txt">예상 범위와 서류 확인</span></div>
+        </div>
+      </section>
       <div class="home-intro">
         <h1>지금 어떤 상황이세요?</h1>
         <p>상황을 누르시면 지금 바로 필요한 것만 보여드려요.</p>
@@ -2599,7 +3384,6 @@
           <div class="sit-icon" aria-hidden="true">🏥</div>
           <div class="sit-text">
             <div class="sit-title">방금 병원 다녀왔어요</div>
-            <div class="sit-sub">대략 얼마 받는지 · 창구에서 뗄 서류 2장 확인</div>
           </div>
           <span class="sit-arrow">›</span>
         </button>
@@ -2608,7 +3392,6 @@
           <div class="sit-icon warn" aria-hidden="true">📩</div>
           <div class="sit-text">
             <div class="sit-title">보완·거절 문자가 왔어요</div>
-            <div class="sit-sub">지금 할 순서 · 소비자선임권·재심사 체크</div>
           </div>
           <span class="sit-arrow">›</span>
         </button>
@@ -2617,7 +3400,6 @@
           <div class="sit-icon" aria-hidden="true">🚗</div>
           <div class="sit-text">
             <div class="sit-title">교통사고·합의 전이에요</div>
-            <div class="sit-sub">합의 전화 전 주의 · 8주 제도·날짜 확인</div>
           </div>
           <span class="sit-arrow">›</span>
         </button>
@@ -2630,21 +3412,18 @@
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
             </span>
             <span class="hmc-title">영수증 보는 법</span>
-            <span class="hmc-sub">OO의원 예시로 확인</span>
           </button>
           <button type="button" class="home-mini-card" data-go="surcharge">
             <span class="hmc-ico" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
             </span>
             <span class="hmc-title">4세대 할증 확인</span>
-            <span class="hmc-sub">비급여 기준 체크</span>
           </button>
           <button type="button" class="home-mini-card" id="homeQuickCalcBtn">
             <span class="hmc-ico" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="8.01" y2="10"/><line x1="12" y1="10" x2="12.01" y2="10"/><line x1="16" y1="10" x2="16.01" y2="10"/><line x1="8" y1="14" x2="8.01" y2="14"/><line x1="12" y1="14" x2="12.01" y2="14"/><line x1="16" y1="14" x2="16.01" y2="14"/><line x1="8" y1="18" x2="16" y2="18"/></svg>
             </span>
             <span class="hmc-title">계산기 바로 열기</span>
-            <span class="hmc-sub">질문 건너뛰기</span>
           </button>
         </div>
 
@@ -2652,7 +3431,6 @@
           <div class="hcta-left">
             <span class="hcta-badge">D/W · DEEP LISTENER</span>
             <span class="hcta-title">김대원 팀장 연결하기</span>
-            <span class="hcta-sub">실손 세대 확인·증권 점검·가입 조건이 헷갈리시면 편하게 문의하세요</span>
           </div>
           <span class="hcta-arrow" aria-hidden="true">→</span>
         </button>
@@ -2661,7 +3439,6 @@
           <span class="home-share-badge" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></span>
           <span class="home-share-copy">
             <span class="home-share-main">소중한 사람에게 공유하기</span>
-            <span class="home-share-sub">가족·친구·동료가 병원·사고로 당황할 때 보내주세요</span>
           </span>
           <span class="home-share-arrow" aria-hidden="true">→</span>
         </button>
@@ -2729,7 +3506,7 @@
               <div class="field">
                 <label>③ 내 실손 세대</label>
                 <div class="seg-row cols-3" id="simpleGenRow">
-                  <button type="button" class="seg-btn active" data-sgen="unknown">잘 몰라요</button>
+                  <button type="button" class="seg-btn active" data-sgen="unknown">모르겠어요</button>
                   <button type="button" class="seg-btn" data-sgen="1">1세대</button>
                   <button type="button" class="seg-btn" data-sgen="2">2세대</button>
                   <button type="button" class="seg-btn" data-sgen="3">3세대</button>
@@ -2738,7 +3515,7 @@
                 </div>
               </div>
 
-              <!-- Mini 가입 연도 selector + 확인 요청하기 (전화 연결) when 잘 몰라요 -->
+              <!-- Mini 가입 연도 selector + 카카오톡으로 세대 확인하기 when 모르겠어요 -->
               <div class="field" id="unknownYearBox">
                 <label for="simpleJoinYear">가입한 시기가 대략 언제인가요?</label>
                 <div class="input-wrap">
@@ -2753,9 +3530,9 @@
                 </div>
                 <div class="unknown-call-card">
                   <div style="font-size:11.6px; color:var(--forest-dark); line-height:1.42;">
-                    내 실손 세대가 헷갈리시면 증권 확인을 함께 도와드릴게요.
+                    증권 사진 보내주시면 실손 세대 확인해 드릴게요.
                   </div>
-                  <button type="button" class="unknown-call-btn" data-advisor-call="1">📞 확인 요청하기 (전화 연결)</button>
+                  <a class="unknown-call-btn" data-kakao-gen-check="1" href="https://open.kakao.com/o/s73HFHUi" target="_blank" rel="noopener noreferrer">💬 카카오톡으로 세대 확인하기</a>
                 </div>
               </div>
             </div>
@@ -2805,6 +3582,13 @@
                 <button type="button" class="seg-btn active" data-tgen="4">4세대<small>21.07~26.05</small></button>
                 <button type="button" class="seg-btn" data-tgen="5">5세대<small>26.05.06~</small></button>
                 <button type="button" class="seg-btn" id="tSyncDetailBtn" style="background:var(--sage-soft); color:var(--forest);">상세 보기</button>
+              </div>
+              <button type="button" class="seg-btn unknown-gen-trigger" id="tUnknownGenBtn" data-unknown-gen-btn="table">모르겠어요</button>
+              <div class="unknown-call-card hidden" id="tUnknownGenCard">
+                <div style="font-size:11.6px; color:var(--forest-dark); line-height:1.42;">
+                  증권 사진 보내주시면 실손 세대 확인해 드릴게요.
+                </div>
+                <a class="unknown-call-btn" data-kakao-gen-check="1" href="https://open.kakao.com/o/s73HFHUi" target="_blank" rel="noopener noreferrer">💬 카카오톡으로 세대 확인하기</a>
               </div>
               <div class="seg-row" id="tVisitRow">
                 <button type="button" class="seg-btn active" data-tvisit="out">통원 (외래·약제)</button>
@@ -2935,6 +3719,13 @@
                 <button type="button" class="seg-btn active" data-dgen="4">4세대<small>21.07~26.05</small></button>
                 <button type="button" class="seg-btn" data-dgen="5">5세대<small>26.05.06~</small></button>
                 <button type="button" class="seg-btn" id="dResetBtn" style="background:var(--sage-soft); color:var(--forest);">초기화</button>
+              </div>
+              <button type="button" class="seg-btn unknown-gen-trigger" id="dUnknownGenBtn" data-unknown-gen-btn="detail">모르겠어요</button>
+              <div class="unknown-call-card hidden" id="dUnknownGenCard">
+                <div style="font-size:11.6px; color:var(--forest-dark); line-height:1.42;">
+                  증권 사진 보내주시면 실손 세대 확인해 드릴게요.
+                </div>
+                <a class="unknown-call-btn" data-kakao-gen-check="1" href="https://open.kakao.com/o/s73HFHUi" target="_blank" rel="noopener noreferrer">💬 카카오톡으로 세대 확인하기</a>
               </div>
               <div id="dSubOptBox" class="field-grid"></div>
               <div class="seg-row">
@@ -3364,7 +4155,6 @@
           <span class="home-share-badge" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></span>
           <span class="home-share-copy">
             <span class="home-share-main">소중한 사람에게 공유하기</span>
-            <span class="home-share-sub">가족·친구·동료가 병원·사고로 당황할 때 보내주세요</span>
           </span>
         </button>
       </div>
@@ -3548,12 +4338,37 @@
         showToast._t = setTimeout(() => el.classList.remove('show'), 2100);
       }
 
+      function updateStickyEstBar() {
+        const bar = document.getElementById('stickyEstBar');
+        const shell = document.querySelector('.app-shell');
+        if (!bar || !shell) return;
+        const show = state.view === 'hospital';
+        bar.classList.toggle('hidden', !show);
+        shell.classList.toggle('has-est-bar', show);
+        if (!show) return;
+        const lblEl = document.getElementById('stickyEstLabel');
+        const amtEl = document.getElementById('stickyEstAmt');
+        if (!lblEl || !amtEl) return;
+        if (state.mode === 'simple') {
+          const srcLbl = document.getElementById('simpleResLabel');
+          const srcAmt = document.getElementById('simpleRangeAmt');
+          lblEl.textContent = srcLbl && srcLbl.textContent ? srcLbl.textContent : '예상 수령 범위';
+          amtEl.textContent = srcAmt && srcAmt.textContent ? srcAmt.textContent : '-';
+        } else {
+          const srcLbl = document.getElementById('dResLabel');
+          const srcAmt = document.getElementById('dResAmount');
+          lblEl.textContent = srcLbl && srcLbl.textContent ? srcLbl.textContent : '예상 지급액';
+          amtEl.textContent = srcAmt && srcAmt.textContent ? srcAmt.textContent : '-';
+        }
+      }
+
       function goView(name, skipWizardReset) {
         state.view = name;
         document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === 'view-' + name));
         if (!skipWizardReset && typeof resetFlowWizard === 'function') {
           if (name === 'hospital' || name === 'reject' || name === 'car') resetFlowWizard(name);
         }
+        updateStickyEstBar();
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
 
@@ -3580,6 +4395,7 @@
         tablePane.classList.toggle('hidden', m !== 'table');
         detailPane.classList.toggle('hidden', m !== 'detail');
         sharedDetailResults.classList.toggle('hidden', m === 'simple');
+        if (typeof updateStickyEstBar === 'function') updateStickyEstBar();
         if (m === 'table') {
           syncTableUIFromState();
           renderTableTotals();
@@ -3650,6 +4466,7 @@
           ? '결제 금액을 누르거나 입력해 주세요.'
           : '예상 범위 · 급여/비급여 비율 및 특약/약관에 따라 변동됩니다. (증권·약관 확인 필요)';
         renderDocs();
+        if (typeof updateStickyEstBar === 'function') updateStickyEstBar();
       }
 
       document.getElementById('simpleTotal').addEventListener('input', (e) => {
@@ -3928,6 +4745,7 @@
         const res = calcDetailed(state.dGen);
         document.getElementById('dResLabel').textContent = `${state.dGen}세대 · ${state.dVisit === 'in' ? '입원' : '통원'} 예상 지급액`;
         document.getElementById('dResAmount').textContent = fmt(res.payout);
+        if (typeof updateStickyEstBar === 'function') updateStickyEstBar();
         document.getElementById('dStatIn').textContent = fmt(res.totalIn);
         document.getElementById('dStatSelf').textContent = fmt(res.selfPay);
         document.getElementById('dStatExcl').textContent = fmt(res.excluded);
@@ -4933,24 +5751,18 @@
               <p class="wz-q-sub">상황을 고르시면 계산 화면이나 창구에서 챙길 서류를 바로 안내해 드려요.</p>
               <div class="wz-options">
                 <button type="button" class="wz-opt primary" data-hwz="has_both">
-                  <div>
-                    <span class="wz-opt-title">예, 둘 다 있어요</span>
-                    <span class="wz-opt-sub">내 영수증에 맞춰 예상 수령액을 바로 계산해요</span>
-                  </div>
+                  <span class="wz-opt-ico" aria-hidden="true">🧾</span>
+                  <span class="wz-opt-title">예, 둘 다 있어요</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
                 <button type="button" class="wz-opt" data-hwz="no_docs">
-                  <div>
-                    <span class="wz-opt-title">아니요, 아직 못 받았어요</span>
-                    <span class="wz-opt-sub">원무과 창구에서 뗄 서류부터 빠르게 확인해요</span>
-                  </div>
+                  <span class="wz-opt-ico" aria-hidden="true">📋</span>
+                  <span class="wz-opt-title">아니요, 아직 못 받았어요</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
                 <button type="button" class="wz-opt" data-hwz="only_total">
-                  <div>
-                    <span class="wz-opt-title">총액만 대략 기억나요</span>
-                    <span class="wz-opt-sub">10초 간단 보기로 예상 범위만 먼저 확인해요</span>
-                  </div>
+                  <span class="wz-opt-ico" aria-hidden="true">🔢</span>
+                  <span class="wz-opt-title">총액만 대략 기억나요</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
               </div>
@@ -4984,24 +5796,18 @@
               <div class="wz-remind"><strong>추가 서류 리마인드:</strong> 10만 원을 넘거나 입원·수술이 있다면 질병코드 확인 서류(처방전·진단서 등)와 소견서도 함께 챙겨두세요.</div>
               <div class="wz-options">
                 <button type="button" class="wz-opt" data-hmode="simple">
-                  <div>
-                    <span class="wz-opt-title">간단하게 총액만</span>
-                    <span class="wz-opt-sub">결제 금액 · 병원 종류만 눌러 10초 만에 범위 확인</span>
-                  </div>
+                  <span class="wz-opt-ico" aria-hidden="true">⚡</span>
+                  <span class="wz-opt-title">간단하게 총액만</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
                 <button type="button" class="wz-opt primary" data-hmode="table">
-                  <div>
-                    <span class="wz-opt-title">영수증 표 그대로 입력</span>
-                    <span class="wz-opt-sub">병원 영수증 칸과 똑같은 표에 옮겨 적어 자동 계산</span>
-                  </div>
+                  <span class="wz-opt-ico" aria-hidden="true">📊</span>
+                  <span class="wz-opt-title">영수증 표 그대로 입력</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
                 <button type="button" class="wz-opt" data-hmode="detail">
-                  <div>
-                    <span class="wz-opt-title">직접 상세 입력</span>
-                    <span class="wz-opt-sub">급여 일부/전액 · 3대 비급여 · 약제비 항목별 입력</span>
-                  </div>
+                  <span class="wz-opt-ico" aria-hidden="true">✍️</span>
+                  <span class="wz-opt-title">직접 상세 입력</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
               </div>
@@ -5030,23 +5836,28 @@
               <p class="wz-q-sub">진료 종류에 맞춰 지금 창구에서 꼭 떼야 할 서류만 먼저 정리해 드려요.</p>
               <div class="wz-options">
                 <button type="button" class="wz-opt" data-hdoc-pick="out_low">
-                  <div><span class="wz-opt-title">통원 10만 원 이하</span><span class="wz-opt-sub">영수증 · 세부내역서 · 약국 영수증</span></div>
+                  <span class="wz-opt-ico" aria-hidden="true">🧾</span>
+                  <span class="wz-opt-title">통원 10만 원 이하</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
                 <button type="button" class="wz-opt" data-hdoc-pick="out_high">
-                  <div><span class="wz-opt-title">통원 고액 · 비급여 (10만 초과)</span><span class="wz-opt-sub">질병코드 · 영상 판독지 · 치료목적 소견서</span></div>
+                  <span class="wz-opt-ico" aria-hidden="true">📑</span>
+                  <span class="wz-opt-title">통원 고액 · 비급여 (10만 초과)</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
                 <button type="button" class="wz-opt" data-hdoc-pick="inpatient">
-                  <div><span class="wz-opt-title">입원 · 수술</span><span class="wz-opt-sub">진단서 · 입퇴원확인서 · 수술확인서</span></div>
+                  <span class="wz-opt-ico" aria-hidden="true">🛏️</span>
+                  <span class="wz-opt-title">입원 · 수술</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
                 <button type="button" class="wz-opt" data-hdoc-pick="pharmacy">
-                  <div><span class="wz-opt-title">약국 · 처방</span><span class="wz-opt-sub">약제비 계산서 · 보험용 처방전</span></div>
+                  <span class="wz-opt-ico" aria-hidden="true">💊</span>
+                  <span class="wz-opt-title">약국 · 처방</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
                 <button type="button" class="wz-opt" data-hdoc-pick="family">
-                  <div><span class="wz-opt-title">가족 · 대리청구</span><span class="wz-opt-sub">가족관계증명서 · 위임장 등 추가 확인</span></div>
+                  <span class="wz-opt-ico" aria-hidden="true">👨‍👩‍👧</span>
+                  <span class="wz-opt-title">가족 · 대리청구</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
               </div>
@@ -5132,19 +5943,23 @@
               <p class="wz-q-sub">받으신 연락 유형을 누르면 지금 꼭 필요한 주의사항과 서류만 보여드려요.</p>
               <div class="wz-options">
                 <button type="button" class="wz-opt" data-rjwz="missing">
-                  <div><span class="wz-opt-title">서류를 더 내달래요 (보완 요청)</span><span class="wz-opt-sub">사유 확인 방법 · 보완 서류 체크리스트</span></div>
+                  <span class="wz-opt-ico" aria-hidden="true">📎</span>
+                  <span class="wz-opt-title">서류를 더 내달래요 (보완 요청)</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
                 <button type="button" class="wz-opt" data-rjwz="code">
-                  <div><span class="wz-opt-title">질병코드·치료 목적을 확인한대요</span><span class="wz-opt-sub">진단서·코드 대조표 · 추가 서류</span></div>
+                  <span class="wz-opt-ico" aria-hidden="true">🔍</span>
+                  <span class="wz-opt-title">질병코드·치료 목적을 확인한대요</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
                 <button type="button" class="wz-opt warn-opt" data-rjwz="survey">
-                  <div><span class="wz-opt-title">현장조사·의료자문을 요청해요</span><span class="wz-opt-sub">준비할 것 vs 바로 서명 금지 · 소비자선임권</span></div>
+                  <span class="wz-opt-ico" aria-hidden="true">⚠️</span>
+                  <span class="wz-opt-title">현장조사·의료자문을 요청해요</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
                 <button type="button" class="wz-opt warn-opt" data-rjwz="denied">
-                  <div><span class="wz-opt-title">지급 거절(부지급) 통보를 받았어요</span><span class="wz-opt-sub">대응 5단계 · 선임권 · 1332 분쟁조정</span></div>
+                  <span class="wz-opt-ico" aria-hidden="true">🚫</span>
+                  <span class="wz-opt-title">지급 거절(부지급) 통보를 받았어요</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
               </div>
@@ -5170,11 +5985,13 @@
               <p class="wz-q-sub">말로만 들은 요청은 나중에 내용 확인이 어려워질 수 있어요.</p>
               <div class="wz-options">
                 <button type="button" class="wz-opt primary" data-rjmiss="written">
-                  <div><span class="wz-opt-title">예, 문자·서면으로 받았어요</span><span class="wz-opt-sub">바로 보완 서류 체크리스트 확인하기</span></div>
+                  <span class="wz-opt-ico" aria-hidden="true">📩</span>
+                  <span class="wz-opt-title">예, 문자·서면으로 받았어요</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
                 <button type="button" class="wz-opt warn-opt" data-rjmiss="phone">
-                  <div><span class="wz-opt-title">아니요, 전화로만 들었어요</span><span class="wz-opt-sub">요청 문구 복사 · 보완 서류 먼저 챙기기</span></div>
+                  <span class="wz-opt-ico" aria-hidden="true">📞</span>
+                  <span class="wz-opt-title">아니요, 전화로만 들었어요</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
               </div>
@@ -5290,8 +6107,8 @@
             <div class="veh-bar">
               <div class="veh-q">타고 계신 차량이 어떤 차량인가요?</div>
               <div class="veh-toggle">
-                <button type="button" class="veh-btn${isOwn ? ' active' : ''}" data-cveh="own">내 차(자차)</button>
-                <button type="button" class="veh-btn${!isOwn ? ' active' : ''}" data-cveh="rent">렌트 · 카셰어링</button>
+                <button type="button" class="veh-btn${isOwn ? ' active' : ''}" data-cveh="own"><span aria-hidden="true">🚙</span><span>내 차(자차)</span><span class="veh-caret" aria-hidden="true">▾</span></button>
+                <button type="button" class="veh-btn${!isOwn ? ' active' : ''}" data-cveh="rent"><span aria-hidden="true">🔑</span><span>렌트 · 카셰어링</span><span class="veh-caret" aria-hidden="true">▾</span></button>
               </div>
               <div class="veh-guide ${isOwn ? 'own' : 'rent'}">
                 ${isOwn ? `
@@ -5317,7 +6134,7 @@
             <div class="veh-bar compact">
               <span class="veh-q">차량 구분</span>
               <div class="veh-toggle">
-                <button type="button" class="veh-btn${isOwn ? ' active' : ''}" data-cveh="own">내 차(자차)</button>
+                <button type="button" class="veh-btn${isOwn ? ' active' : ''}" data-cveh="own"><span aria-hidden="true">🚙</span><span>내 차(자차)</span><span class="veh-caret" aria-hidden="true">▾</span></button>
                 <button type="button" class="veh-btn${!isOwn ? ' active' : ''}" data-cveh="rent">렌트·카셰어링</button>
               </div>
             </div>
@@ -5333,6 +6150,248 @@
             renderCarVehBox(mode);
           });
         });
+      }
+
+      // ===== v9 Car Insurer Phone Directory & Inpatient Accordions =====
+      const CAR_INSURERS = [
+        { name: '삼성화재', calls: [{ label: '사고접수 (1번)', tel: '1588-5114' }] },
+        { name: '현대해상', calls: [{ label: '사고접수 (2번)', tel: '1588-5656' }] },
+        { name: 'DB손해보험', calls: [{ label: '사고접수 (2번)', tel: '1588-0100' }] },
+        { name: 'KB손해보험', calls: [{ label: '사고접수 (1번)', tel: '1544-0114' }] },
+        { name: '메리츠화재', calls: [{ label: '사고접수', tel: '1566-4982' }, { label: '고객센터', tel: '1566-7711' }] },
+        { name: '한화손해보험', calls: [{ label: '사고접수 (1번)', tel: '1566-8000' }] },
+        { name: '롯데손해보험', calls: [{ label: '사고접수 (2번)', tel: '1588-3344' }] },
+        { name: '흥국화재', calls: [{ label: '사고접수 (1번)', tel: '1688-1688' }] },
+        { name: 'MG손해보험(예별손해보험)', calls: [{ label: '사고접수 (2번)', tel: '1588-5959' }] },
+        { name: '하나손해보험', calls: [{ label: '사고접수 (2번)', tel: '1566-3000' }] },
+        { name: '캐롯(한화손보 캐롯)', calls: [{ label: '사고접수·고객센터', tel: '1566-0300' }] },
+        { name: 'AXA손해보험', calls: [{ label: '사고접수 (3번)', tel: '1566-1566' }] }
+      ];
+      let selectedCarInsurer = null;
+
+      function mountInsurerFinder(container) {
+        if (!container) return;
+        const card = document.createElement('section');
+        card.className = 'card';
+        card.style.padding = '14px';
+        card.innerHTML = `
+          <h2 class="card-title" style="margin-bottom:10px;">내 보험사 번호 찾기</h2>
+          <div class="ins-grid">
+            ${CAR_INSURERS.map((ins, i) => `<button type="button" class="ins-name-btn" data-ins-idx="${i}">${ins.name}</button>`).join('')}
+          </div>
+          <div class="ins-detail-card hidden" id="insDetailCard"></div>
+          <div class="ins-foot">2026-12-26 기준 · 최종 기준은 보험증권·보험사 공식 안내</div>`;
+        container.appendChild(card);
+        const detail = card.querySelector('#insDetailCard');
+        card.querySelectorAll('[data-ins-idx]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.dataset.insIdx);
+            const already = selectedCarInsurer === idx && !detail.classList.contains('hidden');
+            card.querySelectorAll('[data-ins-idx]').forEach(b => b.classList.remove('active'));
+            if (already) {
+              selectedCarInsurer = null;
+              detail.classList.add('hidden');
+              return;
+            }
+            selectedCarInsurer = idx;
+            btn.classList.add('active');
+            const ins = CAR_INSURERS[idx];
+            detail.classList.remove('hidden');
+            detail.innerHTML = `
+              <div class="ins-detail-name">${ins.name}</div>
+              <div class="ins-call-row">
+                ${ins.calls.map(c => `
+                  <a class="ins-call-btn" href="tel:${c.tel.replace(/[^0-9]/g, '')}">
+                    <span>📞 ${c.tel} <span class="ins-call-meta">${c.label}</span></span>
+                    <span>전화 걸기 ›</span>
+                  </a>`).join('')}
+              </div>
+              <div class="ins-note">접수번호와 담당자 연락처를 꼭 받아두세요.</div>`;
+          });
+        });
+      }
+
+      const CAR_INPATIENT_ITEMS = [
+        {
+          ico: '🏥',
+          title: '입원 중이에요',
+          body: '<ul><li>치료비는 보험사 지불보증으로 병원에 <strong>직접 지급</strong>되는 구조를 먼저 확인하세요.</li><li><strong>가지급금 참고 기준:</strong> 치료비 전액 · 그 밖의 손해배상금 50% (청구 후 10일 이내 참고 — 과실상계 및 약관 기준 확인 필요)</li></ul>'
+        },
+        {
+          ico: '📄',
+          title: '입원 서류 챙기기',
+          body: '<ul><li>입퇴원 확인서</li><li>진단서 (질병·상해코드 · 입원기간)</li><li>진료비 영수증 · 세부내역서</li><li>사고접수번호</li><li>(해당 시) 수술확인서 · 영상 판독지</li></ul>'
+        },
+        {
+          ico: '💼',
+          title: '일을 쉬고 있어요',
+          body: '<ul><li>휴업손해 참고 기준: 실제 수입감소액의 <strong>85% 상당액</strong></li><li>소득 증빙·과실상계·약관 기준 확인이 필요합니다.</li></ul>'
+        },
+        {
+          ico: '🤝',
+          title: '간병이 필요해요',
+          body: '<ul><li>자동차보험 표준약관상 상해 1~5급 입원 등 요건 충족 시 검토할 수 있습니다.</li></ul><div class="v11-warn-box">⚠️ 구체적인 인정 범위는 약관·최신 안내 확인이 필요합니다.</div>'
+        },
+        {
+          ico: '📞',
+          title: '합의 전화가 왔어요',
+          body: '<div class="v11-warn-box" style="margin-top:0; margin-bottom:7px;">⚠️ 합의 첫 통화에서 바로 금액을 정하지 않는 것이 안전합니다.</div><ul><li>위자료는 자동차보험 표준약관 별표1 구조를 참고하시고, 개별 건은 담당자·공식 안내로 확인하세요.</li></ul>'
+        }
+      ];
+
+      function mountInpatientAccordions(container) {
+        if (!container) return;
+        const wrap = document.createElement('section');
+        wrap.className = 'card';
+        wrap.style.padding = '14px';
+        wrap.innerHTML = `
+          <h2 class="card-title" style="margin-bottom:10px;">사고 후 입원 단계별 안내</h2>
+          <div class="v9-acc-list">
+            ${CAR_INPATIENT_ITEMS.map((it, i) => `
+              <div class="v9-acc-item">
+                <button type="button" class="v9-acc-btn" data-inp-idx="${i}">
+                  <span class="v9-acc-left">
+                    <span class="v9-acc-ico" aria-hidden="true">${it.ico}</span>
+                    <span>${it.title}</span>
+                  </span>
+                  <span class="v9-acc-caret" aria-hidden="true">▾</span>
+                </button>
+                <div class="v9-acc-body" id="inpBody-${i}">${it.body}</div>
+              </div>`).join('')}
+          </div>`;
+        container.appendChild(wrap);
+        wrap.querySelectorAll('[data-inp-idx]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = btn.dataset.inpIdx;
+            const body = wrap.querySelector('#inpBody-' + idx);
+            const open = !body.classList.contains('open');
+            btn.classList.toggle('open', open);
+            body.classList.toggle('open', open);
+          });
+        });
+      }
+
+      const CAR_OUTPATIENT_ITEMS = [
+        {
+          ico: '🏥',
+          title: '초진·단기 통원',
+          body: '<ul><li>당일 또는 초기 진료 시 보험사 <strong>사고접수번호</strong>를 먼저 등록하고, 통증 부위와 경위를 빠짐없이 진료기록에 남기세요.</li><li>통원 치료 날짜·병원별로 <strong>진료비 영수증·세부내역서·통원확인서</strong>를 모아 두면 이후 확인이 편리합니다.</li></ul>'
+        },
+        {
+          ico: '📅',
+          title: '장기 통원',
+          body: '<ul><li><strong>2026-09-10</strong> 이후 사고 건은 상해 12~14급 기준 <strong>8주 초과 치료 시 추가 검토 기준</strong>(향후치료비·서류 제출 등)이 적용되는지 확인이 필요합니다.</li><li>통원 기간이 길어질수록 진단서·치료기록·세부내역서를 날짜별로 꾸준히 보관하세요.</li></ul><div class="v11-warn-box">⚠️ 2026-09-10 이후 사고 8주 초과 기준은 최신 약관 및 보험사 공식 안내로 최종 확인하세요.</div><button type="button" class="btn-secondary" id="openCarDateFromOut" style="margin-top:8px; width:100%;">사고일 기준 날짜 확인기 열기 ›</button>'
+        },
+        {
+          ico: '📄',
+          title: '통원 서류 챙기기',
+          body: '<ul><li>사고접수번호</li><li>상해진단서 (초기·추가 진단 시)</li><li>통원확인서</li><li>진료비 영수증 · 세부내역서</li><li>약국 영수증 (처방 조제 시)</li></ul>'
+        },
+        {
+          ico: '📞',
+          title: '합의 전화가 왔어요',
+          body: '<div class="v11-warn-box" style="margin-top:0; margin-bottom:7px;">⚠️ 합의 첫 통화에서 바로 금액을 정하지 않는 것이 안전합니다.</div><ul><li>치료가 충분히 마무리된 뒤 위자료(표준약관 별표1 참고 구조)·휴업손해·향후치료비 등 항목별 구성을 서면이나 문자로 확인하세요.</li><li>개별 건의 최종 기준은 보험증권·약관 및 공식 안내로 확인하시기 바랍니다.</li></ul>'
+        }
+      ];
+
+      function mountOutpatientAccordions(container, onOpenLong) {
+        if (!container) return;
+        const wrap = document.createElement('section');
+        wrap.className = 'card';
+        wrap.style.padding = '14px';
+        wrap.innerHTML = `
+          <h2 class="card-title" style="margin-bottom:10px;">사고 후 통원 단계별 안내</h2>
+          <div class="v9-acc-list">
+            ${CAR_OUTPATIENT_ITEMS.map((it, i) => `
+              <div class="v9-acc-item">
+                <button type="button" class="v9-acc-btn" data-out-idx="${i}">
+                  <span class="v9-acc-left">
+                    <span class="v9-acc-ico" aria-hidden="true">${it.ico}</span>
+                    <span>${it.title}</span>
+                  </span>
+                  <span class="v9-acc-caret" aria-hidden="true">▾</span>
+                </button>
+                <div class="v9-acc-body" id="outBody-${i}">${it.body}</div>
+              </div>`).join('')}
+          </div>`;
+        container.appendChild(wrap);
+        wrap.querySelectorAll('[data-out-idx]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = btn.dataset.outIdx;
+            const body = wrap.querySelector('#outBody-' + idx);
+            const open = !body.classList.contains('open');
+            btn.classList.toggle('open', open);
+            body.classList.toggle('open', open);
+          });
+        });
+        const dateBtn = wrap.querySelector('#openCarDateFromOut');
+        if (dateBtn && typeof onOpenLong === 'function') {
+          dateBtn.addEventListener('click', onOpenLong);
+        }
+      }
+
+      const CAR_POST_INPATIENT_ITEMS = [
+        {
+          ico: '🏠',
+          title: '퇴원했어요',
+          body: '<ul><li>퇴원 시 서류 떼기(입퇴원확인서·진단서·수술확인서 등)</li><li>진료비 영수증·세부내역서 보관</li><li>통원 치료 일정 확인 및 통증 재발 시 진료 기록 남기기</li><li>실손의료비 청구 가능 여부 연동 확인 (중복보상 제한 등 약관 기준 확인)</li></ul>'
+        },
+        {
+          ico: '📅',
+          title: '장기 통원',
+          body: '<ul><li><strong>2026-09-10</strong> 이후 사고 건은 상해 12~14급 기준 <strong>8주 초과 치료 시 추가 검토 기준</strong>(향후치료비·서류 제출 등)이 적용되는지 확인이 필요합니다.</li><li>통원 기간이 길어질수록 진단서·치료기록·세부내역서를 날짜별로 꾸준히 보관하세요.</li></ul><div class="v11-warn-box">⚠️ 2026-09-10 이후 사고 8주 초과 기준은 최신 약관 및 보험사 공식 안내로 최종 확인하세요.</div><button type="button" class="btn-secondary" id="openCarDateFromPost" style="margin-top:8px; width:100%;">사고일 기준 날짜 확인기 열기 ›</button>'
+        },
+        {
+          ico: '📄',
+          title: '통원·입퇴원 서류 챙기기',
+          body: '<ul><li>입퇴원 확인서</li><li>진단서 (질병·상해코드 · 입원/통원 기간)</li><li>통원확인서</li><li>진료비 영수증 · 세부내역서</li><li>사고접수번호</li><li>(해당 시) 수술확인서 · 영상 판독지 · 약국 영수증</li></ul>'
+        },
+        {
+          ico: '💼',
+          title: '일을 쉬고 있어요',
+          body: '<ul><li>휴업손해 참고 기준: 실제 수입감소액의 <strong>85% 상당액</strong></li><li>소득 증빙·과실상계·약관 기준 확인이 필요합니다.</li></ul>'
+        },
+        {
+          ico: '📞',
+          title: '합의 전화가 왔어요',
+          body: '<div class="v11-warn-box" style="margin-top:0; margin-bottom:7px;">⚠️ 합의 첫 통화에서 바로 금액을 정하지 않는 것이 안전합니다.</div><ul><li>치료가 충분히 마무리된 뒤 위자료(표준약관 별표1 참고 구조)·휴업손해·향후치료비 등 항목별 구성을 서면이나 문자로 확인하세요.</li><li>개별 건의 최종 기준은 보험증권·약관 및 공식 안내로 확인하시기 바랍니다.</li></ul>'
+        }
+      ];
+
+      function mountPostInpatientAccordions(container, onOpenLong) {
+        if (!container) return;
+        const wrap = document.createElement('section');
+        wrap.className = 'card';
+        wrap.style.padding = '14px';
+        wrap.innerHTML = `
+          <h2 class="card-title" style="margin-bottom:10px;">입원 후 통원 단계별 안내</h2>
+          <div class="v9-acc-list">
+            ${CAR_POST_INPATIENT_ITEMS.map((it, i) => `
+              <div class="v9-acc-item">
+                <button type="button" class="v9-acc-btn" data-pinp-idx="${i}">
+                  <span class="v9-acc-left">
+                    <span class="v9-acc-ico" aria-hidden="true">${it.ico}</span>
+                    <span>${it.title}</span>
+                  </span>
+                  <span class="v9-acc-caret" aria-hidden="true">▾</span>
+                </button>
+                <div class="v9-acc-body" id="pinpBody-${i}">${it.body}</div>
+              </div>`).join('')}
+          </div>`;
+        container.appendChild(wrap);
+        wrap.querySelectorAll('[data-pinp-idx]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = btn.dataset.pinpIdx;
+            const body = wrap.querySelector('#pinpBody-' + idx);
+            const open = !body.classList.contains('open');
+            btn.classList.toggle('open', open);
+            body.classList.toggle('open', open);
+          });
+        });
+        const dateBtn = wrap.querySelector('#openCarDateFromPost');
+        if (dateBtn && typeof onOpenLong === 'function') {
+          dateBtn.addEventListener('click', onOpenLong);
+        }
       }
 
       function renderCarWizard() {
@@ -5360,21 +6419,24 @@
               <span class="wz-q-label">질문 1</span>
               <h2 class="wz-q-title">지금 사고 후 어떤 단계이신가요?</h2>
               <p class="wz-q-sub">단계에 맞춰 지금 꼭 확인할 체크리스트와 서류만 펼쳐 드려요.</p>
+              <div class="car-grp-label"><span class="car-grp-dot"></span>사고 직후·초동 대응</div>
               <div class="wz-options">
                 <button type="button" class="wz-opt" data-carwz="scene">
-                  <div><span class="wz-opt-title">① 사고가 났어요</span><span class="wz-opt-sub">현장 안전 · 사진/블랙박스 · 보험사 접수번호 받기</span></div>
+                  <span class="wz-opt-ico" aria-hidden="true">🚨</span>
+                  <span class="wz-opt-title">사고가 났어요</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
-                <button type="button" class="wz-opt" data-carwz="init">
-                  <div><span class="wz-opt-title">② 초진 · 통원 중이에요</span><span class="wz-opt-sub">사고접수번호 · 상해진단서 · 영수증/세부내역서</span></div>
+                <button type="button" class="wz-opt" data-carwz="insurer">
+                  <span class="wz-opt-ico" aria-hidden="true">☎️</span>
+                  <span class="wz-opt-title">내 보험사 번호 찾기</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
-                <button type="button" class="wz-opt" data-carwz="long">
-                  <div><span class="wz-opt-title">③ 장기 통원 중이에요</span><span class="wz-opt-sub">사고일 확인기(2026-09-10) · 4주 진단 · 7주 제출 4종</span></div>
-                  <span class="wz-opt-arr">›</span>
-                </button>
-                <button type="button" class="wz-opt primary" data-carwz="settle">
-                  <div><span class="wz-opt-title">④ 합의 전화가 왔어요</span><span class="wz-opt-sub">합의금 구성 · 대물/렌트(35%) · 형사/민사 구분</span></div>
+              </div>
+              <div class="car-grp-label"><span class="car-grp-dot"></span>치료 단계별 안내</div>
+              <div class="wz-options">
+                <button type="button" class="wz-opt" data-carwz="treatment">
+                  <span class="wz-opt-ico" aria-hidden="true">🏥</span>
+                  <span class="wz-opt-title">사고 후 통원 · 입원 단계별 안내</span>
                   <span class="wz-opt-arr">›</span>
                 </button>
               </div>
@@ -5397,9 +6459,93 @@
               · 보험사 접수 후 <strong>사고접수번호</strong> 꼭 받아두기<br/>
               · 당장 괜찮아 보여도 <strong>통증이 느껴지면 당일 진료</strong> 기록 남기기
             </div>`;
+          const sceneInsToggle = document.createElement('div');
+          sceneInsToggle.className = 'v9-acc-item';
+          sceneInsToggle.innerHTML = `
+            <button type="button" class="v9-acc-btn" id="sceneInsToggleBtn">
+              <span class="v9-acc-left"><span class="v9-acc-ico" aria-hidden="true">☎️</span><span>내 보험사 번호 찾기</span></span>
+              <span class="v9-acc-caret" aria-hidden="true">▾</span>
+            </button>
+            <div class="v9-acc-body" id="sceneInsToggleBody" style="padding:10px;"></div>`;
+          focus.appendChild(sceneInsToggle);
+          const sBtn = sceneInsToggle.querySelector('#sceneInsToggleBtn');
+          const sBody = sceneInsToggle.querySelector('#sceneInsToggleBody');
+          mountInsurerFinder(sBody);
+          sBtn.addEventListener('click', () => {
+            const open = !sBody.classList.contains('open');
+            sBtn.classList.toggle('open', open);
+            sBody.classList.toggle('open', open);
+          });
           accInit.classList.remove('wz-hidden');
           setAccExpanded('carAccInit', true);
           accFault.classList.remove('wz-hidden');
+        } else if (st.step === 'dest_treatment') {
+          panel.classList.remove('wz-hidden');
+          updateWzTop('car', 2, 2, true, '전체 보기', () => { st.history.push('dest_treatment'); st.step = 'all'; renderCarWizard(); });
+          panel.innerHTML = `
+            <div class="wz-card">
+              <span class="wz-q-label">치료 단계</span>
+              <h2 class="wz-q-title">지금 어떤 치료 단계이신가요?</h2>
+              <div class="wz-options" style="margin-top:10px;">
+                <button type="button" class="wz-opt" data-cartreat="outpatient">
+                  <span class="wz-opt-ico" aria-hidden="true">🚶</span>
+                  <span class="wz-opt-title">통원 중이신가요?</span>
+                  <span class="wz-opt-arr">›</span>
+                </button>
+                <button type="button" class="wz-opt" data-cartreat="inpatient">
+                  <span class="wz-opt-ico" aria-hidden="true">🏥</span>
+                  <span class="wz-opt-title">입원 중이신가요?</span>
+                  <span class="wz-opt-arr">›</span>
+                </button>
+                <button type="button" class="wz-opt" data-cartreat="post_inpatient">
+                  <span class="wz-opt-ico" aria-hidden="true">🏠</span>
+                  <span class="wz-opt-title">입원 후 통원 중이신가요?</span>
+                  <span class="wz-opt-arr">›</span>
+                </button>
+              </div>
+            </div>`;
+          panel.querySelectorAll('[data-cartreat]').forEach(b => b.addEventListener('click', () => {
+            st.history.push('dest_treatment');
+            st.step = 'dest_' + b.dataset.cartreat;
+            renderCarWizard();
+          }));
+        } else if (st.step === 'dest_post_inpatient') {
+          panel.classList.add('wz-hidden');
+          renderCarVehBox('compact');
+          updateWzTop('car', 0, 2, true, '전체 보기', () => { st.history.push('dest_post_inpatient'); st.step = 'all'; renderCarWizard(); });
+          focus.classList.remove('wz-hidden');
+          mountPostInpatientAccordions(focus, () => {
+            st.history.push('dest_post_inpatient');
+            st.step = 'dest_long';
+            renderCarWizard();
+          });
+          state.carDocCat = 'car_init';
+          renderDocs();
+          docsCard.classList.remove('wz-hidden');
+        } else if (st.step === 'dest_outpatient') {
+          panel.classList.add('wz-hidden');
+          renderCarVehBox('compact');
+          updateWzTop('car', 0, 1, true, '전체 보기', () => { st.history.push('dest_outpatient'); st.step = 'all'; renderCarWizard(); });
+          focus.classList.remove('wz-hidden');
+          mountOutpatientAccordions(focus, () => {
+            st.history.push('dest_outpatient');
+            st.step = 'dest_long';
+            renderCarWizard();
+          });
+          state.carDocCat = 'car_init';
+          renderDocs();
+          docsCard.classList.remove('wz-hidden');
+        } else if (st.step === 'dest_inpatient') {
+          panel.classList.add('wz-hidden');
+          renderCarVehBox('compact');
+          updateWzTop('car', 0, 1, true, '전체 보기', () => { st.history.push('dest_inpatient'); st.step = 'all'; renderCarWizard(); });
+          focus.classList.remove('wz-hidden');
+          mountInpatientAccordions(focus);
+        } else if (st.step === 'dest_insurer') {
+          panel.classList.add('wz-hidden');
+          updateWzTop('car', 0, 1, true, '전체 보기', () => { st.history.push('dest_insurer'); st.step = 'all'; renderCarWizard(); });
+          focus.classList.remove('wz-hidden');
+          mountInsurerFinder(focus);
         } else if (st.step === 'dest_init') {
           panel.classList.add('wz-hidden');
           renderCarVehBox('compact');
@@ -5538,6 +6684,37 @@
       document.querySelectorAll('[data-advisor-call]').forEach(btn => {
         btn.addEventListener('click', handleAdvisorCall);
       });
+      document.querySelectorAll('[data-kakao-gen-check], [data-sticky-kakao]').forEach(link => {
+        if (ADVISOR_CONFIG && ADVISOR_CONFIG.kakaoUrl) {
+          link.setAttribute('href', ADVISOR_CONFIG.kakaoUrl);
+          link.setAttribute('target', '_blank');
+          link.setAttribute('rel', 'noopener noreferrer');
+        }
+      });
+      document.querySelectorAll('[data-sticky-tel]').forEach(link => {
+        if (ADVISOR_CONFIG && ADVISOR_CONFIG.phone) {
+          const telDigits = String(ADVISOR_CONFIG.phone).replace(/[^0-9+]/g, '');
+          if (telDigits) link.setAttribute('href', 'tel:' + telDigits);
+        }
+      });
+      const unknownPairs = [
+        { btn: document.getElementById('tUnknownGenBtn'), card: document.getElementById('tUnknownGenCard'), sel: '[data-tgen]' },
+        { btn: document.getElementById('dUnknownGenBtn'), card: document.getElementById('dUnknownGenCard'), sel: '[data-dgen]' }
+      ];
+      unknownPairs.forEach(pair => {
+        if (!pair.btn || !pair.card) return;
+        pair.btn.addEventListener('click', () => {
+          const willOpen = pair.card.classList.contains('hidden');
+          pair.card.classList.toggle('hidden', !willOpen);
+          pair.btn.classList.toggle('active', willOpen);
+        });
+        document.querySelectorAll(pair.sel).forEach(genBtn => {
+          genBtn.addEventListener('click', () => {
+            pair.card.classList.add('hidden');
+            pair.btn.classList.remove('active');
+          });
+        });
+      });
 
 
       // ===== Car Accident Immediate 5-Check Interactive Checklist =====
@@ -5637,12 +6814,17 @@
         btn.addEventListener('click', shareClaimGuide);
       });
 
-      // Init
-      renderSimple();
-      renderDetail();
-      renderRejectSteps();
-      renderCarDates();
-      renderSurcharge();
+      // Init (defensive DOM readiness + error isolation for embedded preview hosts)
+      function initAllViews() {
+        [renderSimple, renderDetail, renderRejectSteps, renderCarDates, renderSurcharge].forEach(fn => {
+          try { if (typeof fn === 'function') fn(); } catch (e) { console.error(e); }
+        });
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initAllViews, { once: true });
+      } else {
+        initAllViews();
+      }
     })();
   </script>
 </body>
