@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>D/W 보상 청구 및 사고 처리 길잡이 | 대나무숲 김대원</title>
   <meta name="description" content="대나무숲 김대원 · D/W 컨설팅 — 상황별 보상 청구 및 사고 처리 일반 제도 안내 길잡이" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="D/W 보상 청구 및 사고 처리 길잡이" />
+  <meta property="og:description" content="병원 다녀왔을 때 챙길 서류, 보완·거절 대응, 교통사고 처리 체크리스트까지 한 번에 확인하세요. (개인정보 전송 없음)" />
+  <meta property="og:url" content="https://dw-partner365.github.io/guide/claim/" />
   <style>
     :root {
       --forest: #1E3F2B;
@@ -2464,6 +2468,100 @@
       .hmc-sub { font-size: 9.2px; }
     }
 
+
+    /* ===== Share to Loved Ones Button (Champagne Gold Accent) ===== */
+    .home-share-btn {
+      appearance: none;
+      width: 100%;
+      border: 1.5px solid #CDA983;
+      border-radius: 16px;
+      padding: 13px 15px;
+      background: linear-gradient(135deg, #FBF4E8 0%, #F5E9D3 100%);
+      color: #1E3F2B;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      box-shadow: 0 6px 18px rgba(205, 169, 131, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+      transition: transform 0.12s ease, box-shadow 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    .home-share-btn:hover {
+      background: linear-gradient(135deg, #FCF7EE 0%, #F1E2C6 100%);
+      border-color: #B88F63;
+      box-shadow: 0 8px 22px rgba(205, 169, 131, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+      transform: translateY(-1px);
+    }
+    .home-share-btn:active {
+      transform: scale(0.985) translateY(0);
+      box-shadow: 0 3px 10px rgba(205, 169, 131, 0.22);
+    }
+    .home-share-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #1E3F2B;
+      color: #CDA983;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 3px 10px rgba(30, 63, 43, 0.18);
+    }
+    .home-share-copy {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .home-share-main { font-size: 14px; font-weight: 800; color: #1E3F2B; letter-spacing: -0.02em; }
+    .home-share-sub { font-size: 11.5px; font-weight: 600; color: #5C4B36; line-height: 1.35; }
+    .home-share-arrow {
+      font-size: 16px;
+      font-weight: 800;
+      color: #9A7449;
+      flex-shrink: 0;
+    }
+    .home-share-btn--compact {
+      justify-content: center;
+      text-align: center;
+      padding: 12px 15px;
+    }
+    .home-share-btn--compact .home-share-copy {
+      flex: 0 1 auto;
+      text-align: left;
+    }
+    .mini-share-btn {
+      border: 1.5px solid #CDA983;
+      background: linear-gradient(135deg, #FBF4E8 0%, #F5E9D3 100%);
+      color: #1E3F2B;
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      white-space: nowrap;
+      box-shadow: 0 3px 10px rgba(205, 169, 131, 0.18);
+      transition: transform 0.12s ease, box-shadow 0.14s ease, background 0.14s ease, border-color 0.14s ease;
+    }
+    .mini-share-btn svg { color: #9A7449; flex-shrink: 0; }
+    .mini-share-btn:hover {
+      background: linear-gradient(135deg, #FCF7EE 0%, #F1E2C6 100%);
+      border-color: #B88F63;
+      box-shadow: 0 5px 14px rgba(205, 169, 131, 0.28);
+    }
+    .mini-share-btn:active { transform: scale(0.98); }
+    @media print {
+      .home-share-btn, .mini-share-btn { display: none !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -2557,6 +2655,15 @@
             <span class="hcta-sub">실손 세대 확인·증권 점검·가입 조건이 헷갈리시면 편하게 문의하세요</span>
           </div>
           <span class="hcta-arrow" aria-hidden="true">→</span>
+        </button>
+
+        <button type="button" class="home-share-btn" data-share-guide="1">
+          <span class="home-share-badge" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></span>
+          <span class="home-share-copy">
+            <span class="home-share-main">소중한 사람에게 공유하기</span>
+            <span class="home-share-sub">가족·친구·동료가 병원·사고로 당황할 때 보내주세요</span>
+          </span>
+          <span class="home-share-arrow" aria-hidden="true">→</span>
         </button>
       </div>
     </main>
@@ -2995,9 +3102,10 @@
           <button type="button" class="btn-secondary" id="hDocsToSimpleBtn">총액만 먼저 대략 계산해보기</button>
         </div>
 
-        <div class="action-row" id="hActionRow">
+        <div class="action-row" id="hActionRow" style="grid-template-columns:1fr 1fr;">
           <button type="button" class="btn-primary" id="copySummaryBtn">결과 요약 복사</button>
-          <button type="button" class="btn-secondary" id="printPageBtn">인쇄 / PDF 저장</button>
+          <button type="button" class="btn-secondary" id="printPageBtn">인쇄 / PDF</button>
+          <button type="button" class="mini-share-btn" data-share-guide="1" aria-label="소중한 사람에게 공유하기" style="grid-column:1 / -1;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>소중한 사람에게 공유</button>
         </div>
       </div>
     </section>
@@ -3101,7 +3209,10 @@
           </div>
         </div>
 
-        <button type="button" class="btn-secondary" id="rjAdvisorBtn" data-go="advisor">가입 증권·약관 구조 확인 요청</button>
+        <div style="display:flex; gap:8px; align-items:stretch;">
+          <button type="button" class="btn-secondary" id="rjAdvisorBtn" data-go="advisor" style="flex:1;">가입 증권·약관 구조 확인 요청</button>
+          <button type="button" class="mini-share-btn" data-share-guide="1" aria-label="소중한 사람에게 공유하기"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>소중한 사람에게 공유</button>
+        </div>
       </div>
     </section>
 
@@ -3249,6 +3360,13 @@
             </ul>
           </div>
         </div>
+        <button type="button" class="home-share-btn home-share-btn--compact" data-share-guide="1" style="margin-top:4px;">
+          <span class="home-share-badge" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></span>
+          <span class="home-share-copy">
+            <span class="home-share-main">소중한 사람에게 공유하기</span>
+            <span class="home-share-sub">가족·친구·동료가 병원·사고로 당황할 때 보내주세요</span>
+          </span>
+        </button>
       </div>
     </section>
 
@@ -3346,15 +3464,8 @@
       <div style="margin-bottom:5px;">
         <strong>1. 개인정보 로컬 처리 안내:</strong> 모든 입력 정보는 사용자 기기 내에서만 처리되며 외부로 전송되지 않습니다.
       </div>
-      <div style="margin-bottom:5px;">
+      <div>
         <strong>2. 법률·손해사정 비대행 고지 (변호사법·보험업법):</strong> 운영자(보험설계사)는 개별 사건의 법률 판단·자문, 손해배상액 산정, 손해사정, 합의·분쟁조정·소송 대리 또는 알선을 수행하지 않습니다. 개별 분쟁·손해사정·법률 판단은 독립 손해사정사·변호사 또는 공적 절차(금융감독원 1332 · 한국소비자원 1372 · 손해보험협회)를 통해 확인하시기 바랍니다.
-      </div>
-      <div style="margin-bottom:5px;">
-        <strong>3. 보험 모집·비교 및 금소법 고지:</strong> 실손 세대 비교는 기존 계약의 해지·신규 전환 권유가 아닌 일반 참고 정보입니다. 계약 체결 전 상품설명서·약관을 반드시 확인하실 권리가 있으며, 기존 계약 해지 후 신규 계약 체결 시 인수 거절·보험료 인상·보장 변경이 발생할 수 있습니다.
-      </div>
-      <div style="padding-top:6px; border-top:1px dashed #C6D1C8; color:var(--text-muted); font-size:10.2px; line-height:1.5;">
-        대리점명: [소속 보험대리점명] · 모집종사자: 김대원 (등록번호: [등록번호 입력])<br />
-        [준법감시인 확인필 제0000-0000호 (유효기간: YYYY.MM.DD ~ YYYY.MM.DD)]
       </div>
     </div>
     <div class="footer-brand"><strong>D/W 보상 청구 및 사고 처리 길잡이</strong> · 대나무숲 김대원 · D/W 컨설팅</div>
@@ -3381,7 +3492,7 @@
     const ADVISOR_CONFIG = {
       name: '김대원 팀장 · 대나무숲',
       role: 'D/W 컨설팅 · DEEP LISTENER - WEALTH MANAGER',
-      phone: '',        // 예: '010-1234-5678'
+      phone: '010-6616-9646', // 김대원 팀장 직통
       kakaoUrl: 'https://open.kakao.com/o/s73HFHUi', // 이벤트 재무 상담 / 김대원 팀장
       surveyUrl: 'https://forms.gle/GVFqTuypkssH3Vcs9' // D/W 사전재무진단 설문
     };
@@ -4704,7 +4815,7 @@
         if (url) el.href = url;
         else { el.removeAttribute('target'); el.addEventListener('click', (e) => { e.preventDefault(); showToast(msg); }); }
       }
-      wireAdv('advTelBtn', ADVISOR_CONFIG.phone ? `tel:${ADVISOR_CONFIG.phone}` : '', 'ADVISOR_CONFIG에 전화번호를 입력해 주세요.');
+      wireAdv('advTelBtn', ADVISOR_CONFIG.phone ? `tel:${ADVISOR_CONFIG.phone.replace(/[^0-9+]/g, '')}` : '', 'ADVISOR_CONFIG에 전화번호를 입력해 주세요.');
       wireAdv('advKakaoBtn', ADVISOR_CONFIG.kakaoUrl, 'ADVISOR_CONFIG에 카카오톡 링크를 입력해 주세요.');
       wireAdv('advSurveyBtn', ADVISOR_CONFIG.surveyUrl, 'ADVISOR_CONFIG에 사전 진단 링크를 입력해 주세요.');
 
@@ -5500,6 +5611,31 @@
         });
       }
       renderCarInitChecks();
+
+
+      // ===== Share to Friend (Web Share API + Clipboard Fallback) =====
+      const SHARE_PAYLOAD = {
+        title: 'D/W 보상 청구 및 사고 처리 길잡이',
+        text: '병원 다녀왔을 때 챙길 서류, 보완·거절, 교통사고 체크리스트를 한 번에 볼 수 있어요. (개인정보 전송 없음)',
+        url: 'https://dw-partner365.github.io/guide/claim/'
+      };
+      function shareClaimGuide() {
+        const fallbackCopy = () => {
+          const fullText = `${SHARE_PAYLOAD.title}\n${SHARE_PAYLOAD.text}\n${SHARE_PAYLOAD.url}`;
+          copyPlainText(fullText, '공유 문구와 링크를 복사했어요. 카카오톡에 붙여넣어 보내세요.');
+        };
+        if (navigator.share) {
+          navigator.share(SHARE_PAYLOAD).catch((err) => {
+            if (err && err.name === 'AbortError') return;
+            fallbackCopy();
+          });
+        } else {
+          fallbackCopy();
+        }
+      }
+      document.querySelectorAll('[data-share-guide]').forEach(btn => {
+        btn.addEventListener('click', shareClaimGuide);
+      });
 
       // Init
       renderSimple();
