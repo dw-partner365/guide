@@ -9,6 +9,10 @@
   <meta property="og:title" content="D/W 보상 청구 및 사고 처리 길잡이" />
   <meta property="og:description" content="병원 다녀왔을 때 챙길 서류, 보완·거절 대응, 교통사고 처리 체크리스트까지 한 번에 확인하세요. (개인정보 전송 없음)" />
   <meta property="og:url" content="https://dw-partner365.github.io/guide/claim/" />
+  <meta name="theme-color" content="#1E3F2B" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="D/W 보상 청구 길잡이" />
   <style>
     :root {
       --forest: #1E3F2B;
@@ -3326,6 +3330,53 @@
       .home-mini-card .hmc-title { font-size: 12px !important; }
       .seg-btn { font-size: 12.8px !important; }
     }
+    /* ===== v14 Home Screen Install Guide ===== */
+    .install-guide-wrap {
+      margin: 0 14px 12px;
+    }
+    .install-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+    .install-tab-btn {
+      appearance: none;
+      border: 1px solid #E2DDD3;
+      background: #FFFFFF;
+      color: #1A261F;
+      border-radius: 10px;
+      padding: 10px 8px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .install-tab-btn.active {
+      background: #EBF3EE;
+      border: 1.5px solid #3B7A57;
+      color: #1E3F2B;
+    }
+    .install-pane {
+      display: none;
+      font-size: 14px;
+      line-height: 1.62;
+      color: #24332A;
+    }
+    .install-pane.active {
+      display: block;
+    }
+    .install-pane ol,
+    .install-pane ul {
+      margin: 4px 0 0;
+      padding-left: 19px;
+    }
+    .install-pane li {
+      margin-bottom: 5px;
+    }
+    @media print {
+      .install-guide-wrap { display: none !important; }
+    }
   </style>
 </head>
 <body>
@@ -4247,6 +4298,41 @@
         </section>
       </div>
     </section>
+
+    <!-- Home Screen Install Guide (Default Collapsed) -->
+    <div class="install-guide-wrap">
+      <div class="v9-acc-item">
+        <button type="button" class="v9-acc-btn" id="installGuideToggleBtn" aria-expanded="false" aria-controls="installGuideBody">
+          <span class="v9-acc-left">
+            <span class="v9-acc-ico" aria-hidden="true">📲</span>
+            <span>홈 화면에 추가하기</span>
+          </span>
+          <span class="v9-acc-caret" aria-hidden="true">▾</span>
+        </button>
+        <div class="v9-acc-body" id="installGuideBody">
+          <div class="install-tabs" role="tablist" aria-label="기기 선택">
+            <button type="button" class="install-tab-btn active" data-install-tab="android" role="tab" aria-selected="true">안드로이드</button>
+            <button type="button" class="install-tab-btn" data-install-tab="ios" role="tab" aria-selected="false">iOS</button>
+          </div>
+          <div class="install-pane active" id="installPane-android">
+            <ul>
+              <li>카카오톡으로 열었다면 오른쪽 아래 점 3개 → <strong>다른 브라우저로 열기</strong>를 먼저 선택해 주세요.</li>
+              <li><strong>Chrome:</strong> 오른쪽 위 점 3개(⋮) → <strong>홈 화면에 추가</strong> → <strong>추가</strong></li>
+              <li><strong>삼성 인터넷:</strong> 아래 메뉴(≡) → <strong>현재 페이지 추가</strong> → <strong>홈 화면</strong></li>
+            </ul>
+          </div>
+          <div class="install-pane" id="installPane-ios">
+            <ol>
+              <li>Safari로 이 페이지를 엽니다. (카카오톡으로 열었다면 오른쪽 아래 점 3개 → <strong>Safari로 열기</strong>)</li>
+              <li>화면 아래 <strong>공유 버튼</strong>(네모 위 화살표)을 누릅니다.</li>
+              <li>아래로 내려 <strong>홈 화면에 추가</strong>를 누릅니다.</li>
+              <li>오른쪽 위 <strong>추가</strong>를 누르면 바탕화면에 아이콘이 생깁니다.</li>
+            </ol>
+          </div>
+          <div class="v11-warn-box" style="margin-top:10px;">⚠️ 카카오톡 안에서 바로는 추가가 안 될 수 있으니 Safari·Chrome 등 기본 브라우저에서 열어주세요.</div>
+        </div>
+      </div>
+    </div>
 
     <!-- Global Compliance Footer (준법 심의 신청용 필수 고지문) -->
     <div class="disclaimer" style="font-size:10.6px; line-height:1.58; text-align:left; padding:13px 13px; border:1px solid #D5DDD6; background:#F5F7F5;">
@@ -6814,9 +6900,38 @@
         btn.addEventListener('click', shareClaimGuide);
       });
 
+      // Home Screen Install Guide toggle & OS tabs
+      function bindInstallGuide() {
+        const toggleBtn = document.getElementById('installGuideToggleBtn');
+        const body = document.getElementById('installGuideBody');
+        if (toggleBtn && body) {
+          toggleBtn.addEventListener('click', () => {
+            const open = !body.classList.contains('open');
+            toggleBtn.classList.toggle('open', open);
+            body.classList.toggle('open', open);
+            toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          });
+        }
+        const tabs = document.querySelectorAll('[data-install-tab]');
+        tabs.forEach(tab => {
+          tab.addEventListener('click', () => {
+            const target = tab.dataset.installTab;
+            tabs.forEach(t => {
+              const active = t.dataset.installTab === target;
+              t.classList.toggle('active', active);
+              t.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+            ['android', 'ios'].forEach(os => {
+              const pane = document.getElementById('installPane-' + os);
+              if (pane) pane.classList.toggle('active', os === target);
+            });
+          });
+        });
+      }
+
       // Init (defensive DOM readiness + error isolation for embedded preview hosts)
       function initAllViews() {
-        [renderSimple, renderDetail, renderRejectSteps, renderCarDates, renderSurcharge].forEach(fn => {
+        [renderSimple, renderDetail, renderRejectSteps, renderCarDates, renderSurcharge, bindInstallGuide].forEach(fn => {
           try { if (typeof fn === 'function') fn(); } catch (e) { console.error(e); }
         });
       }
