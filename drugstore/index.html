@@ -1,0 +1,1870 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>약국 화재보험 · 약사배상책임 길잡이 | 대나무숲 김대원</title>
+<meta name="description" content="약국 원장님을 위한 약사배상책임(약화사고)·화재보험 핵심 구조와 사고 대응 절차를 한눈에 정리한 안내서입니다. 🌿">
+<meta property="og:title" content="약국 화재보험 · 약사배상책임 길잡이 🌿">
+<meta property="og:description" content="조제 과실 보상 범위부터 2026~2027 단체보험 변경 기준, 면책 사항과 화재보험 연계 포인트까지 쉽고 명확하게 확인하세요.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --forest: #1E3F2B;
+    --bamboo: #3B7A57;
+    --bamboo-soft: #8FB399;
+    --bamboo-tint: #EBF3EE;
+    --gold: #CDA983;
+    --gold-deep: #8C6A45;
+    --gold-bg: #FFFDF9;
+    --cream: #FBF9F5;
+    --outer-bg: #E8EEE9;
+    --surface: #FFFFFF;
+    --ink: #1A261F;
+    --ink-sub: #4F5E55;
+    --border: #E2DDD3;
+    --amber-bg: #FFF8E7;
+    --amber-bar: #D97706;
+    --amber-ink: #4A2B00;
+    --kakao-bg: #F6E9A6;
+    --kakao-border: #E0CF7F;
+    --kakao-ink: #3A3114;
+    --danger-bg: #FDF2F2;
+    --danger-border: #E8B4B4;
+    --danger-ink: #7F1D1D;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    background: var(--outer-bg);
+    color: var(--ink);
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .app-shell {
+    max-width: 430px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: var(--cream);
+    box-shadow: 0 12px 40px rgba(30, 63, 43, 0.08);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+
+  /* Brand Header */
+  .brand-header {
+    background: linear-gradient(180deg, #E8EEE9 0%, var(--cream) 100%);
+    padding: 18px 20px 14px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    backdrop-filter: blur(8px);
+  }
+
+  .logo-lockup {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+    text-align: left;
+  }
+
+  .dw-mark {
+    display: inline-flex;
+    align-items: center;
+    font-family: 'Noto Serif KR', Georgia, serif;
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 1;
+    color: var(--forest);
+    letter-spacing: -0.02em;
+    position: relative;
+  }
+
+  .dw-slash {
+    display: inline-block;
+    width: 3px;
+    height: 22px;
+    background: var(--bamboo);
+    transform: rotate(18deg);
+    margin: 0 4px;
+    border-radius: 2px;
+    position: relative;
+  }
+
+  .dw-slash::before {
+    content: '';
+    position: absolute;
+    left: -1px;
+    top: 9px;
+    width: 5px;
+    height: 3px;
+    background: var(--gold);
+    border-radius: 1px;
+  }
+
+  .dw-slash::after {
+    content: '';
+    position: absolute;
+    right: -6px;
+    top: -2px;
+    width: 7px;
+    height: 4px;
+    background: var(--bamboo);
+    border-radius: 0 6px 0 6px;
+    transform: rotate(-28deg);
+  }
+
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .brand-sub {
+    font-size: 9.5px;
+    letter-spacing: 0.08em;
+    color: var(--bamboo);
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .brand-name {
+    font-size: 13px;
+    color: var(--forest);
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .header-home-btn {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--forest);
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 6px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.15s, border-color 0.15s;
+  }
+
+  .header-home-btn:hover {
+    background: var(--bamboo-tint);
+    border-color: var(--bamboo);
+  }
+
+  /* Views */
+  .view {
+    display: none;
+    padding: 0 0 28px;
+    animation: fadeIn 0.22s ease;
+  }
+
+  .view.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    padding: 26px 20px 18px;
+    overflow: hidden;
+    background: var(--cream);
+  }
+
+  .hero-watermark {
+    position: absolute;
+    right: -18px;
+    top: 4px;
+    width: 220px;
+    height: 220px;
+    object-fit: contain;
+    opacity: 0.25;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+  }
+
+  .hero-fade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(251, 249, 245, 0.68) 0%, rgba(251, 249, 245, 0.12) 48%, rgba(251, 249, 245, 0.78) 100%);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+  }
+
+  .pill-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--bamboo-tint);
+    border: 1px solid #CFE0D5;
+    color: var(--forest);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 24px;
+    line-height: 1.34;
+    color: var(--forest);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    margin-bottom: 10px;
+  }
+
+  .hero-desc {
+    font-size: 14.5px;
+    color: var(--ink-sub);
+    line-height: 1.6;
+    margin-bottom: 18px;
+  }
+
+  .hero-desc strong {
+    color: var(--forest);
+    font-weight: 700;
+    font-size: 1.06em;
+  }
+
+  .hero-kpi-strip {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .kpi-chip {
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 13px 14px;
+    box-shadow: 0 2px 10px rgba(30, 63, 43, 0.04);
+  }
+
+  .kpi-label {
+    font-size: 12px;
+    color: var(--ink-sub);
+    font-weight: 500;
+    margin-bottom: 2px;
+  }
+
+  .kpi-val {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--forest);
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+  }
+
+  .kpi-note {
+    font-size: 12px;
+    color: var(--gold-deep);
+    font-weight: 600;
+    margin-top: 2px;
+  }
+
+  /* Primary Navigation Buttons (Progressive Disclosure: Icon + Title + Arrow ONLY) */
+  .nav-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    padding: 0 20px;
+  }
+
+  .nav-card-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: 16px;
+    padding: 17px 18px;
+    cursor: pointer;
+    font-family: inherit;
+    text-align: left;
+    box-shadow: 0 2px 10px rgba(30, 63, 43, 0.035);
+    transition: background 0.15s, border-color 0.15s, transform 0.12s, box-shadow 0.15s;
+  }
+  .nav-card-btn:focus-visible,
+  .acc-trigger:focus-visible,
+  .sim-chip:focus-visible,
+  .btn-internal:focus-visible,
+  .btn-kakao:focus-visible,
+  .btn-outline:focus-visible,
+  .os-tab:focus-visible {
+    outline: 2px solid var(--bamboo);
+    outline-offset: 2px;
+  }
+
+  .nav-card-btn:hover,
+  .nav-card-btn.selected {
+    background: var(--bamboo-tint);
+    border-color: var(--bamboo);
+  }
+
+  .nav-card-btn:active {
+    transform: scale(0.99);
+  }
+
+  .nav-card-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .nav-ico {
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+    background: var(--bamboo-tint);
+    border: 1px solid #D5E4DA;
+    color: var(--bamboo);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .nav-ico svg {
+    width: 19px;
+    height: 19px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .acc-ico-svg {
+    width: 18px;
+    height: 18px;
+    stroke: var(--bamboo);
+    fill: none;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+  }
+  .btn-ico-svg {
+    width: 16px;
+    height: 16px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+  }
+
+
+  .nav-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.35;
+  }
+
+  .nav-card-btn.selected .nav-title,
+  .nav-card-btn:hover .nav-title {
+    color: var(--forest);
+  }
+
+  .nav-arrow {
+    font-size: 16px;
+    color: var(--bamboo);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  /* Sub-view Header */
+  .sub-hero {
+    padding: 22px 20px 16px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  .sub-hero h2 {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 21px;
+    color: var(--forest);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.35;
+    margin-bottom: 8px;
+  }
+
+  .sub-hero p {
+    font-size: 14.5px;
+    color: var(--ink-sub);
+    line-height: 1.6;
+  }
+
+  .content-pad {
+    padding: 18px 20px 0;
+  }
+
+  /* Mini Section Title */
+  .section-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--bamboo);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  /* Accordion (Default Collapsed, Icon + Title + Chevron ONLY) */
+  .acc-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .acc-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 1px 6px rgba(30, 63, 43, 0.025);
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+
+  .acc-item.open {
+    border-color: var(--bamboo);
+  }
+
+  .acc-trigger {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 15px 16px;
+    background: var(--surface);
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    text-align: left;
+    transition: background 0.15s;
+  }
+
+  .acc-item.open .acc-trigger {
+    background: var(--bamboo-tint);
+  }
+
+  .acc-trigger-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .acc-ico {
+    font-size: 18px;
+    flex-shrink: 0;
+    line-height: 1;
+  }
+
+  .acc-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.38;
+  }
+
+  .acc-item.open .acc-title {
+    color: var(--forest);
+  }
+
+  .acc-chevron {
+    font-size: 13px;
+    color: var(--bamboo);
+    font-weight: 700;
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+  }
+
+  .acc-item.open .acc-chevron {
+    transform: rotate(180deg);
+  }
+
+  .acc-panel {
+    display: none;
+    padding: 15px 16px 17px;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    font-size: 14.5px;
+    color: var(--ink);
+    line-height: 1.65;
+  }
+
+  .acc-item.open .acc-panel {
+    display: block;
+  }
+
+  .acc-panel p + p {
+    margin-top: 10px;
+  }
+
+  .clean-list {
+    list-style: none;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .clean-list li {
+    position: relative;
+    padding-left: 15px;
+    font-size: 14.5px;
+    line-height: 1.6;
+  }
+
+  .clean-list li::before {
+    content: '•';
+    position: absolute;
+    left: 2px;
+    top: 0;
+    color: var(--bamboo);
+    font-weight: 800;
+  }
+
+  .clean-list.warn li::before {
+    color: var(--amber-bar);
+  }
+
+  .emphasis {
+    color: var(--forest);
+    font-weight: 700;
+    font-size: 1.05em;
+  }
+
+  /* Amber Caution Box */
+  .amber-box {
+    background: var(--amber-bg);
+    border-left: 4px solid var(--amber-bar);
+    color: var(--amber-ink);
+    padding: 13px 14px;
+    border-radius: 0 12px 12px 0;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 12px;
+  }
+
+  .amber-box strong {
+    font-weight: 700;
+    color: var(--amber-ink);
+  }
+
+  /* Inline Glossary Toggle */
+  .term-btn {
+    display: inline;
+    background: none;
+    border: none;
+    border-bottom: 1.5px dashed var(--bamboo);
+    color: var(--forest);
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: 700;
+    padding: 0 1px;
+    cursor: pointer;
+    line-height: inherit;
+  }
+
+  .term-btn:hover {
+    background: var(--bamboo-tint);
+  }
+
+  .term-pop {
+    display: none;
+    margin-top: 9px;
+    padding: 10px 12px;
+    background: #F4F8F5;
+    border: 1px solid #C8DDD0;
+    border-radius: 10px;
+    font-size: 13.5px;
+    color: var(--ink);
+    line-height: 1.55;
+  }
+
+  .term-pop.open {
+    display: block;
+  }
+
+  .term-pop strong {
+    color: var(--forest);
+  }
+
+  /* Compact Comparison Table */
+  .table-wrap {
+    overflow-x: auto;
+    margin-top: 10px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    line-height: 1.48;
+  }
+
+  th {
+    background: var(--bamboo-tint);
+    color: var(--forest);
+    font-weight: 700;
+    text-align: left;
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+
+  td {
+    padding: 9px 10px;
+    border-bottom: 1px solid #EFECE6;
+    vertical-align: top;
+    color: var(--ink);
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  .badge-ok {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background: var(--bamboo-tint);
+    color: var(--forest);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .badge-no {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background: var(--danger-bg);
+    color: var(--danger-ink);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .badge-warn {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background: var(--amber-bg);
+    color: var(--amber-ink);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  /* Interactive Self-Check Simulator */
+  .sim-group {
+    margin-top: 12px;
+  }
+
+  .sim-q {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 7px;
+  }
+
+  .sim-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .sim-chip {
+    background: var(--surface);
+    color: var(--ink);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 11px;
+    font-size: 13.5px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+  }
+
+  .sim-chip.selected {
+    background: var(--bamboo-tint);
+    color: var(--forest);
+    border-color: var(--bamboo);
+  }
+
+  .sim-result {
+    margin-top: 14px;
+    padding: 13px 14px;
+    border-radius: 12px;
+    background: #F6F9F7;
+    border: 1px solid #CFE0D5;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .sim-result-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--forest);
+    margin-bottom: 6px;
+  }
+
+  /* Checklist */
+  .progress-wrap {
+    margin: 12px 0 14px;
+  }
+
+  .progress-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--forest);
+    margin-bottom: 6px;
+  }
+
+  .progress-track {
+    width: 100%;
+    height: 9px;
+    background: #E2E9E4;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--bamboo);
+    border-radius: 999px;
+    transition: width 0.25s ease;
+  }
+
+  .check-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .check-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 13px;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+
+  .check-row.checked {
+    background: var(--bamboo-tint);
+    border-color: var(--bamboo);
+  }
+
+  .check-row input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--bamboo);
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  .check-text {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+
+  .check-row.checked .check-text {
+    color: var(--forest);
+    font-weight: 600;
+  }
+
+  /* Timeline steps */
+  .step-badge {
+    display: inline-block;
+    min-width: 24px;
+    height: 24px;
+    line-height: 24px;
+    text-align: center;
+    border-radius: 999px;
+    background: var(--bamboo-tint);
+    color: var(--forest);
+    font-size: 12.5px;
+    font-weight: 800;
+    border: 1px solid var(--bamboo);
+    flex-shrink: 0;
+  }
+
+  /* Action Buttons (Strict Role Separation!) */
+  .action-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 20px 0;
+  }
+
+  /* Internal navigation button: light green */
+  .btn-internal {
+    width: 100%;
+    padding: 13px 16px;
+    border-radius: 13px;
+    background: var(--bamboo-tint);
+    border: 1.5px solid var(--bamboo);
+    color: var(--forest);
+    font-size: 14.5px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+  }
+
+  /* External link / other guide button: warm white + champagne gold */
+  .btn-external {
+    width: 100%;
+    padding: 13px 16px;
+    border-radius: 13px;
+    background: var(--gold-bg);
+    border: 1.5px solid var(--gold);
+    color: #4A3A20;
+    font-size: 14.5px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+  }
+
+  /* Kakao button: toned-down pale yellow (toned-down yellow) */
+  .btn-kakao {
+    width: 100%;
+    padding: 13px 16px;
+    border-radius: 13px;
+    background: var(--kakao-bg);
+    border: 1.5px solid var(--kakao-border);
+    color: var(--kakao-ink);
+    font-size: 14.5px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+  }
+
+  .btn-outline {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  /* Common Footer Accordions (3 items) */
+  .common-section {
+    padding: 22px 20px 10px;
+    border-top: 1px solid var(--border);
+    margin-top: 24px;
+  }
+
+  .os-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 11px;
+  }
+
+  .os-tab {
+    padding: 9px 10px;
+    border-radius: 10px;
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 13.5px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+  }
+
+  .os-tab.selected {
+    background: var(--bamboo-tint);
+    border-color: var(--bamboo);
+    color: var(--forest);
+  }
+
+  .os-panel {
+    display: none;
+  }
+
+  .os-panel.active {
+    display: block;
+  }
+
+  .copy-row {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  /* Footer */
+  .site-footer {
+    margin-top: auto;
+    padding: 18px 20px 28px;
+    font-size: 12px;
+    color: var(--ink-sub);
+    line-height: 1.6;
+    background: #F4F1EB;
+    border-top: 1px solid var(--border);
+  }
+
+  .footer-brand {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--forest);
+    margin-bottom: 4px;
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%) translateY(16px);
+    background: var(--forest);
+    color: #FFFFFF;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+    z-index: 90;
+    white-space: nowrap;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <!-- Header -->
+  <header class="brand-header">
+    <button type="button" class="logo-lockup" data-go="home" aria-label="처음 화면으로 이동">
+      <span class="dw-mark" aria-hidden="true">D<span class="dw-slash"></span>W</span>
+      <span class="brand-text">
+        <span class="brand-sub">DEEP LISTENER · WEALTH MANAGER</span>
+        <span class="brand-name">대나무숲 김대원</span>
+      </span>
+    </button>
+    <button type="button" class="header-home-btn" id="headerHomeBtn" data-go="home" style="display:none;">처음으로</button>
+  </header>
+
+  <!-- HOME VIEW -->
+  <main id="view-home" class="view active">
+    <section class="hero">
+      <img class="hero-watermark" src="data:image/webp;base64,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" alt="" aria-hidden="true">
+      <div class="hero-fade"></div>
+      <div class="hero-content">
+        <h1>약국 화재보험 ·<br>약사배상책임 길잡이</h1>
+        <p class="hero-desc">
+          약국에서 놓치기 쉬운 <strong>약사배상책임(약화사고)</strong>과 화재보험 핵심을 한눈에 정리했어요.
+        </p>
+        <div class="hero-kpi-strip">
+          <div class="kpi-chip">
+            <div class="kpi-label">대한약사회 단체보험</div>
+            <div class="kpi-val">4,000만 원</div>
+            <div class="kpi-note">1인·1청구 한도 유지</div>
+          </div>
+          <div class="kpi-chip">
+            <div class="kpi-label">자기부담금 (2026.11~)</div>
+            <div class="kpi-val">50만 원</div>
+            <div class="kpi-note">기존 30만 원에서 인상</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="nav-stack" role="navigation" aria-label="핵심 주제 선택">
+      <button type="button" class="nav-card-btn" data-go="liability">
+        <span class="nav-card-left">
+          <span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.8-3 8.8-7 10-4-1.2-7-5.2-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <span class="nav-title">약사배상책임 완전 정복</span>
+        </span>
+        <span class="nav-arrow" aria-hidden="true">›</span>
+      </button>
+
+      <button type="button" class="nav-card-btn" data-go="fire">
+        <span class="nav-card-left">
+          <span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c1.5 3.2 4.8 4.8 4.8 8.8a4.8 4.8 0 1 1-9.6 0c0-1.9.9-3.6 2.1-4.8-.1 1.4.6 2.3 1.5 2.7-.2-2.2.3-4.6 1.2-6.7z"/></svg></span>
+          <span class="nav-title">약국 화재보험 · 필수 배상 비교</span>
+        </span>
+        <span class="nav-arrow" aria-hidden="true">›</span>
+      </button>
+
+      <button type="button" class="nav-card-btn" data-go="response">
+        <span class="nav-card-left">
+          <span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9L2.6 17.5A2 2 0 0 0 4.3 20.5h15.4a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
+          <span class="nav-title">사고 발생 대응 · 자가점검</span>
+        </span>
+        <span class="nav-arrow" aria-hidden="true">›</span>
+      </button>
+    </div>
+  </main>
+
+  <!-- VIEW 1: PHARMACIST LIABILITY DEEP DIVE -->
+  <section id="view-liability" class="view" aria-label="약사배상책임 완전 정복">
+    <div class="sub-hero">
+      <span class="pill-tag">핵심 집중 안내</span>
+      <h2>약사배상책임 완전 정복</h2>
+      <p>
+        일반 화재보험이나 영업배상으로는 <strong class="emphasis">조제 과실·약화사고</strong>가 보상되지 않아요. 필요한 항목만 눌러 확인해 보세요.
+      </p>
+    </div>
+
+    <div class="content-pad">
+      <div class="section-label">💡 핵심 항목을 눌러 펼쳐보세요</div>
+      <div class="acc-list">
+
+        <!-- Acc 1 -->
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="acc-ico" aria-hidden="true">⚖️</span>
+              <span class="acc-title">약사배상책임이란? (법적 책임 구조)</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <p>
+              약사가 조제·복약지도 등 전문 업무 중 과실로 환자에게 피해를 입혔을 때 생기는 배상책임을 대비하는 보험이에요. 흔히
+              <button type="button" class="term-btn" data-term="yakwa">약화사고</button>
+              로 인한 민사상 손해를 보상해요.
+            </p>
+            <div class="term-pop" id="term-yakwa">
+              <strong>약화사고:</strong> 처방전과 다른 약·용량 조제, 복약지도 소홀, 변질 의약품 투약 등 업무상 과실로 환자의 건강에 피해가 생긴 사고예요.
+            </div>
+            <ul class="clean-list">
+              <li><strong>민사상 손해배상:</strong> 추가 치료비, 향후 치료비, 치료 기간 휴업손해, 후유증 시 일실수입, 위자료 등</li>
+              <li><strong>형사 책임 (별도):</strong> 상해가 생기면 업무상과실치상죄(5년 이하 금고 또는 2,000만 원 이하 벌금)가 검토될 수 있어요.</li>
+              <li><strong>행정처분 (별도):</strong> 위반 유형에 따라 업무정지 등 행정처분이 따로 진행될 수 있어요.</li>
+            </ul>
+            <p style="margin-top:10px;">
+              처방전에 오기가 있었는데 걸러내지 못하고 그대로 조제해 사고가 나면, 처방 의사와 약사의 <strong>공동 과실 책임</strong>이 함께 검토될 수 있어요.
+            </p>
+          </div>
+        </div>
+
+        <!-- Acc 2 -->
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="acc-ico" aria-hidden="true">📊</span>
+              <span class="acc-title">2026~2027 대한약사회 단체보험 기준</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <p>2026년 11월 갱신 공지 기준 대한약사회 단체 약사전문인배상책임보험의 주요 조건이에요.</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>구분</th>
+                    <th>2025~2026</th>
+                    <th>2026~2027</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1인·1청구 한도</strong></td>
+                    <td>4,000만 원</td>
+                    <td><strong>4,000만 원</strong> 유지</td>
+                  </tr>
+                  <tr>
+                    <td><strong>자기부담금</strong></td>
+                    <td>30만 원</td>
+                    <td><span class="badge-warn">50만 원</span> (1청구당)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>회원 보험료</strong></td>
+                    <td>1만 5,000원</td>
+                    <td><strong>1만 5,000원</strong> 동결</td>
+                  </tr>
+                  <tr>
+                    <td><strong>보상 내용</strong></td>
+                    <td colspan="2">조제 등 업무상 과실로 인한 약화사고</td>
+                  </tr>
+                  <tr>
+                    <td><strong>보험 기간</strong></td>
+                    <td colspan="2">2026.11.3 12:00 ~ 2027.11.3 24:00 <span style="font-size:12px;color:var(--ink-sub);">(2026~2027 계약)</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="amber-box">
+              <strong>⚠️ 사고 전 회원신고 필수 · 대리접수 불가!</strong><br>
+              2026.11.3 이후 신고 회원은 <strong>사고일시보다 먼저</strong> 회원신고를 마쳐야 보험이 적용돼요. 미신고이거나 사고일 이후에 신고하면 적용이 어려워요.<br>
+              <span style="display:block;margin-top:6px;">또한 <strong>회원 미신고 근무약사의 약화사고</strong>를 회원 신고된 개설약사 사고로 바꿔 접수하면 사고조사로 확인되며, <strong>보험 적용이 불가</strong>하니 각별히 유의해 주세요.</span>
+            </div>
+            <p style="margin-top:10px; font-size:13px; color:var(--ink-sub);">
+              ※ 특정 보험사명은 표기하지 않아요. 실제 가입 여부와 세부 조건은 대한약사회 공지와 증권 원문을 확인해 주세요.
+            </p>
+          </div>
+        </div>
+
+        <!-- Acc 3 -->
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="acc-ico" aria-hidden="true">✅</span>
+              <span class="acc-title">보상되는 주요 조제 · 업무 과실 유형</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <p>
+              약사 면허가 있는 피보험자가 적법하게 업무를 수행하다 생긴 <strong>우연한 과실</strong>이 기본 전제예요.
+            </p>
+            <ul class="clean-list">
+              <li><strong>약품·성분 착오 조제:</strong> 이름이나 외형이 비슷한 다른 의약품을 조제해 부작용이 발생한 경우</li>
+              <li><strong>용량·함량·투약 횟수 실수:</strong> 처방된 함량이나 복용 횟수를 잘못 입력·조제해 과다 투약된 경우</li>
+              <li><strong>복약지도 과정의 주의의무 위반:</strong> 약사법 제24조 제4항에 따른 복약지도 미흡이 손해와 인과관계가 있는 경우</li>
+              <li><strong>보관·관리 과실:</strong> 변질되거나 이물질이 섞인 의약품 지급으로 신체 피해가 발생한 경우(약관 범위 내)</li>
+              <li><strong>법률상 방어·소송비용:</strong> 민사 분쟁 대응 과정에서 보험사 사전 승인을 거친 방어비용 등(약관 한도 확인)</li>
+            </ul>
+            <p style="margin-top:10px;">
+              실제 지급 여부는 처방전·조제 기록·진료 기록 사이의 <strong>의학적 인과관계</strong>와 약관상 담보 범위에 따라 달라집니다.
+            </p>
+          </div>
+        </div>
+
+        <!-- Acc 4 -->
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="acc-ico" aria-hidden="true">🚫</span>
+              <span class="acc-title">보상되지 않는 주요 면책 사항</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <p>
+              <button type="button" class="term-btn" data-term="myeonchaek">면책 사항</button>
+              은 약화사고 분쟁에서 가장 놓치기 쉬워요. 아래 유형은 보험금이 나오지 않거나 분쟁이 길어질 수 있어요.
+            </p>
+            <div class="term-pop" id="term-myeonchaek">
+              <strong>면책:</strong> 보험사가 약관상 보상하지 않는 사유예요. 사고가 나도 면책에 해당하면 보험금을 받을 수 없어요.
+            </div>
+            <ul class="clean-list warn">
+              <li><strong>무자격자 조제·판매:</strong> 약사 면허가 없는 직원이 조제하거나 판매한 의약품으로 발생한 배상책임은 면책 처리된 사례가 많으며, 약사법상 5년 이하 징역 또는 5,000만 원 이하 벌금 대상입니다.</li>
+              <li><strong>고의 및 중대한 법령 위반:</strong> 의사 동의 없는 임의 처방 변경(약사법 제26조), 무허가 의약품 취급, 고의적인 위법 행위</li>
+              <li><strong>형사 벌금 · 과태료 · 행정처분:</strong> 벌금형, 과태료, 영업정지 기간의 매출 손실 등은 배상책임보험 보상 대상이 아닙니다.</li>
+              <li><strong>신체 피해가 없는 단순 오조제:</strong> 잘못 조제했으나 실제 복용·상해 피해가 발생하지 않은 단순 약값 환불 분쟁</li>
+              <li><strong>사고 전 미신고 &amp; 소멸시효 경과:</strong> 단체보험의 경우 사고 전 회원신고 누락, 민법상 손해배상 청구
+                <button type="button" class="term-btn" data-term="siho">소멸시효</button> 경과
+              </li>
+            </ul>
+            <div class="term-pop" id="term-siho">
+              <strong>소멸시효:</strong> 권리를 행사할 수 있는 법정 기한이에요. 불법행위 손해배상은 손해와 가해자를 안 날부터 3년, 사고 발생일부터 10년이에요.
+            </div>
+            <div class="amber-box">
+              <strong>특히 유의할 점:</strong><br>
+              복약지도 누락과 무자격 직원 조제가 겹치면 보험 처리가 거절되고 민·형사·행정 책임이 함께 따를 수 있어요.
+            </div>
+          </div>
+        </div>
+
+        <!-- Acc 5 -->
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="acc-ico" aria-hidden="true">➕</span>
+              <span class="acc-title">단체보험만으로 부족한 이유 · 추가 체크</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <p>
+              단체보험은 든든한 기본 안전망이지만, 약국 규모와 운영 형태에 따라 아래 사각지대가 생길 수 있어요.
+            </p>
+            <ul class="clean-list">
+              <li><strong>보상한도 4,000만 원의 한계:</strong> 고액 치료비·중증 후유장해·사망 또는 다수 환자 동시 발생 시 한도를 초과한 금액은 약국에서 직접 부담해야 합니다.</li>
+              <li><strong>자기부담금 50만 원:</strong> 소액 약화사고 합의(50만 원 이하)는 실질적인 보험금 수령이 어렵습니다.</li>
+              <li><strong>근무약사 · 관리약사 범위:</strong> 모든 근무약사의 회원신고 여부와 개별 추가 특약의 피보험자(대표약사/소속 약사) 적용 범위를 증권으로 확인해야 합니다.</li>
+              <li><strong>일반 배상과의 경계:</strong> 약국 내 미끄러짐·시설 파손 사고는 약사배상책임이 아닌 <strong>시설소유자배상책임</strong> 영역입니다.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Acc 6: Interactive Self-Check Simulator -->
+        <div class="acc-item open">
+          <button type="button" class="acc-trigger" aria-expanded="true">
+            <span class="acc-trigger-left">
+              <span class="acc-ico" aria-hidden="true">🧮</span>
+              <span class="acc-title">우리 약국 배상책임 리스크 자가진단</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <p>아래 항목을 선택해 우리 약국에 필요한 점검 포인트를 바로 확인해 보세요.</p>
+
+            <div class="sim-group">
+              <div class="sim-q">1. 일 평균 처방전 조제 건수는?</div>
+              <div class="sim-options" data-sim="volume">
+                <button type="button" class="sim-chip selected" data-val="low">100건 미만</button>
+                <button type="button" class="sim-chip" data-val="mid">100~300건</button>
+                <button type="button" class="sim-chip" data-val="high">300건 이상</button>
+              </div>
+            </div>
+
+            <div class="sim-group">
+              <div class="sim-q">2. 근무약사 · 관리약사가 함께 근무하나요?</div>
+              <div class="sim-options" data-sim="staff">
+                <button type="button" class="sim-chip selected" data-val="solo">1인 약사</button>
+                <button type="button" class="sim-chip" data-val="multi">2인 이상</button>
+              </div>
+            </div>
+
+            <div class="sim-group">
+              <div class="sim-q">3. 단체보험 외 추가 약사배상 가입 여부는?</div>
+              <div class="sim-options" data-sim="extra">
+                <button type="button" class="sim-chip selected" data-val="none">단체보험만 보유</button>
+                <button type="button" class="sim-chip" data-val="yes">추가 특약 보유</button>
+                <button type="button" class="sim-chip" data-val="unsure">잘 모르겠음</button>
+              </div>
+            </div>
+
+            <div class="sim-group">
+              <div class="sim-q">4. 소속 약사 전원 회원신고가 완료되었나요?</div>
+              <div class="sim-options" data-sim="reg">
+                <button type="button" class="sim-chip selected" data-val="done">완료</button>
+                <button type="button" class="sim-chip" data-val="need">미완료 · 확인 필요</button>
+              </div>
+            </div>
+
+            <div class="sim-result" id="simResult" aria-live="polite"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="action-stack">
+      <button type="button" class="btn-internal" data-go="home">← 처음으로 돌아가기</button>
+      <button type="button" class="btn-internal" data-go="fire">약국 화재보험 · 필수 배상 비교 보기 ›</button>
+    </div>
+  </section>
+
+  <!-- VIEW 2: FIRE INSURANCE & LIABILITY COMPARISON -->
+  <section id="view-fire" class="view" aria-label="약국 화재보험 및 필수 배상 비교">
+    <div class="sub-hero">
+      <span class="pill-tag">사각지대 없는 연계 설계</span>
+      <h2>약국 화재보험 ·<br>필수 배상 비교</h2>
+      <p>
+        약국 사고는 원인에 따라 보상되는 담보가 완전히 달라요. 3대 배상책임의 차이를 먼저 비교해 보세요.
+      </p>
+    </div>
+
+    <div class="content-pad">
+      <div class="section-label">📋 3대 배상책임 한눈에 비교</div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>구분</th>
+              <th>사고 원인</th>
+              <th>일반 화재보험 포함</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>약사배상책임</strong><br><span style="font-size:12px;color:var(--ink-sub);">(전문인)</span></td>
+              <td>조제 오류, 복약지도 과실 등 <strong>전문 업무</strong> 사고</td>
+              <td><span class="badge-no">기본 제외</span><br><span style="font-size:12px;">단체·별도 준비</span></td>
+            </tr>
+            <tr>
+              <td><strong>시설소유자<br>배상책임</strong></td>
+              <td>바닥 미끄러짐, 진열대·의자 등 <strong>시설 하자</strong> 사고</td>
+              <td><span class="badge-warn">특약 선택</span><br><span style="font-size:12px;">구내치료비 병행</span></td>
+            </tr>
+            <tr>
+              <td><strong>화재배상책임</strong><br><span style="font-size:12px;color:var(--ink-sub);">(대물·대인)</span></td>
+              <td>약국 발화로 인한 <strong>건물주·이웃 연소</strong> 피해</td>
+              <td><span class="badge-ok">핵심 특약</span><br><span style="font-size:12px;">실화책임 대비</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="section-label" style="margin-top:20px;">🔥 약국 화재보험 필수 체크 담보</div>
+      <div class="acc-list">
+
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="acc-ico" aria-hidden="true">💊</span>
+              <span class="acc-title">의약품 재고자산 · 냉장 의약품 손해</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <p>
+              약국은 일반 상가보다 고가 전문의약품·일반의약품 재고 비중이 큽니다. 화재·폭발로 재고가 소실될 때
+              <button type="button" class="term-btn" data-term="ilbu">일부보험</button>
+              감액을 피하려면 평균 재고 금액을 충분히 반영해야 합니다.
+            </p>
+            <div class="term-pop" id="term-ilbu">
+              <strong>일부보험:</strong> 실제 가액보다 가입금액이 적을 때 손해액을 가입 비율만큼만 비례 보상하는 구조입니다.
+            </div>
+            <ul class="clean-list">
+              <li><strong>재고자산 한도:</strong> 월말 평균 재고액과 성수기·고가 약품 보유액을 기준으로 점검</li>
+              <li><strong>냉장·냉동 장치 손해:</strong> 화재 등으로 냉장설비가 파손·변조되어 온도 변화로 의약품이 손상되는 경우를 위한 특약 유무 확인</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="acc-ico" aria-hidden="true">⚙️</span>
+              <span class="acc-title">인테리어 · 조제기기 · 급배수 · 유리</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <p>
+              자동조제기(ATC), 조제대, POS·PC, 간판·인테리어는 표준 건물 단가에 포함되지 않습니다. 복구 비용 기준인
+              <button type="button" class="term-btn" data-term="jaejodal">재조달가액</button>
+              특약 여부를 함께 확인하세요.
+            </p>
+            <div class="term-pop" id="term-jaejodal">
+              <strong>재조달가액:</strong> 사고가 난 시설·집기를 현재 시점에 같은 성능으로 새로 구매·복구하는 데 드는 비용입니다.
+            </div>
+            <ul class="clean-list">
+              <li><strong>시설 · 집기비품:</strong> 개국·리모델링 공사비 및 자동조제기 등 고가 설비 가액 반영</li>
+              <li><strong>급배수설비 누출손해:</strong> 배관 파열·누수로 인한 의약품·바닥·인테리어 손상 및 탐지·철거비 확인</li>
+              <li><strong>유리·풍수재 손해:</strong> 전면 쇼윈도 파손 및 태풍·폭우·폭설 피해 대비</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="acc-ico" aria-hidden="true">🏥</span>
+              <span class="acc-title">시설소유자배상책임 · 구내치료비</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <p>
+              환자가 약국 문턱이나 젖은 바닥에서 미끄러지거나 진열대에 부딪혀 다친 사고는 조제 업무가 아니므로 약사배상책임으로 처리되지 않습니다.
+            </p>
+            <ul class="clean-list">
+              <li><strong>시설소유자배상책임:</strong> 약국 측 과실(시설 하자·관리 소홀)로 법률상 배상책임이 인정될 때 보상</li>
+              <li><strong>구내치료비 특약:</strong> 시설 하자가 뚜렷하지 않더라도 구내 사고 환자의 치료비를 일정 한도 내 지원(상품별 조건 확인)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="acc-ico" aria-hidden="true">🏢</span>
+              <span class="acc-title">화재배상책임 &amp; 실화 벌금</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <p>
+              상가 건물 내 약국에서 전기 누전 등으로 화재가 번지면 건물주 원상복구 비용과 옆 호실(병원·상점 등) 영업 피해까지 이어질 수 있습니다.
+            </p>
+            <ul class="clean-list">
+              <li><strong>화재배상책임(대물·대인):</strong> 이웃집·건물주 연소 피해 배상 한도를 상가 규모에 맞춰 충분히 점검</li>
+              <li><strong>업무상 과실·중실화 벌금:</strong> 형사 벌금 부과 시 대비 특약 유무 확인</li>
+              <li><strong>임차자 배상책임:</strong> 임차 약국인 경우 임차 건물 자체 파손에 대한 원상복구 책임 확인</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="action-stack">
+      <button type="button" class="btn-internal" data-go="home">← 처음으로 돌아가기</button>
+      <button type="button" class="btn-internal" data-go="response">사고 발생 대응 · 자가점검 보기 ›</button>
+    </div>
+  </section>
+
+  <!-- VIEW 3: INCIDENT RESPONSE & CHECKLIST -->
+  <section id="view-response" class="view" aria-label="사고 발생 대응 및 자가점검">
+    <div class="sub-hero">
+      <span class="pill-tag">실무 대응 매뉴얼</span>
+      <h2>사고 발생 대응 ·<br>약국 원장님 자가점검</h2>
+      <p>
+        약화사고가 났을 때 순서대로 대응하는 절차와, 평소 챙길 8가지 체크리스트예요.
+      </p>
+    </div>
+
+    <div class="content-pad">
+      <div class="section-label">🧭 약화사고 발생 시 4단계 대응 절차</div>
+      <div class="acc-list">
+
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="step-badge">1</span>
+              <span class="acc-title">즉시 확인 및 환자 안전 확보</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <p>
+              오조제가 확인되면 가장 먼저 복용 중단을 안내하고 환자 상태를 확인하세요. 증상이 있다면 처방 병원 또는 가까운 의료기관 진료를 받도록 돕고, <strong>언제·어떤 약을 얼마나 복용했는지</strong> 사실관계를 객관적으로 기록해 둡니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="step-badge">2</span>
+              <span class="acc-title">증거 자료 원본 보존</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <ul class="clean-list">
+              <li>원래 처방전 사본 및 조제 입력·변경 기록</li>
+              <li>실제 지급된 조제약 봉투와 남은 의약품 실물</li>
+              <li>복약지도서 출력 내역 및 환자와의 대화(통화·문자) 기록</li>
+              <li>약국 내 CCTV 영상 (덮어쓰기 전 별도 백업)</li>
+              <li>환자가 제출한 부작용 진단서·소견서 및 진료비 영수증</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="step-badge">3</span>
+              <span class="acc-title">단체보험 접수 · 손해사정 진행</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <p>
+              대한약사회 약화사고 단체보험 기준 접수 절차예요.
+            </p>
+            <ul class="clean-list">
+              <li><strong>접수 · 상담 문의 (2026~2027 공지 기준):</strong> 약화사고 신청서 작성 후 제출<br>· 전담 접수·상담: <strong><a href="tel:02-311-0106" style="color:var(--forest);text-decoration:underline;">02-311-0106</a></strong><br>· 대한약사회 총무기획팀: <strong><a href="tel:02-3415-7642" style="color:var(--forest);text-decoration:underline;">02-3415-7642</a></strong></li>
+              <li><strong>진행 순서:</strong> 사고접수 → 담당 손해사정인 배치 → 약국 연락 및 방문 조사 → 환자 방문·사고 조사 → 보상 여부 결정 → 중재·합의</li>
+            </ul>
+            <p style="margin-top:8px; font-size:13px; color:var(--ink-sub);">
+              ※ 접수처·양식 및 팩스 번호는 매년 계약 갱신 시 변경될 수 있으므로 접수 전 대한약사회 공지사항에서 최신 안내를 재확인하세요.
+            </p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span class="acc-trigger-left">
+              <span class="step-badge">4</span>
+              <span class="acc-title">합의서 작성 · 자기부담금 체크</span>
+            </span>
+            <span class="acc-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="acc-panel">
+            <div class="amber-box" style="margin-top:0;">
+              <strong>합의 전 꼭 확인하세요</strong><br>
+              보험 처리 시 1청구당 <strong>자기부담금 50만 원</strong>(2026~2027 기준)이 발생합니다. 소액 사고로 개인 합의를 선택할 경우 합의금은 <strong>계좌이체</strong>로 지급하고, 합의서는 <strong>2부</strong>를 작성해 양측이 보관합니다.
+            </div>
+            <p style="margin-top:10px;">
+              증상 경과가 확정되지 않은 상태에서 섣불리 합의하거나, 보험사와 사전 협의 없이 과도한 배상을 약속하면 추후 보상 산정 시 다툼이 생길 수 있습니다.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="section-label" style="margin-top:24px;">☑️ 약국 원장님 8대 자가점검</div>
+      <div class="progress-wrap">
+        <div class="progress-head">
+          <span>점검 완료율</span>
+          <span id="checkCount">0 / 8</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="checkBar"></div>
+        </div>
+      </div>
+
+      <div class="check-list" id="checklist">
+        <label class="check-row"><input type="checkbox"><span class="check-text">대표약사·근무약사 전원 대한약사회 회원신고를 완료했다</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-text">직원(비약사)의 조제·판매 행위가 전혀 없는 업무 동선을 유지한다</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-text">고위험·유사 명칭/외형 의약품을 분리 진열하고 더블체크한다</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-text">복약지도서 출력 및 주요 주의사항 구두 안내 체계를 갖췄다</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-text">약화사고 한도(4,000만 원)가 우리 약국 규모에 충분한지 점검했다</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-text">화재보험의 의약품 재고자산·냉장설비 손해 특약을 확인했다</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-text">자동조제기(ATC)·인테리어 가액과 재조달가액 특약을 확인했다</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-text">시설소유자배상책임·화재배상책임(대물·대인) 한도를 점검했다</span></label>
+      </div>
+    </div>
+
+    <div class="action-stack">
+      <button type="button" class="btn-internal" data-go="home">← 처음으로 돌아가기</button>
+    </div>
+  </section>
+
+  <!-- COMMON BOTTOM ACCORDIONS (3 items per D/W standard) -->
+  <section class="common-section" aria-label="공통 안내 및 공유">
+    <div class="action-stack" style="padding:0 0 18px;">
+      <a class="btn-external" href="tel:010-6616-9646">
+        <svg class="btn-ico-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        김대원 팀장 전화 연결 (010-6616-9646)
+      </a>
+    </div>
+
+    <div class="acc-list">
+      <div class="acc-item">
+        <button type="button" class="acc-trigger" aria-expanded="false">
+          <span class="acc-trigger-left">
+            <svg class="acc-ico-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+            <span class="acc-title">소중한 사람에게 공유하기</span>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </button>
+        <div class="acc-panel">
+          <p>
+            주변 약국 원장님이나 근무약사님께 바로 전할 수 있도록 아래 버튼으로 복사해 보세요.
+          </p>
+          <div class="copy-row">
+            <button type="button" class="btn-outline" id="copyLinkBtn"><svg class="btn-ico-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>현재 페이지 링크 복사</button>
+            <button type="button" class="btn-outline" id="copyMsgBtn"><svg class="btn-ico-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>공유 안내 문구 복사</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button type="button" class="acc-trigger" aria-expanded="false">
+          <span class="acc-trigger-left">
+            <svg class="acc-ico-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            <span class="acc-title">홈 화면에 추가하기</span>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </button>
+        <div class="acc-panel">
+          <div class="os-tabs" role="tablist">
+            <button type="button" class="os-tab selected" data-os="ios" role="tab" aria-selected="true">아이폰 (iOS)</button>
+            <button type="button" class="os-tab" data-os="android" role="tab" aria-selected="false">안드로이드</button>
+          </div>
+          <div class="os-panel active" id="os-ios">
+            <ul class="clean-list">
+              <li>Safari 하단의 <strong>공유 버튼(□↑)</strong>을 누릅니다.</li>
+              <li><strong>홈 화면에 추가</strong>를 선택하고 우측 상단 <strong>추가</strong>를 누르면 바로 열 수 있습니다.</li>
+            </ul>
+          </div>
+          <div class="os-panel" id="os-android">
+            <ul class="clean-list">
+              <li>Chrome 우측 상단의 <strong>점 세 개(⋮)</strong> 메뉴를 누릅니다.</li>
+              <li><strong>홈 화면에 추가</strong> 또는 <strong>앱 설치</strong>를 선택해 저장하세요.</li>
+            </ul>
+          </div>
+          <div class="amber-box">
+            <strong>카카오톡에서 열었을 때 팁:</strong><br>
+            우측 하단 <strong>점 세 개(⋮) → 다른 브라우저로 열기</strong>를 먼저 누르시면 홈 화면 추가가 원활합니다.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-brand">대나무숲 김대원 · D/W 컨설팅</div>
+    <div>김대원 팀장 · AFPK (한국FPSB 인증 자격)</div>
+    <div style="margin-top:6px;">
+      본 안내서는 2026년 11월 기준 대한약사회 약사전문인배상책임보험 안내 및 공개 자료를 바탕으로 이해를 돕기 위해 정리한 참고 자료입니다. 실제 보상 여부와 한도, 면책 조건은 가입 시점의 보험 증권과 약관 원문을 기준으로 확인해 주세요.
+    </div>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var views = {
+    home: document.getElementById('view-home'),
+    liability: document.getElementById('view-liability'),
+    fire: document.getElementById('view-fire'),
+    response: document.getElementById('view-response')
+  };
+  var headerHomeBtn = document.getElementById('headerHomeBtn');
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  function goView(name) {
+    if (!views[name]) return;
+    Object.keys(views).forEach(function (k) {
+      views[k].classList.toggle('active', k === name);
+    });
+    headerHomeBtn.style.display = (name === 'home') ? 'none' : 'inline-block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  document.querySelectorAll('[data-go]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var target = btn.getAttribute('data-go');
+      goView(target);
+    });
+  });
+
+  // Accordions
+  document.querySelectorAll('.acc-trigger').forEach(function (trigger) {
+    trigger.addEventListener('click', function () {
+      var item = trigger.closest('.acc-item');
+      var isOpen = item.classList.toggle('open');
+      trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // Inline glossary term toggles
+  document.querySelectorAll('.term-btn').forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var key = btn.getAttribute('data-term');
+      var pop = document.getElementById('term-' + key);
+      if (pop) {
+        pop.classList.toggle('open');
+      }
+    });
+  });
+
+  // Risk Self-Check Simulator
+  var simState = {
+    volume: 'low',
+    staff: 'solo',
+    extra: 'none',
+    reg: 'done'
+  };
+  var simResultEl = document.getElementById('simResult');
+
+  function renderSim() {
+    var notes = [];
+    var level = '기본 점검 권장';
+
+    if (simState.reg === 'need') {
+      level = '우선 확인 필요 (회원신고)';
+      notes.push('단체보험은 <strong>사고일시보다 먼저 회원신고</strong>를 마쳐야 적용돼요. 소속 약사 전원의 신고 일시를 먼저 확인해 보세요.');
+    }
+
+    if (simState.volume === 'high') {
+      if (simState.reg === 'done') level = '한도 · 복수 약사 집중 점검';
+      notes.push('일 300건 이상 조제하는 약국은 다수 청구 가능성을 고려해 <strong>4,000만 원 초과 한도</strong>와 자기부담금 구조를 비교해 볼 만해요.');
+    } else if (simState.volume === 'mid') {
+      notes.push('처방 건수가 많을수록 유사 명칭 약품 분리와 복약지도서 출력, 추가 한도 검토가 도움이 돼요.');
+    } else {
+      notes.push('100건 미만 약국이라도 고가·위험 약품 사고는 클 수 있어요. 면책 기준과 화재·시설배상 분리를 꼭 확인해 보세요.');
+    }
+
+    if (simState.staff === 'multi') {
+      notes.push('2인 이상 근무 시 <strong>근무약사·관리약사 전원</strong>의 배상책임 적용 범위와 무자격 직원 조제 금지 동선을 함께 점검하세요.');
+    }
+
+    if (simState.extra === 'none') {
+      notes.push('단체보험만 보유 중이라면 4,000만 원 한도와 자기부담금 50만 원 초과·미만 구간을 미리 살펴보세요.');
+    } else if (simState.extra === 'unsure') {
+      notes.push('기존 화재보험 증권에 약사배상(전문인) 특약이 있는지, 일반 시설배상만 있는지 증권 원문을 확인해 보세요.');
+    }
+
+    simResultEl.innerHTML =
+      '<div class="sim-result-title">진단 결과: ' + level + '</div>' +
+      notes.map(function (n) { return '<p style="margin-top:5px;">• ' + n + '</p>'; }).join('') +
+      '<p style="margin-top:8px;font-size:12.5px;color:#4F5E55;">※ 입력하신 조건 기반의 일반 참고 안내이며, 실제 보상 범위는 개별 약관 확인이 필요합니다.</p>';
+  }
+
+  document.querySelectorAll('.sim-options').forEach(function (group) {
+    var key = group.getAttribute('data-sim');
+    group.querySelectorAll('.sim-chip').forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        group.querySelectorAll('.sim-chip').forEach(function (c) {
+          c.classList.remove('selected');
+        });
+        chip.classList.add('selected');
+        simState[key] = chip.getAttribute('data-val');
+        renderSim();
+      });
+    });
+  });
+  renderSim();
+
+  // Checklist progress
+  var checkboxes = document.querySelectorAll('#checklist input[type="checkbox"]');
+  var checkCount = document.getElementById('checkCount');
+  var checkBar = document.getElementById('checkBar');
+
+  function updateChecklist() {
+    var done = 0;
+    checkboxes.forEach(function (cb) {
+      var row = cb.closest('.check-row');
+      if (cb.checked) {
+        done++;
+        row.classList.add('checked');
+      } else {
+        row.classList.remove('checked');
+      }
+    });
+    var total = checkboxes.length;
+    checkCount.textContent = done + ' / ' + total;
+    checkBar.style.width = total > 0 ? Math.round((done / total) * 100) + '%' : '0%';
+  }
+
+  checkboxes.forEach(function (cb) {
+    cb.addEventListener('change', updateChecklist);
+  });
+  updateChecklist();
+
+  // OS Tabs in Home Screen Accordion
+  document.querySelectorAll('.os-tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      var os = tab.getAttribute('data-os');
+      document.querySelectorAll('.os-tab').forEach(function (t) {
+        var active = t.getAttribute('data-os') === os;
+        t.classList.toggle('selected', active);
+        t.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      document.getElementById('os-ios').classList.toggle('active', os === 'ios');
+      document.getElementById('os-android').classList.toggle('active', os === 'android');
+    });
+  });
+
+  // Safe copy helper
+  function copyText(text, okMsg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        showToast(okMsg);
+      }).catch(function () {
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+
+  function fallbackCopy(text, okMsg) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast(okMsg);
+    } catch (e) {
+      showToast('복사에 실패했습니다. 주소를 직접 선택해 주세요.');
+    }
+  }
+
+  document.getElementById('copyLinkBtn').addEventListener('click', function () {
+    copyText(window.location.href, '페이지 링크가 복사되었습니다.');
+  });
+
+  document.getElementById('copyMsgBtn').addEventListener('click', function () {
+    var msg = '[약국 화재보험 · 약사배상책임 길잡이]\n2026~2027 약사회 단체보험 변경 기준부터 면책 사항, 화재보험 필수 담보까지 한눈에 정리한 안내서입니다. 🌿\n' + window.location.href;
+    copyText(msg, '공유 안내 문구가 복사되었습니다.');
+  });
+})();
+</script>
+</body>
+</html>
